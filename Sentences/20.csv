@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S191,食生活・買い物,20,食物アレルギーと食事の希望,店員,Does anyone have any food allergies?,食物アレルギーのある方はいますか。,ピーナッツにアレルギーがあります。,I have a peanut allergy.,アレルギーのある食品を具体的に伝えます。
+S192,食生活・買い物,20,食物アレルギーと食事の希望,店員,Which ingredient are you asking about?,どの材料についてですか。,この料理に卵は入っていますか。,Does this dish contain eggs?,contain は含むという意味です。
+S193,食生活・買い物,20,食物アレルギーと食事の希望,店員,We have information about the ingredients.,原材料の情報があります。,原材料の一覧を見せていただけますか。,Could I see the list of ingredients?,ingredients は原材料です。
+S194,食生活・買い物,20,食物アレルギーと食事の希望,店員,I'm not sure what's in the sauce.,ソースの中身は分かりません。,調理担当の方に確認してもらえますか。,"Could you check with the chef, please?",check with で別の人への確認を頼みます。
+S195,食生活・買い物,20,食物アレルギーと食事の希望,店員,What would you like to know about the fries?,フライドポテトの何を知りたいですか。,同じ油で魚も揚げていますか。,Do you fry fish in the same oil?,調理中に別の食品と接触する可能性を尋ねます。
+S196,食生活・買い物,20,食物アレルギーと食事の希望,店員,There are no nuts in the recipe.,レシピにナッツは入っていません。,ナッツと接触する可能性はありますか。,Could this come into contact with nuts?,材料に含まれるかと接触の有無を分けて聞きます。
+S197,食生活・買い物,20,食物アレルギーと食事の希望,店員,We can't rule out cross-contact.,他の食品との接触は否定できません。,では、今回は注文を控えます。,"In that case, I'll pass, thank you.",I'll pass は注文などを辞退する言い方です。
+S198,食生活・買い物,20,食物アレルギーと食事の希望,店員,Do you have any dietary preferences?,食事のご希望はありますか。,肉を使っていない料理はありますか。,Do you have any meat-free options?,食事の希望を伝えるときの表現です。
+S199,食生活・買い物,20,食物アレルギーと食事の希望,店員,Would you like bacon with that?,ベーコンをお付けしますか。,豚肉は食べません。,I don't eat pork.,食べないものを直接伝えます。
+S200,食生活・買い物,20,食物アレルギーと食事の希望,店員,What kind of milk would you like?,ミルクの種類はどうしますか。,牛乳の代わりにオーツミルクにできますか。,Could I have oat milk instead of dairy milk?,instead of の後ろに替えたいものを置きます。

@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S301,トラブル対応,31,紛失・盗難の届け出,窓口の担当者,What would you like to report?,どんな届け出ですか。,財布をなくしたので届け出たいです。,I'd like to report a lost wallet.,report は紛失を届け出ることです。
+S302,トラブル対応,31,紛失・盗難の届け出,窓口の担当者,Where do you think you lost it?,どこでなくしたと思いますか。,バスに置き忘れたかもしれません。,I may have left it on the bus.,may have で確信のないことを伝えます。
+S303,トラブル対応,31,紛失・盗難の届け出,窓口の担当者,Where did you last see it?,最後に見た場所はどこですか。,最後に見たのは駅です。,I last saw it at the station.,場所を思い出して答えます。
+S304,トラブル対応,31,紛失・盗難の届け出,窓口の担当者,Can you describe the wallet?,財布の特徴を説明できますか。,黒い革製で、角に傷があります。,It's black leather with a scratch on one corner.,材質と目印を組み合わせます。
+S305,トラブル対応,31,紛失・盗難の届け出,窓口の担当者,What was in the wallet?,財布には何が入っていましたか。,中に学生証が入っています。,My student ID is inside.,中身の特徴を伝えます。
+S306,トラブル対応,31,紛失・盗難の届け出,窓口の担当者,Are you checking on your lost property?,落とし物のお問い合わせですか。,落とし物として届いていませんか。,Has anyone handed it in?,hand in は拾った物を届けることです。
+S307,トラブル対応,31,紛失・盗難の届け出,警察官,What's happened to your bike?,自転車はどうしましたか。,自転車が盗まれました。,My bike has been stolen.,盗難と分かっている場合に使います。
+S308,トラブル対応,31,紛失・盗難の届け出,警察官,Where did you park your bike?,自転車をどこに止めましたか。,図書館の外に鍵をかけて置きました。,I locked it up outside the library.,lock up は鍵をかけることです。
+S309,トラブル対応,31,紛失・盗難の届け出,警察官,We've recorded the details.,詳しい内容を記録しました。,届け出の受理番号を教えてください。,Could I have the reference number for my report?,後で問い合わせるための番号です。
+S310,トラブル対応,31,紛失・盗難の届け出,窓口の担当者,How can we reach you?,どうすれば連絡できますか。,見つかったらメールをいただけますか。,Could you email me if it turns up?,turn up は探し物が見つかることです。

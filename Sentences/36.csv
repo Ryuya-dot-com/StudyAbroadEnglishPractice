@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S351,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,I'm not sure I understand you.,おっしゃることがよく分かりません。,すみません、言い方がよくありませんでした。,"Sorry, I didn't explain that very well.",説明し直す前の一言です。
+S352,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,Could you explain what you meant?,どういう意味だったか説明してもらえますか。,別の言い方をしてみます。,Let me put it another way.,言い換えを始める合図です。
+S353,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,Did you mean this Friday?,今週の金曜日という意味ですか。,私が言いたかったのは来週の金曜日です。,I meant Friday next week.,meant は mean の過去形です。
+S354,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,I thought we agreed on Thursday.,木曜日に決めたと思っていました。,火曜日と木曜日を聞き間違えました。,I mixed up Tuesday and Thursday.,mix up は二つを取り違えることです。
+S355,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,"The meeting is online, not in person.",会議はオンラインです。対面ではありません。,勘違いしていました。教えてくれてありがとう。,I misunderstood. Thanks for clearing that up.,clear up で誤解が解けることを表します。
+S356,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,I hadn't quite finished.,まだ話の途中でした。,途中で話を遮ってごめんなさい。,Sorry for interrupting you.,interrupt は人の話を遮ることです。
+S357,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,Were you about to say something?,何か言おうとしましたか。,どうぞ先に話してください。,Go ahead. You first.,同時に話し始めたときに順番を譲ります。
+S358,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,Shall we change the subject?,話題を変えましょうか。,今の話に戻ってもいいですか。,Can we go back to what you just said?,直前の話をもう少し聞きたいときに使います。
+S359,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,Have you got all the details?,詳細はすべて分かりましたか。,確認のため予定をメッセージで送ってもらえますか。,Could you send me the details in a message so I can check them?,文字でも確認したいと伝えます。
+S360,コミュニケーション,36,誤解を解く・会話をつなぐ,話し相手,Is that any clearer?,少し分かりやすくなりましたか。,これで分かりました。丁寧に説明してくれてありがとう。,That makes sense now. Thanks for taking the time to explain.,時間を取ってもらったことに感謝します。

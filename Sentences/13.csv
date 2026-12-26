@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S121,医療・健康,13,歯科の予約と診察,歯科の受付,What kind of appointment do you need?,どんな診察をご希望ですか。,歯が痛いので診てもらいたいです。,I'd like to see a dentist about a toothache.,toothache は歯の痛みです。
+S122,医療・健康,13,歯科の予約と診察,歯科の受付,Do you have a preferred date?,希望日はありますか。,一番早くていつ予約できますか。,What's the earliest appointment you have?,earliest は最も早いという意味です。
+S123,医療・健康,13,歯科の予約と診察,歯科の受付,What's happened to your tooth?,歯はどうされましたか。,詰め物が取れました。,One of my fillings came out.,filling は歯の詰め物です。
+S124,医療・健康,13,歯科の予約と診察,歯科医,Which tooth is bothering you?,どの歯が気になりますか。,右下の奥歯が痛みます。,It's a back tooth on the lower right.,上下と左右で場所を伝えます。
+S125,医療・健康,13,歯科の予約と診察,歯科医,What triggers the pain?,どんなときに痛みますか。,冷たいものを飲むとしみます。,My tooth is sensitive to cold drinks.,sensitive to で刺激を説明します。
+S126,医療・健康,13,歯科の予約と診察,歯科医,Does eating make it hurt?,食べると痛みますか。,かむと痛いです。,It hurts when I bite down.,bite down は歯をかみ合わせることです。
+S127,医療・健康,13,歯科の予約と診察,歯科医,Are you comfortable?,つらくないですか。,少し休んでもいいですか。,Could we take a short break?,処置の合間に休憩をお願いします。
+S128,医療・健康,13,歯科の予約と診察,歯科医,How do you feel about this treatment?,この治療についてどう思いますか。,ほかにどんな治療方法がありますか。,What other treatment options do I have?,options で選択肢を聞きます。
+S129,医療・健康,13,歯科の予約と診察,歯科医,Shall we go ahead with the treatment?,治療を進めてもいいですか。,治療前に見積もりをもらえますか。,Could I get an estimate before we start?,estimate は概算費用です。
+S130,医療・健康,13,歯科の予約と診察,歯科の受付,Let's book your next visit.,次の予約を取りましょう。,次回はどれくらい時間がかかりますか。,How long will the next appointment take?,診察に必要な時間を確認します。

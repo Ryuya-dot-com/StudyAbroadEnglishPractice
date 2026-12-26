@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S001,渡航・到着,01,空港でのチェックイン,空港職員,Where are you flying today?,今日はどちらまでですか。,東京行きの便の搭乗手続きをしたいです。,I'd like to check in for my flight to Tokyo.,check in for で搭乗する便を伝えます。
+S002,渡航・到着,01,空港でのチェックイン,空港職員,Are you checking any bags today?,預ける荷物はありますか。,預けるのはこのスーツケース一つです。,"Just this one suitcase, please.",check a bag は手荷物を預けることです。
+S003,渡航・到着,01,空港でのチェックイン,空港職員,Do you want to check that smaller bag too?,その小さいバッグも預けますか。,このバッグは機内に持ち込めますか。,Can I take this bag on board?,on board は機内を指します。
+S004,渡航・到着,01,空港でのチェックイン,空港職員,Would you like a window or an aisle seat?,窓側と通路側のどちらがよいですか。,通路側の席がいいです。,I'd prefer an aisle seat.,aisle の s は発音しません。
+S005,渡航・到着,01,空港でのチェックイン,空港職員,I can assign your seats now.,これからお席をお取りできます。,友達と隣同士に座れますか。,Could we sit next to each other?,next to each other は互いに隣り合うことです。
+S006,渡航・到着,01,空港でのチェックイン,空港職員,You have a connection in Sydney.,シドニーで乗り継ぎですね。,荷物は最終目的地まで届きますか。,Will my bag go all the way to my final destination?,乗り継ぎで荷物を受け取る必要があるか確認します。
+S007,渡航・到着,01,空港でのチェックイン,空港職員,Your suitcase is a bit too heavy.,スーツケースが少し重すぎます。,重さは何キロ超えていますか。,How many kilos over the limit is it?,over the limit は制限を超えた状態です。
+S008,渡航・到着,01,空港でのチェックイン,空港職員,Your boarding pass is in the app.,搭乗券はアプリにあります。,搭乗券を紙でもいただけますか。,Could I have a printed boarding pass as well?,as well で紙でも欲しいと伝えます。
+S009,渡航・到着,01,空港でのチェックイン,空港職員,You're all checked in.,搭乗手続きが終わりました。,保安検査場へはどう行きますか。,How do I get to security from here?,空港の security は保安検査を指します。
+S010,渡航・到着,01,空港でのチェックイン,空港職員,Your flight leaves at noon.,出発は正午です。,搭乗は何時に始まりますか。,What time does boarding start?,出発時刻と搭乗開始時刻を区別します。

@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S251,大学生活,26,図書館と学習設備,図書館員,How can I help you in the library?,図書館で何をお手伝いしましょうか。,この本を探すのを手伝ってください。,Could you help me find this book?,書名などを示しながら頼みます。
+S252,大学生活,26,図書館と学習設備,図書館員,Here's the call number for that book.,こちらがその本の請求記号です。,この請求記号はどの棚ですか。,Which shelf is this call number on?,call number は本の配架場所を示す記号です。
+S253,大学生活,26,図書館と学習設備,図書館員,Are you checking this book out?,この本を借りますか。,この本は何日借りられますか。,How long can I borrow this book for?,check out は貸出手続きをすることです。
+S254,大学生活,26,図書館と学習設備,図書館員,Your book is due tomorrow.,本の返却日は明日です。,貸出期間を延長できますか。,Can I renew this loan?,renew は期限を延ばすことです。
+S255,大学生活,26,図書館と学習設備,図書館員,All copies are on loan.,すべて貸出中です。,貸出中の本を予約したいです。,I'd like to put a hold on it.,put a hold on で貸出予約を表します。
+S256,大学生活,26,図書館と学習設備,図書館員,Do you need to read it at home?,自宅で読む必要がありますか。,学外からこの論文を読めますか。,Can I access this article off campus?,off campus はキャンパスの外です。
+S257,大学生活,26,図書館と学習設備,図書館員,Are you looking for a space for your group?,グループで使う場所をお探しですか。,グループ学習室を予約できますか。,Can I book a group study room?,group study room は共同で使える学習室です。
+S258,大学生活,26,図書館と学習設備,図書館員,Do you need a paper copy?,紙のコピーが必要ですか。,プリンターはどこにありますか。,Where can I print this document?,print は印刷することです。
+S259,大学生活,26,図書館と学習設備,図書館員,What settings do you need?,どんな設定が必要ですか。,両面印刷にするにはどうしますか。,How do I print on both sides?,両面印刷は double-sided printing とも言います。
+S260,大学生活,26,図書館と学習設備,図書館員,What kind of space are you looking for?,どんな場所を探していますか。,静かに勉強できる場所はありますか。,Is there a quiet study area?,quiet は静かなという意味です。

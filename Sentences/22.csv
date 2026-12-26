@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S211,大学生活,22,履修登録と時間割,履修担当者,What do you need help with today?,今日はどのようなご相談ですか。,履修登録の方法を教えてください。,How do I register for classes?,register for は授業などの申し込みに使います。
+S212,大学生活,22,履修登録と時間割,履修担当者,Here's a course you might like.,こちらは興味に合いそうな科目です。,留学生もこの授業を取れますか。,Is this course open to international students?,open to で受講対象を聞きます。
+S213,大学生活,22,履修登録と時間割,履修担当者,What would you like to know about the course?,授業について何を知りたいですか。,先に取る必要がある科目はありますか。,Are there any prerequisites?,prerequisite は履修の前提条件です。
+S214,大学生活,22,履修登録と時間割,履修担当者,Are you checking your credit total?,単位数を確認していますか。,この科目は何単位ですか。,How many credits is this course worth?,credit は大学では単位です。
+S215,大学生活,22,履修登録と時間割,履修担当者,Why do you need to change your schedule?,時間割を変えたい理由は何ですか。,二つの授業の時間が重なっています。,Two of my classes overlap.,overlap は一部が重なることです。
+S216,大学生活,22,履修登録と時間割,履修担当者,I'm afraid the class is full.,あいにく授業は満員です。,キャンセル待ちに登録できますか。,Could I join the waiting list?,米国では waitlist も使います。
+S217,大学生活,22,履修登録と時間割,履修担当者,The morning class is full.,午前のクラスは満員です。,午前から午後のクラスに移れますか。,Could I switch to the afternoon section?,section は同一科目の別クラスを表します。
+S218,大学生活,22,履修登録と時間割,履修担当者,What change would you like to make?,どのように変更したいですか。,この授業の履修を取り消したいです。,I'd like to drop this class.,drop a class は履修を取り消すことです。
+S219,大学生活,22,履修登録と時間割,履修担当者,Are you still deciding on your classes?,まだ授業を選んでいますか。,登録を変更できるのはいつまでですか。,When is the last day to change my courses?,last day で最終日を確認します。
+S220,大学生活,22,履修登録と時間割,履修担当者,You should be able to see your courses online.,登録科目をオンラインで確認できるはずです。,登録できたか確認していただけますか。,Could you check that I'm enrolled?,enrolled は登録済みの状態です。

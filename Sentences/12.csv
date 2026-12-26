@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S111,医療・健康,12,薬局で薬を受け取る,薬剤師,Are you picking something up today?,今日はお受け取りですか。,処方された薬を受け取りに来ました。,I'm here to pick up my prescription.,pick up a prescription で処方薬を受け取ります。
+S112,医療・健康,12,薬局で薬を受け取る,薬剤師,Do you have questions about how to take it?,飲み方について質問はありますか。,どのくらいの頻度で飲めばいいですか。,How often should I take my medicine?,頻度は How often で聞きます。
+S113,医療・健康,12,薬局で薬を受け取る,薬剤師,What would you like me to clarify?,どの点を確認したいですか。,食事と一緒に飲む薬ですか。,Should I take this with food?,with food は食事と一緒にという意味です。
+S114,医療・健康,12,薬局で薬を受け取る,薬剤師,Let's talk about your other medication.,ほかに使っている薬について確認しましょう。,今使っている他の薬と一緒に飲めますか。,Is it safe to take this with my other medication?,飲んでいる薬を示して質問します。
+S115,医療・健康,12,薬局で薬を受け取る,薬剤師,What are you concerned about?,どんなことが気になりますか。,飲み忘れた場合はどうすればいいですか。,What should I do if I miss a dose?,a dose は1回分の薬です。
+S116,医療・健康,12,薬局で薬を受け取る,薬剤師,Are the dosage instructions clear?,用量の説明は分かりましたか。,一度にどれくらい飲みますか。,How much should I take at a time?,at a time は一度にという意味です。
+S117,医療・健康,12,薬局で薬を受け取る,薬剤師,That's how you apply the cream.,このようにクリームを塗ってください。,何日間使えばいいですか。,How many days should I use this for?,期間を日数で確認します。
+S118,医療・健康,12,薬局で薬を受け取る,薬剤師,Any concerns about side effects?,副作用で心配なことはありますか。,眠くなることはありますか。,Can this make me drowsy?,drowsy は眠気がある状態です。
+S119,医療・健康,12,薬局で薬を受け取る,薬剤師,Would you like to ask about storage?,保管について質問がありますか。,冷蔵庫で保管する薬ですか。,Does this need to be kept in the fridge?,fridge は冷蔵庫の口語表現です。
+S120,医療・健康,12,薬局で薬を受け取る,薬剤師,Is there anything else I can help with?,ほかにお手伝いできることはありますか。,使い方を書いていただけますか。,Could you write down the instructions for me?,口頭の説明を後で確認したいときに使います。

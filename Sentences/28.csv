@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S271,人間関係,28,友人を誘う・誘いを断る,友人,Any plans for the weekend?,週末の予定は？,週末に一緒に街へ行かない？,Would you like to go into town this weekend?,go into town は街の中心部へ出ることです。
+S272,人間関係,28,友人を誘う・誘いを断る,友人,When should we go?,いつ行こうか。,土曜日の午後はどう？,How about Saturday afternoon?,How about で日時を提案します。
+S273,人間関係,28,友人を誘う・誘いを断る,友人,Where should we meet up?,どこで待ち合わせる？,図書館の前で会おう。,Let's meet outside the library.,outside で建物の外と指定します。
+S274,人間関係,28,友人を誘う・誘いを断る,友人,I'm booking a table for us.,席を予約しておくよ。,ほかの友達も誘っていい？,Is it okay if I invite a friend too?,先に人数の変更を相談します。
+S275,人間関係,28,友人を誘う・誘いを断る,友人,Do you want to join us for dinner?,夕食、一緒にどう？,誘ってくれてありがとう。ぜひ行きたい。,Thanks for inviting me. I'd love to come.,誘いへの感謝と返事をまとめます。
+S276,人間関係,28,友人を誘う・誘いを断る,友人,Are you free this evening?,今晩は空いてる？,ごめん、今夜は先約があるんだ。,"Sorry, I've already got plans tonight.",予定の詳細を言わずに断れます。
+S277,人間関係,28,友人を誘う・誘いを断る,友人,We're going dancing. Want to join us?,踊りに行くけど、一緒にどう？,今回はやめておくね。また誘ってね。,"I'll sit this one out, but ask me again sometime.",sit this one out は今回は参加しないという意味です。
+S278,人間関係,28,友人を誘う・誘いを断る,友人,How about that new restaurant?,あの新しいレストランはどう？,もう少し安いお店にしない？,Could we pick somewhere a bit cheaper?,a bit で提案を和らげます。
+S279,人間関係,28,友人を誘う・誘いを断る,友人,Are you almost here?,もうすぐ着く？,10分くらい遅れそうです。,I'm running about ten minutes late.,running late で到着の遅れを伝えます。
+S280,人間関係,28,友人を誘う・誘いを断る,友人,Thanks for coming along!,来てくれてありがとう！,今日は楽しかった。また会おうね。,I had a great time today. Let's do this again.,楽しかった気持ちと次の誘いを伝えます。

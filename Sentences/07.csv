@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S061,住生活,07,部屋探しと賃貸契約,物件の担当者,Are you calling about the listing?,物件情報を見てのお電話ですか。,掲載されていた部屋はまだ空いていますか。,Is the room you advertised still available?,available で空室か確認します。
+S062,住生活,07,部屋探しと賃貸契約,物件の担当者,When would you like to come by?,いつ見にいらっしゃいますか。,金曜日に内見できますか。,Could I see the room on Friday?,内見の希望日を提案します。
+S063,住生活,07,部屋探しと賃貸契約,物件の担当者,The rent is paid monthly.,家賃は月払いです。,光熱費は家賃に含まれますか。,Are utilities included in the rent?,utilities は電気や水道などの費用です。
+S064,住生活,07,部屋探しと賃貸契約,物件の担当者,We ask for a deposit before you move in.,入居前に保証金をお願いしています。,保証金はいくらですか。,How much is the security deposit?,家賃とは別の預け金です。
+S065,住生活,07,部屋探しと賃貸契約,物件の担当者,Do you have your own furniture?,家具はお持ちですか。,家具付きの部屋を探しています。,I'm looking for a furnished room.,furnished は家具付きです。
+S066,住生活,07,部屋探しと賃貸契約,物件の担当者,How long are you hoping to stay?,どのくらい住む予定ですか。,半年だけ借りることはできますか。,Would a six-month lease be possible?,lease は賃貸契約です。
+S067,住生活,07,部屋探しと賃貸契約,物件の担当者,The kitchen is communal.,キッチンは共用です。,キッチンは何人で共有しますか。,How many people share the kitchen?,communal は共同利用を意味します。
+S068,住生活,07,部屋探しと賃貸契約,物件の担当者,The current tenant is moving out soon.,今の入居者はもうすぐ退去します。,いつから入居できますか。,What's the earliest I could move in?,earliest で最も早い日を尋ねます。
+S069,住生活,07,部屋探しと賃貸契約,物件の担当者,Are you ready to sign today?,今日署名できますか。,契約書を持ち帰って読んでもいいですか。,Can I take the contract home to read it?,考える時間が必要なときに使います。
+S070,住生活,07,部屋探しと賃貸契約,物件の担当者,Any questions about the end of the lease?,契約終了について質問はありますか。,退去は何日前までに知らせますか。,How much notice do I need to give before moving out?,notice は事前の通知です。

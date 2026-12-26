@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S221,大学生活,23,講義とゼミでの発言,担当教員,Let's move on to the next point.,次の話題に移りましょう。,質問してもよろしいですか。,Could I ask a question about that?,話題が変わる前に一言添えます。
+S222,大学生活,23,講義とゼミでの発言,担当教員,Did everyone catch that?,皆さん分かりましたか。,前のスライドに戻っていただけますか。,"Could you go back one slide, please?",one slide で戻る枚数を伝えます。
+S223,大学生活,23,講義とゼミでの発言,担当教員,Does the definition make sense?,定義は分かりましたか。,具体例を一つ挙げていただけますか。,Could you give us a concrete example?,具体化を頼む表現です。
+S224,大学生活,23,講義とゼミでの発言,担当教員,Which part would you like me to explain?,どこを説明してほしいですか。,二つの考え方はどう違いますか。,How are these two ideas different?,違いを尋ねるときの how です。
+S225,大学生活,23,講義とゼミでの発言,担当教員,Has anyone seen this happen?,こんなことを見た人はいますか。,私の経験を話してもいいですか。,Can I share an experience of my own?,自分の体験を話題に加えます。
+S226,大学生活,23,講義とゼミでの発言,担当教員,Any other thoughts?,ほかに意見はありますか。,さっきの意見に一つ付け加えたいです。,I'd like to add something to that point.,add to で他の人の発言に続けます。
+S227,大学生活,23,講義とゼミでの発言,担当教員,Why might students choose this option?,なぜ学生はこの選択をするのでしょう。,理由の一つは費用だと思います。,I think cost is one reason.,one reason で複数ある理由の一つを挙げます。
+S228,大学生活,23,講義とゼミでの発言,担当教員,Does everyone agree with that view?,全員その考えに賛成ですか。,別の見方もあると思います。,I think there's another way to look at it.,別の視点を切り出す言い方です。
+S229,大学生活,23,講義とゼミでの発言,担当教員,What do you think about this?,これについてどう思いますか。,少し考える時間をいただけますか。,Could I have a moment to think?,すぐ答えが浮かばないときに使います。
+S230,大学生活,23,講義とゼミでの発言,担当教員,That's all for today's lecture.,今日の講義はここまでです。,この資料は後で見られますか。,Will these slides be available afterwards?,afterwards は後でという意味です。

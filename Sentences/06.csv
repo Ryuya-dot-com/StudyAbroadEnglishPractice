@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S051,住生活,06,ホームステイ,ホストファミリー,Welcome to our home!,我が家へようこそ。,迎えてくださってありがとうございます。,Thank you for having me.,滞在先での感謝を伝える表現です。
+S052,住生活,06,ホームステイ,ホストファミリー,Come on in!,さあ、入って。,靴はここで脱ぎますか。,Should I take my shoes off here?,家ごとの習慣を尋ねます。
+S053,住生活,06,ホームステイ,ホストファミリー,Let's talk about meals.,食事について話しましょう。,普段何時に夕食を食べますか。,What time do you usually have dinner?,usually を入れて普段の予定を聞きます。
+S054,住生活,06,ホームステイ,ホストファミリー,Will you be home for dinner?,夕食は家で食べますか。,今夜は友達と外で食べます。,I'm eating out with friends tonight.,eat out は外食することです。
+S055,住生活,06,ホームステイ,ホストファミリー,Please let us know if your plans change.,予定が変わったら知らせてね。,遅くなるときはメッセージを送ります。,I'll text you if I'm going to be late.,text は動詞でも使います。
+S056,住生活,06,ホームステイ,ホストファミリー,We're about to start cooking.,これから料理するところです。,夕食の準備を手伝いましょうか。,Can I help get dinner ready?,get dinner ready は夕食の準備です。
+S057,住生活,06,ホームステイ,ホストファミリー,Feel free to do your laundry here.,ここで自由に洗濯してね。,洗濯機の使い方を教えてもらえますか。,Could you show me how to use the washing machine?,実演を頼むときの show me how です。
+S058,住生活,06,ホームステイ,ホストファミリー,We share this bathroom.,この浴室は共用です。,朝シャワーを使ってもいいですか。,Would it be okay if I took a shower in the morning?,控えめに許可を求める言い方です。
+S059,住生活,06,ホームステイ,ホストファミリー,Is that something you brought from home?,それは自分の国から持ってきたもの？,日本から小さなお土産を持ってきました。,I brought you a little something from Japan.,a little something はささやかな贈り物です。
+S060,住生活,06,ホームステイ,ホストファミリー,We're going hiking on Saturday. Want to come?,土曜日にハイキングに行くけど、一緒にどう？,週末の予定にぜひご一緒したいです。,I'd love to join you this weekend.,I'd love to で喜んで応じます。

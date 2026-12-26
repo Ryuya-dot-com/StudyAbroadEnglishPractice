@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S181,食生活・買い物,19,カフェとレストラン,店員,Do you have a reservation?,ご予約はありますか。,二人です。予約はしていません。,"A table for two, please. We don't have a booking.",人数は a table for の後ろに入れます。
+S182,食生活・買い物,19,カフェとレストラン,店員,We're full at the moment.,今は満席です。,待ち時間はどのくらいですか。,How long is the wait?,wait は名詞で待ち時間にもなります。
+S183,食生活・買い物,19,カフェとレストラン,店員,Are you ready to order?,注文はお決まりですか。,あと少し時間をいただけますか。,Could we have another minute?,メニューをもう少し見たいときに使います。
+S184,食生活・買い物,19,カフェとレストラン,店員,Would you like help choosing?,選ぶのをお手伝いしましょうか。,おすすめは何ですか。,What would you recommend?,相手のおすすめを丁寧に聞きます。
+S185,食生活・買い物,19,カフェとレストラン,店員,What can I get you?,何になさいますか。,チキンサンドをお願いします。,"I'll have the chicken sandwich, please.",I'll have は注文の定番です。
+S186,食生活・買い物,19,カフェとレストラン,店員,How would you like your salad served?,サラダはどのようにお出ししますか。,ドレッシングは別添えでお願いします。,Could I have the dressing on the side?,on the side は別添えです。
+S187,食生活・買い物,19,カフェとレストラン,店員,Is that for here or to go?,店内ですか、お持ち帰りですか。,持ち帰りでお願いします。,"To go, please.",英国や豪州では takeaway も使います。
+S188,食生活・買い物,19,カフェとレストラン,店員,Still or sparkling water?,炭酸なしですか、炭酸入りですか。,水道水をいただけますか。,"Could we have some tap water, please?",tap water を希望するときの言い方です。
+S189,食生活・買い物,19,カフェとレストラン,店員,Here's your salad.,サラダをお持ちしました。,私が頼んだのはスープです。,"I ordered the soup, actually.",間違いに気づいたときに伝えます。
+S190,食生活・買い物,19,カフェとレストラン,店員,Will you be paying together?,お会計はご一緒ですか。,別々に払えますか。,Could we pay separately?,separately は別々にという意味です。

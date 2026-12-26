@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S291,人間関係,30,サークルと友人づくり,サークルのメンバー,Are you interested in joining our club?,入会に興味がありますか。,初めてでも参加できますか。,Can I join even if I'm a beginner?,even if で初心者でもよいか聞きます。
+S292,人間関係,30,サークルと友人づくり,サークルのメンバー,Ready to become a member?,入会しますか。,一度見学してもいいですか。,Could I watch a session before I sign up?,sign up は参加登録をすることです。
+S293,人間関係,30,サークルと友人づくり,サークルのメンバー,What would you like to know about our schedule?,予定について何を知りたいですか。,週に何回集まりますか。,How many times a week do you meet?,頻度を週単位で尋ねます。
+S294,人間関係,30,サークルと友人づくり,サークルのメンバー,Do you have any questions about membership?,入会について質問はありますか。,参加費はかかりますか。,Is there a fee to join?,fee to join は入会にかかる費用です。
+S295,人間関係,30,サークルと友人づくり,サークルのメンバー,See you at practice on Tuesday.,火曜日の練習で会いましょう。,何か持っていくものはありますか。,Do I need to bring anything?,持ち物を確認する一言です。
+S296,人間関係,30,サークルと友人づくり,サークルのメンバー,We share updates in our group chat.,連絡はグループチャットでしているよ。,グループチャットに追加してもらえますか。,Could you add me to the group chat?,add someone to で参加を頼みます。
+S297,人間関係,30,サークルと友人づくり,交流会の参加者,What brings you to the language exchange?,言語交流会には何をしに来たの？,日本語を練習したい人を探しています。,I'm looking for someone who wants to practice Japanese.,who の後で探している人を説明します。
+S298,人間関係,30,サークルと友人づくり,交流会の参加者,Which language shall we use?,どちらの言語で話そうか。,英語と日本語を交互に話しませんか。,Shall we switch between English and Japanese?,switch between で使い分けを提案します。
+S299,人間関係,30,サークルと友人づくり,友人,I've been into photography for years.,何年も写真に夢中なんだ。,その趣味はどうやって始めたの？,How did you get into that hobby?,get into は興味を持ち始めることです。
+S300,人間関係,30,サークルと友人づくり,友人,It'd be great to stay in touch.,これからも連絡を取りたいね。,連絡先を交換しない？,Would you like to exchange contact details?,相手の希望を尋ねながら提案します。

@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S241,大学生活,25,教員への相談と欠席連絡,担当教員,Would you like to discuss this after class?,授業後に相談したいですか。,オフィスアワーはいつですか。,When are your office hours?,office hours は学生が教員に相談できる時間です。
+S242,大学生活,25,教員への相談と欠席連絡,担当教員,Would you like to talk about it here?,ここで話しますか。,個別にお話しする時間をいただけますか。,Could we arrange a time to speak privately?,privately で個別の相談を希望します。
+S243,大学生活,25,教員への相談と欠席連絡,担当教員,When are you available this week?,今週いつ空いていますか。,水曜の午後なら空いています。,I'm free on Wednesday afternoon.,free は予定が空いていることです。
+S244,大学生活,25,教員への相談と欠席連絡,担当教員,Will you be joining us today?,今日は参加できますか。,体調不良で今日は出席できません。,I'm not feeling well and can't make it to class today.,make it to class は授業に出席することです。
+S245,大学生活,25,教員への相談と欠席連絡,担当教員,You missed our last session.,前回の授業を欠席しましたね。,欠席した分は何をすれば補えますか。,How can I catch up on what I missed?,catch up は遅れを取り戻すことです。
+S246,大学生活,25,教員への相談と欠席連絡,担当教員,Thanks for letting me know you'll be away.,欠席の連絡をありがとう。,欠席届は必要ですか。,Do I need to submit an absence form?,必要な手続きを確認します。
+S247,大学生活,25,教員への相談と欠席連絡,担当教員,What would you like to cover today?,今日は何について相談しますか。,レポートのコメントについて伺いたいです。,I'd like to discuss the feedback on my paper.,feedback は助言や講評です。
+S248,大学生活,25,教員への相談と欠席連絡,担当教員,There are a few areas you could improve.,改善できる点がいくつかあります。,どこを最初に改善すべきですか。,What should I work on first?,work on は改善に取り組むことです。
+S249,大学生活,25,教員への相談と欠席連絡,担当教員,What kind of help would you like?,どんなサポートが必要ですか。,下書きを見ていただくことは可能ですか。,Would you be able to look at my draft?,draft は下書きです。
+S250,大学生活,25,教員への相談と欠席連絡,担当教員,Let me know how it goes.,その後どうなったか教えてください。,今日伺ったことを試してみます。,I'll try what you suggested today.,相談を締めくくるときに使います。

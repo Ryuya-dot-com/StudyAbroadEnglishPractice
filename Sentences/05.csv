@@ -1,0 +1,11 @@
+id,area,section,section_title,role,prompt,translation,japanese,english,note
+S041,住生活,05,学生寮への入居,寮の受付,What brings you to the housing office?,寮の窓口にどんなご用ですか。,今日から入寮する予定です。,I'm moving into the dorm today.,move in で入居を表します。
+S042,住生活,05,学生寮への入居,寮の受付,What name is the booking under?,予約のお名前は何ですか。,予約は田中の名前です。,The booking is under Tanaka.,under に続けて予約名を伝えます。
+S043,住生活,05,学生寮への入居,寮の受付,May I see your student ID?,学生証を見せてもらえますか。,学生証はまだ受け取っていません。,I haven't picked up my student ID yet.,pick up は受け取りに行くことです。
+S044,住生活,05,学生寮への入居,寮の受付,Your room is ready now.,お部屋の準備ができました。,部屋の鍵はどこでもらえますか。,Where can I pick up my room key?,カード式なら key card です。
+S045,住生活,05,学生寮への入居,寮の受付,Here's your room key.,お部屋の鍵です。,この鍵で正面玄関も開きますか。,Does this key open the main entrance too?,too を添えて用途を確認します。
+S046,住生活,05,学生寮への入居,寮の受付,Check-in starts at three.,入寮手続きは3時からです。,荷物を少し預けてもいいですか。,Could I leave my bags here for a while?,for a while はしばらくの間です。
+S047,住生活,05,学生寮への入居,寮の受付,There's a laundry room in your building.,建物内に洗濯室があります。,洗濯室は何階ですか。,Which floor is the laundry room on?,階を尋ねるときは which floor です。
+S048,住生活,05,学生寮への入居,寮の受付,Do you need help getting online?,ネット接続でお困りですか。,寮のネットに接続するにはどうすればいいですか。,How do I connect to the dorm Wi-Fi?,connect to の後に接続先が続きます。
+S049,住生活,05,学生寮への入居,寮の受付,Are you expecting a delivery?,配達の予定がありますか。,小包はどこで受け取りますか。,Where do I collect packages?,collect は窓口で受け取ることです。
+S050,住生活,05,学生寮への入居,寮の受付,The office closes at five.,窓口は5時に閉まります。,夜間の連絡先を教えてください。,Who can I contact after hours?,after hours は営業時間外です。
