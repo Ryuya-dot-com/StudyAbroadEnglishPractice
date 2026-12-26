@@ -88,6 +88,16 @@
     "translation": "2番ホームから出ます。"
   },
   "05": {
+    "guide": {
+      "label": "UCLAの学生寮",
+      "video": "CZ4vhdGJCHw",
+      "start": 254,
+      "end": 415,
+      "goal": "友達の寮を訪ねる場面です。初めて住む建物なら、鍵について何を確かめたいですか。",
+      "task": "寮に着いたら、鍵を使える場所をもう一つ確認してみましょう。",
+      "example": "Can I use this key to get into the laundry room?",
+      "meaning": "この鍵で洗濯室に入れますか。"
+    },
     "title": "寮の受付で鍵を受け取る",
     "turns": [
       {
@@ -112,6 +122,16 @@
     "translation": "はい、両方のドアに使えます。"
   },
   "06": {
+    "guide": {
+      "label": "ホストファミリーとの距離を縮める",
+      "video": "Oo9F6qGREFc",
+      "start": 132,
+      "end": 246,
+      "goal": "留学経験者がホストファミリーとの付き合い方を語ります。夕食を一緒に取れない日は、どう伝えますか。",
+      "task": "今夜は外食します。代わりに一緒に食事ができる日を提案しましょう。",
+      "example": "Could we have dinner together tomorrow instead?",
+      "meaning": "代わりに明日、一緒に夕食を食べられますか。"
+    },
     "title": "ホストに外食の予定を伝える",
     "turns": [
       {
@@ -420,6 +440,16 @@
     "translation": "そのプランの国際通話料金を確認しましょう。"
   },
   "18": {
+    "guide": {
+      "label": "デンマークのスーパー",
+      "video": "merts2Aeuns",
+      "start": 138,
+      "end": 250,
+      "goal": "休日にスーパーを訪れます。自分が買ってみたいものを一つ決め、レジでのやり取りを想像しましょう。",
+      "task": "レジで袋を持っていないことに気付きました。袋を一枚頼みましょう。",
+      "example": "Could I have a bag, please?",
+      "meaning": "袋を一枚もらえますか。"
+    },
     "title": "スーパーで支払いを済ませる",
     "turns": [
       {
@@ -438,6 +468,16 @@
     "translation": "はい、レシートをどうぞ。"
   },
   "19": {
+    "guide": {
+      "label": "デンマークで友達と外食",
+      "video": "merts2Aeuns",
+      "start": 477,
+      "end": 565,
+      "goal": "留学中にお寿司を食べる場面です。現地で友達と外食するなら、何を注文してみたいですか。",
+      "task": "注文例の料理を、自分が食べてみたい料理に替えてみましょう。",
+      "example": "I'll have the salmon sushi, please.",
+      "meaning": "サーモンのお寿司をお願いします。"
+    },
     "title": "レストランで席を確保して注文する",
     "turns": [
       {
@@ -535,6 +575,16 @@
     "translation": "はい。キャンセル待ちのリンクを送ります。"
   },
   "23": {
+    "guide": {
+      "label": "デンマークの大学の授業",
+      "video": "x8e-kSFE9Ko",
+      "start": 64,
+      "end": 188,
+      "goal": "オーフス大学の授業の様子を見て、説明についていけなくなったときに何を聞きたいか考えましょう。",
+      "task": "授業で知らない用語が出てきました。短い説明を頼んでみましょう。",
+      "example": "Could you explain that term in simpler words?",
+      "meaning": "その用語をもっと簡単な言葉で説明していただけますか。"
+    },
     "title": "講義のスライドに戻って質問する",
     "turns": [
       {
@@ -611,6 +661,16 @@
     "translation": "いいですね。来週、修正版を持ってきてください。"
   },
   "26": {
+    "guide": {
+      "label": "授業後の大学図書館",
+      "video": "x8e-kSFE9Ko",
+      "start": 306,
+      "end": 400,
+      "goal": "授業が終わり、図書館へ向かいます。慣れない図書館で本を探すとき、どんな助けが欲しいですか。",
+      "task": "借りたい本が貸出中です。予約できるか聞いてみましょう。",
+      "example": "Can I put this book on hold?",
+      "meaning": "この本は予約できますか。"
+    },
     "title": "本の置き場所と貸出期間を確認する",
     "turns": [
       {
@@ -629,6 +689,16 @@
     "translation": "2週間です。返却期限は貸出票にあります。"
   },
   "27": {
+    "guide": {
+      "label": "留学先での友達づくり",
+      "video": "Oo9F6qGREFc",
+      "start": 305,
+      "end": 386,
+      "goal": "留学経験者が友達を作ったきっかけを話します。初めて会う同級生に、自分ならどう声をかけますか。",
+      "task": "昼食に誘う代わりに、一緒にやってみたいことに誘いましょう。",
+      "example": "Would you like to study together after class?",
+      "meaning": "授業の後、一緒に勉強しませんか。"
+    },
     "title": "初対面の同級生と昼食の約束をする",
     "turns": [
       {
@@ -656,6 +726,16 @@
     "translation": "正午に食堂の前で会おう。"
   },
   "28": {
+    "guide": {
+      "label": "デンマークの休日と友人との合流",
+      "video": "merts2Aeuns",
+      "start": 398,
+      "end": 477,
+      "goal": "休日に友達と合流します。自分ならどこへ行きたいですか。待ち合わせ場所も決めてみましょう。",
+      "task": "土曜に予定が入りました。相手の都合を聞きながら別の日を提案しましょう。",
+      "example": "I can't make it on Saturday. How about Sunday morning?",
+      "meaning": "土曜日は行けません。日曜日の朝はどうですか。"
+    },
     "title": "週末の外出を計画する",
     "turns": [
       {
@@ -681,6 +761,16 @@
     "translation": "いいよ。駅の近くのカフェに行こう。"
   },
   "29": {
+    "guide": {
+      "label": "UCLAの学生の部屋",
+      "video": "CZ4vhdGJCHw",
+      "start": 49,
+      "end": 166,
+      "goal": "学生が自分の部屋を案内します。誰かと暮らすなら、どこを一緒に片付けるとよさそうですか。",
+      "task": "掃除の担当は決まりました。次はいつ一緒に片付けるか相談しましょう。",
+      "example": "Could we clean the kitchen together on Sundays?",
+      "meaning": "日曜日に一緒に台所を掃除しませんか。"
+    },
     "title": "掃除と共用品の分担を決める",
     "turns": [
       {
@@ -704,6 +794,16 @@
     "translation": "分かった。夕食のすぐ後に洗うね。"
   },
   "30": {
+    "guide": {
+      "label": "米国の大学でクラブに参加",
+      "video": "_YzwH_XW9qg",
+      "start": 113,
+      "end": 144,
+      "goal": "交換留学中の学生がクラブに参加します。興味のある活動を一つ選び、入る前に聞きたいことを考えましょう。",
+      "task": "見学の日が決まりました。初めてでも迷わないように、待ち合わせ場所を確認しましょう。",
+      "example": "Where should I meet you on Tuesday?",
+      "meaning": "火曜日はどこで会えばいいですか。"
+    },
     "title": "サークル見学の予定を決める",
     "turns": [
       {

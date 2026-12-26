@@ -37,6 +37,17 @@ class StudyMaterials(unittest.TestCase):
                 self.assertNotRegex(i[field], r"[ぁ-んァ-ヶ一-龥]", i["id"])
             self.assertNotEqual(i["english"], i["prompt"])
 
+    def test_video_chapters(self):
+        durations = {"Oo9F6qGREFc": 616, "_YzwH_XW9qg": 839, "x8e-kSFE9Ko": 663,
+                     "merts2Aeuns": 634, "CZ4vhdGJCHw": 542}
+        guides = [s["scene"]["guide"] for s in self.groups if "guide" in s["scene"]]
+        self.assertEqual({g["video"] for g in guides}, set(durations))
+        self.assertEqual(len(guides), 10)
+        self.assertEqual(len({(g["video"], g["start"]) for g in guides}), len(guides))
+        for g in guides:
+            self.assertTrue(0 <= g["start"] < g["end"] <= durations[g["video"]])
+            self.assertTrue(all(g[k].strip() for k in ("label", "goal", "task", "example", "meaning")))
+
     def test_conversations(self):
         self.assertEqual(sum(len(s["scene"]["turns"]) for s in self.groups), 162)
         for group in self.groups:

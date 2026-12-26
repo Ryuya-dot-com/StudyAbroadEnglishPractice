@@ -7,8 +7,8 @@
   <meta name="description" content="受診、銀行、大学生活など留学先で使う英語360表現。例文確認、日本語からの発話、応答練習、36場面の連続会話練習ができます。">
   <title>留学生活で使う英語表現の練習 | Study Abroad English Practice</title>
   <link rel="icon" href="icon.svg?v=5" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="app.js?v=7" defer></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="app.js?v=8" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
@@ -97,6 +97,11 @@
             <span class="select"><select id="scene-select"></select><span class="choice" id="scene-select-value" aria-hidden="true"></span></span>
             <small>留学生役で順に答えます。相手の台詞は応答例に沿って続きます。</small>
           </label>
+          <button type="button" id="guide-open" aria-haspopup="dialog" aria-controls="guide-dialog" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 9 5 3-5 3Z"/></svg>
+            <span id="guide-caption">動画で留学生活を体験</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
           <label class="row switch-row" id="listen-choice" hidden>
             <span><strong>相手の声と応答例を自動再生</strong><small id="listen-help"></small></span>
             <input type="checkbox" id="listen-auto" role="switch" aria-label="相手の声と応答例を自動再生" aria-describedby="listen-help">
@@ -288,6 +293,15 @@
           <div><dt id="hard-title">言えなかった</dt><dd id="count-hard"></dd></div>
           <div><dt>未評価</dt><dd id="count-none"></dd></div>
         </dl>
+        <section id="follow-up" aria-labelledby="follow-title" hidden>
+          <h2 id="follow-title">自分のことばで言ってみよう</h2>
+          <p id="follow-task"></p>
+          <details id="follow-answer" class="explanation">
+            <summary>英語の一例を見る</summary>
+            <p id="follow-example" lang="en"></p>
+            <p id="follow-meaning"></p>
+          </details>
+        </section>
         <div class="actions">
           <button id="review" type="button" class="primary" hidden></button>
           <button id="again" class="secondary" type="button">今回の表現をもう一度練習</button>
@@ -297,6 +311,27 @@
     </section>
     <noscript><p class="error">ブラウザのJavaScriptを有効にしてください。</p></noscript>
   </main>
+  <dialog id="guide-dialog" aria-labelledby="guide-title">
+    <form method="dialog" class="guide-heading">
+      <h2 id="guide-title">動画で留学生活を体験</h2>
+      <button class="plain" aria-label="閉じる" autofocus>閉じる</button>
+    </form>
+    <label>見たい場面
+      <span class="select"><select id="guide-select"></select><span class="choice" id="guide-label" aria-hidden="true"></span></span>
+    </label>
+    <div aria-live="polite">
+      <p id="guide-goal"></p>
+      <a id="guide-video" target="_blank" rel="noopener noreferrer" aria-describedby="guide-origin">YouTubeで見る<span id="guide-time"></span></a>
+      <small id="guide-origin">文部科学省「トビタテ！」公式。見どころから別タブで開きます。視聴は任意です。</small>
+      <div class="guide-preview">
+        <small>自分が留学生なら</small>
+        <strong id="guide-scene"></strong>
+      </div>
+    </div>
+    <button id="guide-use" type="button" class="primary">この会話を選ぶ</button>
+    <small>検索と範囲を解除します。練習は次の画面で開始します。</small>
+    <small>会話は教材用に作成した例です。</small>
+  </dialog>
   <dialog id="play-dialog" aria-labelledby="play-heading">
     <h2 id="play-heading">音声・速度・自動送り</h2>
     <div id="dialog-fields"></div>
