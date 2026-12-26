@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S141,金融・契約,15,海外送金と振り込み,銀行員,Do you expect any international transfers?,海外との送金はありますか。,日本から送金を受け取れますか。,Can I receive money transfers from Japan?,receive は受け取る側です。
-S142,金融・契約,15,海外送金と振り込み,銀行員,Your family can transfer the money directly.,ご家族から直接送金できます。,家族にどの口座情報を伝えればいいですか。,Which bank details will my family need to send me money?,bank details は送金に必要な銀行情報です。
-S143,金融・契約,15,海外送金と振り込み,銀行員,Are you asking about incoming payments?,入金についてのご質問ですか。,受取手数料はかかりますか。,Is there a fee for receiving the money?,incoming は自分の口座に入る側です。
-S144,金融・契約,15,海外送金と振り込み,銀行員,Are you exchanging yen for dollars?,円からドルへの両替ですか。,今日の為替レートを教えてください。,What exchange rate would I get today?,exchange rate は通貨の交換比率です。
-S145,金融・契約,15,海外送金と振り込み,銀行員,Would you like a breakdown of the costs?,費用の内訳をご希望ですか。,全部でいくらかかりますか。,"How much will it cost in total, including fees?",including fees で手数料込みと指定します。
-S146,金融・契約,15,海外送金と振り込み,銀行員,Delivery times vary by destination.,送金にかかる時間は送金先によって異なります。,相手の口座に届くまで何日かかりますか。,How many days will it take to reach their account?,reach は到着することです。
-S147,金融・契約,15,海外送金と振り込み,銀行員,Is this a one-time payment?,今回だけのお支払いですか。,家賃を毎月自動で振り込みたいです。,I'd like to set up a monthly rent payment.,set up で支払いを設定します。
-S148,金融・契約,15,海外送金と振り込み,銀行員,Are the payment details correct?,支払い情報に間違いはありませんか。,振込先の名前を確認したいです。,I'd like to double-check the recipient's name.,recipient は受取人です。
-S149,金融・契約,15,海外送金と振り込み,銀行員,The transfer has gone through.,送金手続きが完了しました。,送金の控えをいただけますか。,Could I have a receipt for the transfer?,go through は処理が通ることです。
-S150,金融・契約,15,海外送金と振り込み,銀行員,Which payment are you calling about?,どの入金についてのお電話ですか。,先週の送金がまだ届いていません。,The money sent last week still hasn't arrived.,still hasn't で未着を伝えます。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S141,金融・契約,15,海外送金と振り込み,銀行員,Let's talk about international transfers.,海外送金についてご案内します。,日本から送金を受け取れますか。,Can I receive money transfers from Japan?,receive は受け取る側です。,日本にいる家族から送金を受け取りたい。,別の言い方,Can my family send me money from Japan?
+S142,金融・契約,15,海外送金と振り込み,銀行員,Your family can transfer the money directly.,ご家族から直接送金できます。,家族にどの口座情報を伝えればいいですか。,Which bank details will my family need to send me money?,bank details は送金に必要な銀行情報です。,送金のため家族に伝える銀行情報を知りたい。,別の言い方,What account information should I give my family?
+S143,金融・契約,15,海外送金と振り込み,銀行員,I can explain the charges for incoming payments.,入金にかかる費用をご説明します。,受取手数料はかかりますか。,Is there a fee for receiving the money?,incoming は自分の口座に入る側です。,海外から送金を受け取る側の手数料を聞く。,別の言い方,Will I be charged for an incoming transfer?
+S144,金融・契約,15,海外送金と振り込み,銀行員,"You're exchanging yen for dollars, I see.",円からドルへの両替ですね。,今日の為替レートを教えてください。,What exchange rate would I get today?,exchange rate は通貨の交換比率です。,円をドルに替える場合の今日のレートを尋ねる。,別の言い方,What's today's rate for yen to dollars?
+S145,金融・契約,15,海外送金と振り込み,銀行員,Would you like a breakdown of the costs?,費用の内訳をご希望ですか。,全部でいくらかかりますか。,"How much will it cost in total, including fees?",including fees で手数料込みと指定します。,送金の手数料を含む総額を知りたい。,別の言い方,What's the total cost with all the fees?
+S146,金融・契約,15,海外送金と振り込み,銀行員,Delivery times vary by destination.,送金にかかる時間は送金先によって異なります。,相手の口座に届くまで何日かかりますか。,How many days will it take to reach their account?,reach は到着することです。,送金先の口座に入金されるまでの日数を聞く。,別の言い方,When will the money arrive in their account?
+S147,金融・契約,15,海外送金と振り込み,銀行員,Is this a one-time payment?,今回だけのお支払いですか。,いいえ。家賃を毎月自動で振り込みたいです。,No. I'd like to set up a monthly rent payment.,set up で支払いを設定します。,一度だけでなく、家賃を毎月振り込む設定にしたい。,別の言い方,Can I schedule my rent payment to repeat every month?
+S148,金融・契約,15,海外送金と振り込み,銀行員,Are the payment details correct?,支払い情報に間違いはありませんか。,振込先の名前を確認したいです。,I'd like to double-check the recipient's name.,recipient は受取人です。,送金の確定前に受取人の名前を確認したい。,別の言い方,Let me check the recipient's name again.
+S149,金融・契約,15,海外送金と振り込み,銀行員,The transfer has gone through.,送金手続きが完了しました。,送金の控えをいただけますか。,Could I have a receipt for the transfer?,go through は処理が通ることです。,振り込みが完了した。送金の控えが欲しい。,別の言い方,Could you give me confirmation of the transfer?
+S150,金融・契約,15,海外送金と振り込み,銀行員,Which payment are you calling about?,どの入金についてのお電話ですか。,先週の送金がまだ届いていません。,The money sent last week still hasn't arrived.,still hasn't で未着を伝えます。,先週送られたお金が、まだ口座に届かない。,別の言い方,I'm still waiting for a transfer from last week.

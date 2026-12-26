@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S171,食生活・買い物,18,スーパーで買い物,スーパーの店員,Can I help you find anything?,何かお探しですか。,お米を探しています。,I'm looking for rice.,rice の部分を探している品物に替えます。
-S172,食生活・買い物,18,スーパーで買い物,スーパーの店員,You can find the tofu in the chilled section.,豆腐は冷蔵コーナーにあります。,豆腐はどの通路にありますか。,Which aisle is the tofu in?,aisle は売り場の通路です。
-S173,食生活・買い物,18,スーパーで買い物,スーパーの店員,These apples are on sale.,このリンゴは特売です。,これは一個の値段ですか。,Is that the price per item?,per item は1個あたりです。
-S174,食生活・買い物,18,スーパーで買い物,スーパーの店員,Here's the family size.,こちらがファミリーサイズです。,これより小さいサイズはありますか。,Do you have a smaller pack?,pack で商品のひとまとまりを指します。
-S175,食生活・買い物,18,スーパーで買い物,スーパーの店員,We have a special offer this week.,今週は特別価格があります。,二つ買うと安くなりますか。,Is it cheaper if I buy two?,if で条件を付けて尋ねます。
-S176,食生活・買い物,18,スーパーで買い物,スーパーの店員,Would you like a bag?,袋はいりますか。,袋は持ってきました。,I've brought my own bag.,my own で持参したものだと伝えます。
-S177,食生活・買い物,18,スーパーで買い物,スーパーの店員,How would you like to pay?,お支払い方法はどうしますか。,カードで払えますか。,Can I pay by card?,支払い方法を by で示します。
-S178,食生活・買い物,18,スーパーで買い物,スーパーの店員,Is there anything else you need today?,ほかに何か必要ですか。,レシートをお願いします。,"Could I have the receipt, please?",receipt の p は発音しません。
-S179,食生活・買い物,18,スーパーで買い物,スーパーの店員,Is something wrong with the total?,合計額に問題がありますか。,この商品が二重に計上されています。,I think this item was scanned twice.,I think で断定を避けて確認します。
-S180,食生活・買い物,18,スーパーで買い物,スーパーの店員,Do you need a hand with the machine?,機械の操作をお手伝いしましょうか。,セルフレジの使い方を教えてください。,Could you help me use the self-checkout?,self-checkout はセルフレジです。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S171,食生活・買い物,18,スーパーで買い物,スーパーの店員,Can I help you find anything?,何かお探しですか。,お米を探しています。,I'm looking for rice.,rice の部分を探している品物に替えます。,スーパーで米の売り場を探している。,別の言い方,Could you tell me where the rice is?
+S172,食生活・買い物,18,スーパーで買い物,スーパーの店員,You can find the tofu in the chilled section.,豆腐は冷蔵コーナーにあります。,豆腐はどの通路にありますか。,Which aisle is the tofu in?,aisle は売り場の通路です。,豆腐が冷蔵品と分かった。売り場の通路を尋ねる。,別の言い方,Which aisle should I look in for tofu?
+S173,食生活・買い物,18,スーパーで買い物,スーパーの店員,These apples are on sale.,このリンゴは特売です。,これは一個の値段ですか。,Is that the price per item?,per item は1個あたりです。,リンゴの表示価格が1個分か確かめる。,別の言い方,Is that how much one apple costs?
+S174,食生活・買い物,18,スーパーで買い物,スーパーの店員,Here's the family size.,こちらがファミリーサイズです。,これより小さいサイズはありますか。,Do you have a smaller pack?,pack で商品のひとまとまりを指します。,大容量ではなく小さいパックが欲しい。,別の言い方,Does this come in a smaller size?
+S175,食生活・買い物,18,スーパーで買い物,スーパーの店員,We have a special offer this week.,今週は特別価格があります。,二つ買うと安くなりますか。,Is it cheaper if I buy two?,if で条件を付けて尋ねます。,特売品を2つまとめて買うと安くなるか尋ねる。,別の言い方,Is there a discount for buying two?
+S176,食生活・買い物,18,スーパーで買い物,スーパーの店員,Would you like a bag?,袋はいりますか。,袋は持ってきました。,I've brought my own bag.,my own で持参したものだと伝えます。,買い物袋を持ってきたので、レジ袋を断る。,袋が欲しければ,"Yes, could I have one bag, please?"
+S177,食生活・買い物,18,スーパーで買い物,スーパーの店員,How would you like to pay?,お支払い方法はどうしますか。,カードで払えますか。,Can I pay by card?,支払い方法を by で示します。,レジでカード払いができるか確認する。,別の言い方,Do you take cards?
+S178,食生活・買い物,18,スーパーで買い物,スーパーの店員,Is there anything else you need today?,ほかに何か必要ですか。,レシートをお願いします。,"Could I have the receipt, please?",receipt の p は発音しません。,会計後にレシートをもらう。,別の言い方,Could I get a receipt?
+S179,食生活・買い物,18,スーパーで買い物,スーパーの店員,Is something wrong with the total?,合計額に問題がありますか。,この商品が二重に計上されています。,I think this item was scanned twice.,I think で断定を避けて確認します。,同じ商品が2回会計に入っているようだ。,別の言い方,It looks like I've been charged twice for this.
+S180,食生活・買い物,18,スーパーで買い物,スーパーの店員,Do you need a hand with the machine?,機械の操作をお手伝いしましょうか。,セルフレジの使い方を教えてください。,Could you help me use the self-checkout?,self-checkout はセルフレジです。,セルフレジの使い方を店員に教えてほしい。,別の言い方,Could you show me how this checkout works?

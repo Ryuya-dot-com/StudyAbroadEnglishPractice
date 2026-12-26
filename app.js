@@ -6,6 +6,7 @@ const labels = { good: "言えた", unsure: "少し迷った", hard: "言えな�
 let sections = [], allSentences = [], selected, queue = [], index = 0;
 let phase = "setup", pausedPhase, duration = 0, remaining = 0, deadline = 0;
 let frame = 0, advanceTimer = 0, audioTimer = 0, revision = 0, player;
+let byId = new Map(), hintUsed = false;
 let studyMode, responseMode, hintOpen, reviewed, favoritesOption, weakOption, order, ratedHere;
 let priorWeak = [], pending, advanceDeadline = 0, advanceLeft = 0;
 // Both apps share a GitHub Pages origin. Never read or overwrite the classroom app's keys.
@@ -52,9 +53,59 @@ function reviewCount(item) {
 
 function matchesFavorite(fav, item) { return fav?.id === item.id; }
 function isFavorite(item) { return favorites.some(fav => matchesFavorite(fav, item)); }
-function needsReview(item) { return ["hard", "unsure"].includes(ratings[item.id]?.value); }
+const modes = {
+  study: ["例文の確認", "分かった", "少し迷った", "分からない"],
+  challenge: ["発話練習", "言えた", "少し迷った", "言えなかった"],
+  response: ["応答練習", "言えた", "少し迷った", "言えなかった"],
+  conversation: ["連続会話", "続けられた", "少し迷った", "難しかった"]
+};
+const isDialogue = () => ["response", "conversation"].includes(choice("mode"));
+const isScene = () => choice("mode") === "conversation";
+const scoreKey = (id, mode = choice("mode")) => mode + ":" + id;
+function ratingOf(item, mode = choice("mode")) {
+  // Legacy records had no mode. Keep their unresolved reviews until rated in this mode.
+  return ratings[scoreKey(item.id, mode)] ?? (mode !== "conversation" && ratings[item.id]?.value !== "good" ? ratings[item.id] : undefined);
+}
+function needsReview(item, mode = choice("mode")) {
+  const score = ratingOf(item, mode);
+  return !!score && (score.value !== "good" || score.hint === true);
+}
 function priority(item) {
-  return { hard: 0, unsure: 1, good: 3 }[ratings[item.id]?.value] ?? 2;
+  const score = ratingOf(item);
+  return score?.value === "hard" ? 0 : needsReview(item) ? 1 : score ? 3 : 2;
+}
+function setLabels() {
+  const [mode, good, unsure, hard] = modes[choice("mode")];
+  Object.assign(labels, {good, unsure, hard});
+  for (const key of Object.keys(labels)) {
+    $(key).textContent = $(key + "-title").textContent = labels[key];
+  }
+  $("rating-legend").textContent = mode + "の自己評価（任意）";
+}
+function ratingText(score) {
+  return labels[score.value] + (score.hint ? "（ヒントあり）" : "");
+}
+function showRating() {
+  const item = queue[index], current = sessionRatings.get(item.id);
+  for (const key of Object.keys(labels)) $(key).setAttribute("aria-pressed", String(current === key));
+  const score = ratingOf(item);
+  $("rating-note").textContent = current && !ratedHere && hintUsed ? "今回はヒントを使いました。再評価できます。"
+    : current && score ? ratingText(score) + (needsReview(item) ? " · 要復習" : " · 記録済み")
+    : hintUsed ? "ヒントありで記録し、要復習に残します"
+    : score ? (ratings[scoreKey(item.id)] ? "前回　" : "旧版　") + ratingText(score)
+    : studyMode ? "意味を理解できたか振り返りましょう" : "自分の言葉で伝われば大丈夫です";
+}
+
+function rate(value) {
+  if (phase !== "answer") return;
+  const id = queue[index].id;
+  sessionRatings.set(id, value);
+  ratings[scoreKey(id)] = { value, time: Date.now(), hint: hintUsed };
+  save("ratings", ratings);
+  ratedHere = true;
+  showRating();
+  if ($("advance").value === "rated" && !player?.onended) scheduleNext(1000);
+  saveSession();
 }
 
 function updatePhraseMeta() {
@@ -95,27 +146,6 @@ function screen(name) {
   window.scrollTo(0, 0);
 }
 
-function showRating() {
-  const item = queue[index];
-  const current = sessionRatings.get(item.id);
-  for (const key of Object.keys(labels)) $(key).setAttribute("aria-pressed", String(current === key));
-  const last = labels[ratings[item.id]?.value];
-  $("rating-note").textContent = current
-    ? (needsReview(item) ? "要復習に追加しました" : "「言えた」と記録しました")
-    : (last ? `前回の自己評価　${last}` : "「少し迷った」「言えなかった」は要復習へ");
-}
-
-function rate(value) {
-  if (phase !== "answer") return;
-  const id = queue[index].id;
-  sessionRatings.set(id, value);
-  ratings[id] = { value, time: Date.now() };
-  save("ratings", ratings);
-  showRating();
-  ratedHere = true;
-  if ($("advance").value === "rated" && !player?.onended) scheduleNext(1000);
-  saveSession();
-}
 
 function stopActivity() {
   revision++;
@@ -140,35 +170,176 @@ function shuffle(items) {
   return result;
 }
 
+// The Japanese index includes common ways of asking for a place or task.
+const keywords = {
+  "01":"飛行機 空港 チェックイン", "02":"空港 パスポート 入国", "03":"空港 ロストバゲージ スーツケース",
+  "04":"交通 乗換 バス 電車", "05":"学生寮 引っ越し", "06":"ホームステイ ホスト",
+  "07":"アパート 家探し 不動産", "08":"故障 修理", "09":"病院 クリニック 医者 通院 診療所 医療 予約 GP",
+  "10":"病院 クリニック 医者 通院 診療所 医療 診察 GP", "11":"病院 クリニック 医療 保険",
+  "12":"薬局 薬剤師 くすり 処方箋", "13":"歯医者 歯科 歯痛", "14":"銀行 口座 開設",
+  "15":"銀行 送金 振込", "16":"銀行 カード", "17":"スマホ スマートフォン 携帯電話 通信",
+  "18":"買い物 スーパー", "19":"飲食店 レストラン 食事", "20":"食事 アレルギー",
+  "21":"買い物 返品", "22":"大学 履修", "23":"大学 授業", "24":"大学 宿題 課題",
+  "25":"大学 先生 教授", "26":"図書館", "27":"友達 自己紹介", "28":"友達 誘い",
+  "29":"同居 シェアハウス", "30":"サークル 部活 友達", "31":"落とし物 忘れ物 なくした 紛失 盗難",
+  "32":"交通 運休 遅延", "33":"緊急時 助けて 緊急連絡 救急", "34":"聞き直し 聞き取れない",
+  "35":"言い換え 意味", "36":"勘違い 誤解"
+};
+const tags = {
+  S083:"のど 喉痛", S091:"通訳 翻訳", S092:"咳 せき", S093:"咳 せき", S098:"眩暈",
+  S099:"アレルギー", S105:"レシート", S121:"歯が痛い", S151:"カード 紛失 なくした 落とした",
+  S152:"カード 紛失", S153:"カード 紛失 なくした 凍結 停止", S154:"カード 紛失 再発行",
+  S159:"ATM 現金 引き出し 引出し", S160:"暗証番号 パスワード", S321:"救急車", S327:"警察 通報"
+};
+const normalize = text => text.normalize("NFKC").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim().toLowerCase();
+function searchIndex(item) {
+  return normalize([item.category, item.area, item.japanese, item.english, item.prompt, item.translation, item.role,
+    item.situation, item.alternative, keywords[item.section], tags[item.id]].join(" "));
+}
+function matches(item, terms) {
+  return terms.every(term => {
+    if (!/[a-z0-9]/.test(term)) return item.searchText.includes(term);
+    const pos = item.searchText;
+    for (let i = pos.indexOf(term); i !== -1; i = pos.indexOf(term, i + 1)) {
+      if ((!/^[a-z0-9]/.test(term) || !/[a-z0-9]/.test(pos[i-1] || "")) &&
+          (!/[a-z0-9]$/.test(term) || !/[a-z0-9]/.test(pos[i+term.length] || ""))) return true;
+    }
+    return false;
+  });
+}
+let preview, hits = [], shownHits = 0;
+function stopPreview() {
+  if (!preview) return;
+  preview.pause();
+  preview = null;
+}
+async function previewAudio(item, status) {
+  stopPreview();
+  const sound = preview = new Audio();
+  sound.src = item[lastVoice === "uk" ? "audioUK" : "audio"];
+  sound.playbackRate = Number($("speed").value);
+  status.textContent = "";
+  const error = () => { if (preview === sound) status.textContent = "音声を再生できません。"; };
+  sound.onerror = error;
+  try { await sound.play(); } catch { error(); }
+}
+
+function moreResults() {
+  const list = $("match-list");
+  const end = Math.min(shownHits + 5, hits.length);
+  for (const item of hits.slice(shownHits, end)) {
+    const details = document.createElement("details");
+    const summary = document.createElement("summary");
+    summary.textContent = item.japanese;
+    const category = document.createElement("small");
+    category.textContent = item.category;
+    const english = document.createElement("p");
+    english.lang = "en";
+    english.textContent = item.english;
+    const listen = document.createElement("button");
+    listen.classList.toggle("plain", true);
+    listen.type = "button";
+    listen.textContent = "英語を聞く";
+    const status = document.createElement("small");
+    status.setAttribute("role","status");
+    listen.addEventListener("click", () => previewAudio(item, status));
+    details.addEventListener("toggle", () => {
+      if (details.open && details.getBoundingClientRect().bottom > $("start").getBoundingClientRect().top)
+        details.scrollIntoView({block:"center"});
+    });
+    details.append(summary, category, english, listen, status);
+    list.append(details);
+  }
+  shownHits = end;
+  $("more-results").hidden = end === hits.length;
+}
+
+const shortcuts = ["hospital", "bank", "transport", "emergency"];
+function showMatches(term, items) {
+  $("matches").hidden = !term;
+  for (const id of shortcuts) $(id).setAttribute("aria-pressed", String(!!term && term === $(id).textContent));
+  $("match-list").replaceChildren();
+  if (!term) return;
+  hits = items;
+  shownHits = 0;
+  $("match-count").textContent = ($("category").value === "all" ? "検索結果 " : "選択した場面内 ") + items.length + "件";
+  $("search-help").textContent = !items.length ? "該当する表現がありません。場面や検索語を変更してください。"
+    : "日本語をタップすると、英語と音声を確認できます。";
+  moreResults();
+}
+
+function selectTerm(value) {
+  $("category").value = "all";
+  $("search").value = value;
+  updateSelection();
+}
+for (const id of shortcuts) $(id).addEventListener("click", () => selectTerm($("search").value === $(id).textContent ? "" : $(id).textContent));
+$("clear-search").addEventListener("click", () => selectTerm(""));
+$("more-results").addEventListener("click", moreResults);
+$("search").addEventListener("keydown", e => {
+  if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); $("search").blur(); }
+});
+
+function conversation(section) {
+  const scene = section.scene;
+  const sentences = scene.turns.map(turn => ({ ...byId.get(turn.id), ...turn, category: section.title }));
+  return {title: scene.title, scene, sceneId: section.id, sentences};
+}
+
 function updateSelection() {
+  stopPreview();
   const category = $("category").value;
-  const section = sections.find((item) => item.id === category);
+  const section = sections.find(item => item.id === category);
   const area = category.startsWith("area-") ? category.slice(5) : "";
-  const normalize = text => text.normalize("NFKC").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim().toLocaleLowerCase();
   const term = normalize($("search").value);
+  const terms = term.split(" ");
   let items = category === "favorites" ? allSentences.filter(isFavorite)
-    : category === "weak" ? allSentences.filter(needsReview)
+    : category === "weak" ? allSentences.filter(item => needsReview(item))
     : section ? section.sentences : area ? allSentences.filter(item => item.area === area) : allSentences;
-  if (term) items = items.filter(item =>
-    normalize([item.category, item.japanese, item.english, item.prompt, item.translation, item.role].join(" ")).includes(term));
+  if (term) items = items.filter(item => matches(item, terms));
+  showMatches(term, items);
   const title = section?.title || area || ({ favorites: "お気に入り", weak: "要復習" }[category] || "すべての場面");
   selected = { title: term ? `${title}の検索結果` : title, sentences: items };
-  const count = Math.min(Number(choice("limit")) || items.length, items.length);
-  $("range").textContent = items.length ? `${items.length}件から${count}問を出題`
-    : category === "weak" && !term ? "「少し迷った」「言えなかった」と記録した表現がここに入ります。"
+  const sceneMode = isScene();
+  if (sceneMode) {
+    const picker = $("scene-select");
+    const last = picker.value;
+    const choices = sections.filter(s => category === "weak" || category === "favorites"
+      ? s.scene.turns.some(t => items.some(item => item.id === t.id))
+      : items.some(item => item.section === s.id));
+    picker.replaceChildren();
+    for (const s of choices) {
+      const opt = document.createElement("option");
+      opt.value = s.id;
+      opt.textContent = s.scene.title + "（" + s.scene.turns.length + "往復）";
+      picker.append(opt);
+    }
+    const picked = choices.find(s => s.id === last) || choices[0];
+    picker.disabled = !picked;
+    picker.value = picked?.id || "";
+    $("scene-select-value").textContent = "該当する会話がありません";
+    selected = picked ? conversation(picked) : {title:"", sentences:[]};
+  }
+  const count = sceneMode ? selected.sentences.length : Math.min(Number(choice("limit")) || items.length, items.length);
+  $("range").textContent = sceneMode && count ? `${selected.title} · ${count}往復を順番に練習`
+    : count ? `${items.length}件から${count}問を出題`
+    : category === "weak" && !term ? "この練習方法で要復習の表現はありません。"
     : "該当する表現がありません。場面や検索語を変更してください。";
-  const minutes = Math.ceil(count * (choice("mode") === "response" ? 18 : 12) / 60);
-  $("selection").textContent = count ? `約${minutes}分 · 途中で終了できます` : "練習する表現を選んでください";
-  $("start-label").textContent = count ? `${count}問で始める` : "練習を始める";
-  $("start").disabled = !items.length;
+  const minutes = Math.ceil(count * (isDialogue() ? 18 : 12) / 60);
+  $("selection").textContent = count ? (sceneMode ? selected.title : `約${minutes}分 · 途中で終了できます`) : "練習する表現を選んでください";
+  $("start-label").textContent = !count ? "練習を始める" : sceneMode ? `会話を始める（${count}往復）` : `${count}問で始める`;
+  $("start").disabled = !count;
   favoritesOption.textContent = `お気に入り (${allSentences.filter(isFavorite).length})`;
-  weakOption.textContent = `要復習 (${allSentences.filter(needsReview).length})`;
+  weakOption.textContent = `要復習 (${allSentences.filter(item => needsReview(item)).length})`;
+  const stats = Object.keys(modes).map(mode => [modes[mode][0], allSentences.filter(item => needsReview(item, mode)).length]);
+  $("review-summary").hidden = !stats.some(([,n]) => n);
+  $("review-summary").textContent = "要復習　" + stats.map(([mode,n]) => mode + " " + n).join(" · ");
   displayChoices();
 }
 
 // Keep native pickers, but let the selected text wrap at large text sizes.
 function displayChoices() {
-  for (const id of ["category", "sort", "voice", "speed", "delay", "advance"]) {
+  for (const id of ["scene-select", "category", "sort", "voice", "speed", "delay", "advance"]) {
     const control = $(id);
     const option = control.selectedOptions[0];
     if (option) $(id + "-value").textContent = option.textContent;
@@ -178,7 +349,11 @@ function displayChoices() {
 function soundOn() { return $("voice").value !== "off"; }
 function updateSettings() {
   $("timing").hidden = choice("mode") === "study";
-  const response = choice("mode") === "response";
+  const response = isDialogue();
+  $("length-picker").hidden = isScene();
+  $("scene-field").hidden = !isScene();
+  $("sort-field").hidden = isScene() || $("play-dialog").open;
+  $("context-choice").hidden = !response;
   $("listen-choice").hidden = !response;
   $("listen-auto").checked = soundOn();
   $("listen-help").textContent = soundOn()
@@ -197,7 +372,7 @@ function updateSettings() {
   $("mute").textContent = soundOn() ? "音声をオフ" : "音声をオン";
   displayChoices();
   const options = [];
-  if ($("sort").value !== "random") options.push($("sort-value").textContent);
+  if (!isScene() && $("sort").value !== "random") options.push($("sort-value").textContent);
   if (soundOn()) options.push($("voice-value").textContent + " " + $("speed").value + "倍");
   if ($("advance").value !== "manual") options.push($("advance-value").textContent);
   $("active-options").hidden = !options.length;
@@ -252,13 +427,13 @@ function replayLabel(text) {
 
 function playAnswer() { return playLine(false); }
 
-async function playLine(partner) {
+async function playLine(partner, example = "audio") {
   if (document.hidden || phase !== (partner ? "thinking" : "answer")) return;
   if (partner && !responseMode) return;
   if (partner && deadline) remaining = Math.max(0, deadline - performance.now());
   stopActivity();
   $("playback-status").classList.toggle("error", false);
-  if (!partner && !soundOn()) { scheduleNext(6000); return; }
+  if (!partner && !soundOn() && example === "audio") { scheduleNext(6000); return; }
   if (partner) $("timer").hidden = $("timer-number").hidden = true;
   const voice = soundOn() ? $("voice").value : lastVoice;
   const item = queue[index], token = revision;
@@ -269,6 +444,7 @@ async function playLine(partner) {
     $("playback-status").textContent = "音声を再生できません。文字だけで続けるか、再生をお試しください。";
     if (partner) {
       $("cue").hidden = false;
+      fitLine("cue");
       $("listen").textContent = "再生を試す";
       $("playback-status").textContent = "相手の声を再生できません。英文を読んで、自分のペースで答えてください。";
     } else replayLabel("再生を試す");
@@ -276,7 +452,7 @@ async function playLine(partner) {
   try {
     // Reuse one media element across questions so the initial playback gesture carries over.
     player ||= new Audio();
-    player.src = item[(partner ? "promptAudio" : "audio") + (voice === "uk" ? "UK" : "")];
+    player.src = item[(partner ? "promptAudio" : example === "manualAudio" ? "audio" : example) + (voice === "uk" ? "UK" : "")];
     player.playbackRate = Number($("speed").value);
     player.preservesPitch = true;
     player.onerror = failed;
@@ -301,19 +477,34 @@ async function playLine(partner) {
 
 function showConversation(answer) {
   $("conversation").hidden = !responseMode;
+  $("cue-controls").hidden = !responseMode || answer;
+  $("speak").hidden = !answer || !(responseMode || studyMode);
+  $("retry-line").hidden = $("answer-audio").hidden = !responseMode;
+  $("situation").hidden = !responseMode || answer || !$("context-on").checked;
   $("japanese").hidden = responseMode && !hintOpen && !answer;
   if (!responseMode) return;
   const item = queue[index];
+  $("situation").textContent = item.situation;
   $("role").textContent = item.role;
   $("cue").textContent = item.prompt;
   $("cue").hidden = !answer && soundOn() && !hintOpen && !$("playback-status").classList.contains("error");
   $("translation").textContent = item.translation;
   $("translation").hidden = !answer && !hintOpen;
-  $("cue-controls").hidden = answer;
+
   $("hint").textContent = hintOpen ? "ヒントを閉じる" : soundOn() ? "英文とヒント" : "ヒント";
   $("hint").setAttribute("aria-expanded", String(hintOpen));
   $("reply-label").hidden = !answer && !hintOpen;
   $("reply-label").textContent = answer ? "あなたの応答例" : "返し方のヒント";
+}
+
+function fitLine(id, keep = id) {
+  const lesson = $("lesson");
+  const bottom = lesson.getBoundingClientRect().bottom;
+  const overflow = $(id).getBoundingClientRect().bottom - bottom;
+  if (overflow > 0 && lesson.scrollHeight > lesson.clientHeight) {
+    const available = $(keep).getBoundingClientRect().top - lesson.getBoundingClientRect().top;
+    lesson.scrollTop += Math.max(0, Math.min(available, Math.ceil(overflow) + 8));
+  }
 }
 
 function startThinkingTime() {
@@ -329,6 +520,7 @@ function showPrompt() {
   stopActivity();
   phase = "thinking";
   $("answer").hidden = $("assessment").hidden = true;
+  $("lesson").scrollTop = 0;
   $("show").hidden = false;
   $("next").hidden = $("next").disabled = true;
   $("toggle-answer").hidden = $("replay").hidden = true;
@@ -342,6 +534,7 @@ function showPrompt() {
   if (wasHiding) $("show").focus();
   if (responseMode && soundOn()) playLine(true);
   else startThinkingTime();
+  if (responseMode) fitLine($("cue").hidden ? "role" : "cue", $("situation").hidden ? "role" : "situation");
   saveSession();
 }
 
@@ -356,11 +549,13 @@ function reveal() {
   $("phase-label").textContent = responseMode ? "会話の例" : studyMode ? "日本語と英語" : "解答例";
   $("english").textContent = item.english;
   $("note").textContent = item.note;
+  $("variant").textContent = item.variant;
+  $("alternative").textContent = item.alternative;
   $("explanation").hidden = !item.note;
   $("answer").hidden = $("assessment").hidden = $("next").hidden = $("next").disabled = false;
   $("toggle-answer").hidden = !studyMode && !responseMode;
   $("toggle-answer").textContent = responseMode ? "もう一度答える" : "英語を隠す";
-  $("replay").hidden = !soundOn();
+  $("replay").hidden = responseMode || !soundOn();
   showRating();
   recordReview();
   if (wasShowing) $("english").focus({ preventScroll: true });
@@ -368,14 +563,7 @@ function reveal() {
     scheduleNext(advanceLeft);
     advanceLeft = 0;
   } else playAnswer();
-  // On short phones, move only the lesson, just enough to fit the answer.
-  const lesson = $("lesson");
-  const bottom = lesson.getBoundingClientRect().bottom;
-  const overflow = $("english").getBoundingClientRect().bottom - bottom;
-  if (overflow > 0 && lesson.scrollHeight > lesson.clientHeight) {
-    const available = $("japanese").getBoundingClientRect().top - lesson.getBoundingClientRect().top;
-    lesson.scrollTop += Math.max(0, Math.min(available, Math.ceil(overflow)));
-  }
+  fitLine("english", "japanese");
   saveSession();
 }
 
@@ -387,7 +575,7 @@ function showPaused(paused) {
   $("pause").setAttribute("aria-label", text);
   $("paused").hidden = !paused;
   $("previous").disabled = paused || index === 0;
-  $("listen").disabled = $("hint").disabled = paused;
+  $("listen").disabled = $("hint").disabled = $("hear-alt").disabled = paused;
 }
 
 function showQuestion(saved) {
@@ -395,6 +583,16 @@ function showQuestion(saved) {
   stopActivity();
   reviewed = saved?.reviewed ?? false;
   hintOpen = saved?.hintOpen === true;
+  hintUsed = saved?.hintUsed === true || hintOpen;
+  $("transcript").hidden = !isScene() || index === 0;
+  $("transcript").open = false;
+  $("lines").replaceChildren();
+  if (isScene()) for (const line of queue.slice(0, index)) {
+    const pair = document.createElement("p");
+    pair.lang = "en";
+    pair.textContent = line.prompt + "\n— " + line.english;
+    $("lines").append(pair);
+  }
   remaining = saved?.remaining ?? duration;
   advanceLeft = 0;
   ratedHere = false;
@@ -404,7 +602,7 @@ function showQuestion(saved) {
   $("position").textContent = `${index + 1} / ${queue.length}`;
   $("session-progress").max = queue.length;
   $("session-progress").value = index + 1;
-  $("next-label").textContent = index === queue.length - 1 ? "練習を終える" : "次へ";
+  $("next-label").textContent = index === queue.length - 1 ? (isScene() ? "会話を終える" : "練習を終える") : "次へ";
   replayLabel("もう一度聞く");
   updatePhraseMeta();
   $("lesson").scrollTop = 0;
@@ -420,6 +618,12 @@ function start(subset) {
   updateSelection();
   if (subset) selected = { title: "今回の要復習", sentences: subset, retry: true };
   if (!selected.sentences.length) { home(); return; }
+  if (isScene()) {
+    queue = selected.sentences;
+    order = "ordered";
+    begin();
+    return;
+  }
   order = subset ? "weak" : $("sort").value;
   queue = order === "random" ? shuffle(selected.sentences) : [...selected.sentences];
   if (order === "alpha") queue.sort((a, b) => a.english.localeCompare(b.english));
@@ -432,17 +636,19 @@ function start(subset) {
 
 function begin(saved) {
   studyMode = choice("mode") === "study";
-  responseMode = choice("mode") === "response";
+  responseMode = isDialogue();
+  stopPreview();
+  setLabels();
   duration = studyMode ? 0 : Number($("delay").value) * 1000;
   shownCount = saved?.shownCount ?? 0;
   $("finish").disabled = !shownCount;
   sessionRatings.clear();
   if (saved) for (const [id, value] of saved.scores) sessionRatings.set(id, value);
-  priorWeak = saved?.priorWeak ?? queue.filter(needsReview).map(item => item.id);
+  priorWeak = saved?.priorWeak ?? queue.filter(item => needsReview(item)).map(item => item.id);
   index = saved?.index ?? 0;
   $("practice-title").textContent = selected.title;
   const orderLabel = { random: "ランダム", ordered: "掲載順", alpha: "ABC順", "learning-level": "表示回数順", weak: "苦手な順" }[order];
-  const mode = studyMode ? "例文の確認" : (responseMode ? "応答練習" : "発話練習") + (duration ? " " + duration / 1000 + "秒" : "");
+  const mode = modes[choice("mode")][0] + (duration ? " " + duration / 1000 + "秒" : "");
   $("order-label").textContent = `${mode} · ${orderLabel}`;
   screen("practice");
   $("practice-title").focus({ preventScroll: true });
@@ -450,7 +656,7 @@ function begin(saved) {
 }
 
 function sessionWeak() {
-  return queue.filter(item => sessionRatings.has(item.id) && sessionRatings.get(item.id) !== "good");
+  return queue.filter(item => sessionRatings.has(item.id) && needsReview(item));
 }
 
 function next() {
@@ -464,22 +670,34 @@ function finish() {
   stopActivity();
   phase = "complete";
   clearSession();
-  $("complete-detail").textContent = `${selected.title} · 表示した表現 ${shownCount}件`;
+  $("complete-detail").textContent = selected.title + " · " + modes[choice("mode")][0] + " " + shownCount + (isScene() ? "往復" : "件");
+  const completed = isScene() && shownCount === queue.length;
+  $("closing").hidden = !completed;
+  if (completed) {
+    $("goodbye").textContent = selected.scene.closing;
+    $("goodbye-ja").textContent = selected.scene.translation;
+    $("closing-status").textContent = "";
+    if (soundOn()) previewAudio(selected.scene,$("closing-status"));
+  }
   for (const key of Object.keys(labels)) {
     $("count-" + key).textContent = [...sessionRatings.values()].filter(value => value === key).length;
   }
   $("count-none").textContent = shownCount - sessionRatings.size;
+  const assisted = queue.filter(item => sessionRatings.has(item.id) && ratingOf(item)?.hint).length;
+  $("assisted-result").hidden = !assisted;
+  $("assisted-result").textContent = `評価したうち${assisted}件はヒントあり。自力で答えるまで要復習に残ります。`;
   const previous = queue.slice(0, shownCount).filter(item => priorWeak.includes(item.id));
-  const improved = previous.filter(item => sessionRatings.get(item.id) === "good").length;
+  const improved = previous.filter(item => sessionRatings.get(item.id) === "good" && !needsReview(item)).length;
   $("review-result").hidden = !previous.length;
   $("review-result").textContent = improved === queue.length
-    ? `復習完了。要復習の${improved}件が「言えた」に変わりました。`
-    : `前回「要復習」だった${previous.length}件のうち、${improved}件で「言えた」を記録しました。`;
+    ? `復習完了。要復習の${improved}件が「${labels.good}」に変わりました。`
+    : `前回「要復習」だった${previous.length}件のうち、${improved}件が要復習から外れました。`;
   const count = sessionWeak().length;
-  $("review").hidden = !count;
+  $("review").hidden = !count || isScene();
   $("review").textContent = `要復習の${count}件を練習する`;
-  $("again").classList.toggle("primary", !count);
-  $("again").classList.toggle("secondary", !!count);
+  $("again").textContent = isScene() ? (count ? `要復習${count}件を含む会話をやり直す` : "この会話をもう一度練習") : "今回の表現をもう一度練習";
+  $("again").classList.toggle("primary", !count || isScene());
+  $("again").classList.toggle("secondary", !!count && !isScene());
   screen("complete");
   $("complete-title").focus();
 }
@@ -493,6 +711,7 @@ function pause() {
   phase = "paused";
   showPaused(true);
   $("playback-status").textContent = "";
+  $("cue-controls").hidden = $("speak").hidden = true;
   $("show").hidden = $("assessment").hidden = true;
   if (pausedPhase === "thinking" || !reviewed) $("answer").hidden = true;
   $("replay").hidden = $("toggle-answer").hidden = $("next").hidden = $("next").disabled = true;
@@ -515,7 +734,7 @@ function saveSession() {
   save(sessionKey, {
     ids: queue.map(item => item.id), index, shownCount, reviewed, priorWeak,
     scores: [...sessionRatings], answer: state === "answer", remaining,
-    hintOpen, mode: choice("mode"), limit: choice("limit"), retry: !!selected.retry,
+    hintOpen, hintUsed, sceneId: selected.sceneId, contextOn: $("context-on").checked, mode: choice("mode"), limit: choice("limit"), retry: !!selected.retry,
     fields: Object.fromEntries(sessionFields.map(key => [key, $(key).value]))
   });
 }
@@ -543,7 +762,9 @@ function showSavedSession() {
       || !Number.isInteger(s.shownCount) || s.shownCount < s.index || s.shownCount > s.ids.length
       || typeof s.reviewed !== "boolean" || typeof s.answer !== "boolean" || typeof s.retry !== "boolean"
       || (s.reviewed && s.index >= s.shownCount)
-      || !["study", "challenge", "response"].includes(s.mode) || !["0", "5", "10"].includes(s.limit)
+      || !Object.hasOwn(modes,s.mode)
+      || (s.mode === "conversation" && !sections.some(section => section.id === s.sceneId
+        && section.scene.turns.map(t => t.id).join() === s.ids.join())) || !["0", "5", "10"].includes(s.limit)
       || !f || typeof f.search !== "string"
       || !sessionFields.every(key => key === "search" || [...$(key).options].some(opt => opt.value === f[key]))
       || !Number.isFinite(s.remaining) || s.remaining < 0 || s.remaining > Number(f.delay) * 1000
@@ -558,7 +779,7 @@ function showSavedSession() {
   setPending(s);
   const current = catalog.get(s.ids[s.index]);
   const sound = { off: "音声なし", us: "米国英語", uk: "英国英語" }[f.voice];
-  $("saved-detail").textContent = `${current.category} · ${s.index + 1} / ${s.ids.length}問 · ${sound}`;
+  $("saved-detail").textContent = `${current.category} · ${modes[s.mode][0]} · ${s.index + 1} / ${s.ids.length}問 · ${sound}`;
 }
 
 function continueSession(restart) {
@@ -567,8 +788,17 @@ function continueSession(restart) {
   for (const name of ["mode", "limit"]) {
     document.querySelector(`input[name="${name}"][value="${pending[name]}"]`).checked = true;
   }
+  $("context-on").checked = pending.contextOn !== false;
   updateSettings();
   updateSelection();
+  if (isScene()) {
+    selected = conversation(sections.find(s => s.id === pending.sceneId));
+    $("scene-select").value = selected.sceneId;
+    queue = selected.sentences;
+    order = "ordered";
+    begin(restart ? undefined : pending);
+    return;
+  }
   const catalog = new Map(allSentences.map(item => [item.id, item]));
   queue = pending.ids.map(id => catalog.get(id));
   if (pending.retry) selected = { title: "今回の要復習", sentences: queue, retry: true };
@@ -577,6 +807,7 @@ function continueSession(restart) {
 }
 
 function home() {
+  stopPreview();
   pause();
   stopActivity();
   phase = "setup";
@@ -592,13 +823,14 @@ $("settings").addEventListener("change", event => {
   if (event.target === $("search")) return;
   if (event.target === $("listen-auto")) $("voice").value = event.target.checked ? lastVoice : "off";
   updateSettings();
-  if (event.target.value === "response" && compact?.matches) {
-    const row = $("listen-choice");
-    if (row.getBoundingClientRect().bottom > $("start").getBoundingClientRect().top) {
-      row.scrollIntoView({ block: "center" });
-    }
+  if (allSentences.length && (event.target.name === "mode" || event.target.name === "limit"
+      || event.target === $("scene-select") || event.target === $("category"))) updateSelection();
+  if (event.target.name === "mode" && isDialogue() && compact?.matches) {
+    const row = isScene() ? $("scene-field") : $("listen-choice");
+    requestAnimationFrame(() => {
+      if (phase === "setup" && !row.hidden) row.scrollIntoView({block:"center"});
+    });
   }
-  if (allSentences.length && (event.target.name === "mode" || event.target.name === "limit" || event.target === $("category"))) updateSelection();
 });
 const compact = window.matchMedia?.("not all and (min-width: 37.5em)");
 if (compact?.matches) $("play-options").open = false;
@@ -608,7 +840,7 @@ compact?.addEventListener?.("change", event => {
 $("continue").addEventListener("click", () => continueSession(false));
 $("restart").addEventListener("click", () => continueSession(true));
 $("again").addEventListener("click", () => {
-  queue = queue.slice(0, shownCount);
+  if (!isScene()) queue = queue.slice(0, shownCount);
   begin();
 });
 $("review").addEventListener("click", () => start(sessionWeak()));
@@ -624,7 +856,8 @@ $("favorite").addEventListener("click", toggleFavorite);
 $("show").addEventListener("click", reveal);
 $("toggle-answer").addEventListener("click", () => {
   remaining = duration;
-  ratedHere = hintOpen = false;
+  ratedHere = hintOpen = hintUsed = false;
+
   $("explanation").open = false;
   showPrompt();
 });
@@ -632,10 +865,16 @@ $("listen").addEventListener("click", () => playLine(true));
 $("hint").addEventListener("click", () => {
   if (!responseMode || phase !== "thinking") return;
   hintOpen = !hintOpen;
+  if (hintOpen) hintUsed = true;
   showConversation(false);
+  fitLine(hintOpen ? "japanese" : "cue", "role");
   saveSession();
 });
 $("search").addEventListener("input", updateSelection);
+$("retry-line").addEventListener("click", () => playLine(false, "promptAudio"));
+$("answer-audio").addEventListener("click", () => playLine(false,"manualAudio"));
+$("hear-alt").addEventListener("click", () => playLine(false,"altAudio"));
+$("hear-closing").addEventListener("click", () => previewAudio(selected.scene, $("closing-status")));
 $("reset-history").addEventListener("click", () => {
   if (confirm("中断位置・表示回数・自己評価を消去しますか？ お気に入りは残ります。")) {
     clearSession();
@@ -676,7 +915,7 @@ $("mute").addEventListener("click", () => {
     if (deadline) remaining = Math.max(0, deadline - performance.now());
     showPrompt();
   } else if (phase === "answer") {
-    $("replay").hidden = !soundOn();
+    $("replay").hidden = responseMode || !soundOn();
     playAnswer();
   }
 });
@@ -695,17 +934,17 @@ $("play-dialog").addEventListener("change", () => {
 });
 $("play-dialog").addEventListener("close", () => {
   $("play-options").append($("play-fields"));
-  $("sort-field").hidden = false;
+  $("sort-field").hidden = isScene();
   if (resumeOnClose) resume();
 });
-document.addEventListener("visibilitychange", () => { if (document.hidden) pause(); });
-window.addEventListener("pagehide", pause);
+document.addEventListener("visibilitychange", () => { if (document.hidden) { stopPreview(); pause(); } });
+window.addEventListener("pagehide", () => { stopPreview(); pause(); });
 document.addEventListener("keydown", (event) => {
   if ($("play-dialog").open) return;
   if (event.repeat || event.isComposing || event.ctrlKey || event.metaKey || event.altKey
       || event.target.isContentEditable || event.target.matches("input, textarea, select, button, a, summary")) return;
   if (!["thinking", "answer", "paused"].includes(phase)) return;
-  const buttons = { ArrowLeft: "previous", ArrowRight: "next", KeyS: responseMode && phase === "thinking" ? "listen" : "replay", KeyF: "favorite", KeyP: "pause" };
+  const buttons = { ArrowLeft: "previous", ArrowRight: "next", KeyS: responseMode && phase === "thinking" ? "listen" : responseMode && phase === "answer" ? "answer-audio" : "replay", KeyF: "favorite", KeyP: "pause" };
   if (event.code.startsWith("Key") && !$("letter-keys").checked) return;
   const id = event.code === "Space" ? (phase === "thinking" ? "show" : "toggle-answer") : buttons[event.code];
   if (id && !$(id).hidden && !$(id).disabled) { event.preventDefault(); $(id).click(); }
@@ -716,32 +955,41 @@ function exportRecords() {
   for (const item of allSentences) {
     const favorite = isFavorite(item);
     const rating = ratings[item.id];
-    if (favorite || rating || reviewCount(item)) {
-      entries.push({ id: item.id, favorite, rating, dates: reviewHistory[historyKey(item)] || [] });
+    const scores = {};
+    for (const mode of Object.keys(modes)) {
+      const score = ratings[scoreKey(item.id,mode)];
+      if (score) scores[mode] = score;
+    }
+    if (favorite || rating || Object.keys(scores).length || reviewCount(item)) {
+      entries.push({ id: item.id, favorite, rating, scores, dates: reviewHistory[historyKey(item)] || [] });
     }
   }
-  return { format: "StudyAbroadEnglish-1", entries };
+  return { format: "StudyAbroadEnglish-2", entries };
 }
-
+function validRating(r) {
+  return r && typeof r.value === "string" && Object.hasOwn(labels,r.value)
+    && Number.isSafeInteger(r.time) && r.time > 0 && (r.hint === undefined || typeof r.hint === "boolean");
+}
 function importRecords(data) {
-  if (data?.format !== "StudyAbroadEnglish-1" || !Array.isArray(data.entries)) throw Error();
-  const catalog = new Map(allSentences.map(item => [item.id, item]));
+  if (!["StudyAbroadEnglish-1","StudyAbroadEnglish-2"].includes(data?.format) || !Array.isArray(data.entries)) throw Error();
   const seen = new Set();
-  for (const { id, dates, favorite, rating } of data.entries) {
-    if (!catalog.has(id) || seen.has(id) || typeof favorite !== "boolean"
+  for (const {id, dates, favorite, rating, scores = {}} of data.entries) {
+    if (!byId.has(id) || seen.has(id) || typeof favorite !== "boolean"
         || !Array.isArray(dates) || !dates.every(d => typeof d === "string" && /^\d{4}-\d\d-\d\d$/.test(d))
-        || (rating !== undefined && (typeof rating?.value !== "string" || !Object.hasOwn(labels, rating.value)
-          || !Number.isSafeInteger(rating.time) || rating.time <= 0))) {
-      throw Error();
-    }
+        || (rating !== undefined && !validRating(rating)) || !scores || typeof scores !== "object" || Array.isArray(scores)
+        || !Object.entries(scores).every(([mode,r]) => Object.hasOwn(modes,mode) && validRating(r))) throw Error();
     seen.add(id);
   }
   if (!confirm(`${seen.size}件の記録をこのブラウザの記録と統合しますか？`)) return;
-  for (const { id, dates, favorite, rating } of data.entries) {
-    const item = catalog.get(id);
-    if (favorite && !isFavorite(item)) favorites.push({ id });
+  for (const {id, dates, favorite, rating, scores = {}} of data.entries) {
+    const item = byId.get(id);
+    if (favorite && !isFavorite(item)) favorites.push({id});
     if (dates.length > reviewCount(item)) reviewHistory[historyKey(item)] = dates;
     if (rating && rating.time > (ratings[id]?.time || 0)) ratings[id] = rating;
+    for (const [mode,r] of Object.entries(scores)) {
+      const key = scoreKey(id,mode);
+      if (r.time > (ratings[key]?.time || 0)) ratings[key] = r;
+    }
   }
   save("history", reviewHistory);
   save("favorites", favorites);
@@ -778,7 +1026,7 @@ async function init() {
   $("loading").classList.toggle("error", false);
   updateSettings();
   try {
-    const response = await fetch("data.json?v=1", { cache: "no-cache", signal: window.AbortSignal?.timeout?.(15000) });
+    const response = await fetch("data.json?v=2", { cache: "no-cache", signal: window.AbortSignal?.timeout?.(15000) });
     if (!response.ok) throw new Error(`Data HTTP ${response.status}`);
     const data = await response.json();
     sections = data.sections;
@@ -786,9 +1034,15 @@ async function init() {
       throw new Error("No valid sections");
     }
     allSentences = sections.flatMap((section) => {
-      section.sentences = section.sentences.map((item) => ({ ...item, category: section.title, area: section.area }));
+      section.sentences = section.sentences.map(item => {
+        const line = { ...item, section: section.id, category: section.title, area: section.area };
+        line.searchText = searchIndex(line);
+        return line;
+      });
       return section.sentences;
     });
+    byId = new Map(allSentences.map(item => [item.id,item]));
+    $("quick").hidden = false;
     $("category").replaceChildren();
     for (const [value, title] of [["all", "すべての場面"], ["weak", "要復習"], ["favorites", "お気に入り"]]) {
       const option = document.createElement("option");

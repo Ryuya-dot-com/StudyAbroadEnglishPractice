@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S081,医療・健康,09,診療所の予約と受付,受付,How can I help you today?,本日はどうされましたか。,診察の予約を取りたいのですが。,"Hi, I'd like to make an appointment to see a doctor.",make an appointment で予約を取ります。
-S082,医療・健康,09,診療所の予約と受付,受付,Have you visited our clinic before?,以前こちらを受診したことはありますか。,こちらで受診するのは初めてです。,This is my first time at your clinic.,初めての受診だと伝えます。
-S083,医療・健康,09,診療所の予約と受付,受付,What's the reason for your visit?,今日はどうされましたか。,昨日から喉が痛いんです。,I've had a sore throat since yesterday.,since で症状が始まった時点を示します。
-S084,医療・健康,09,診療所の予約と受付,受付,When would you like to come in?,いつ受診を希望しますか。,今日はまだ空きがありますか。,Do you have any openings today?,opening は予約の空きです。
-S085,医療・健康,09,診療所の予約と受付,受付,Is there anything you'd like me to go over again?,もう一度確認したいことはありますか。,予約の時間をもう一度お願いします。,Could you please repeat the appointment time?,時刻だけを聞き直す表現です。
-S086,医療・健康,09,診療所の予約と受付,大学の案内係,You look lost. Can I help?,お困りですか。ご案内しましょうか。,学内の診療所はどこですか。,Where is the student health center?,米国の大学で使われる施設名の一例です。
-S087,医療・健康,09,診療所の予約と受付,受付,Would a video appointment work for you?,ビデオ診療でもよいですか。,対面での診察を希望します。,I'd prefer an in-person appointment.,in person は直接会うことです。
-S088,医療・健康,09,診療所の予約と受付,受付,What time would suit you?,何時がご都合よいですか。,午後ならいつでも大丈夫です。,Any time this afternoon works for me.,works for me で都合がいいと伝えます。
-S089,医療・健康,09,診療所の予約と受付,受付,Are you calling to cancel?,キャンセルのお電話ですか。,予約を明日に変更できますか。,Could I reschedule my appointment for tomorrow?,reschedule は日時の変更です。
-S090,医療・健康,09,診療所の予約と受付,受付,Could I have your name and appointment time?,お名前と予約時刻をお願いします。,10時に予約している佐藤です。,I'm Sato. I have an appointment at ten.,受付では名前と時刻をセットで伝えます。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S081,医療・健康,09,診療所の予約と受付,受付,How can I help you today?,本日はどうされましたか。,診察の予約を取りたいのですが。,"Hi, I'd like to make an appointment to see a doctor.",make an appointment で予約を取ります。,大学の診療所に電話し、診察を予約する。,別の言い方,Could I book a doctor's appointment?
+S082,医療・健康,09,診療所の予約と受付,受付,Have you visited our clinic before?,以前こちらを受診したことはありますか。,こちらで受診するのは初めてです。,This is my first time at your clinic.,初めての受診だと伝えます。,この診療所で診察を受けるのは初めて。,以前も受診していたら,"Yes, I came here last month."
+S083,医療・健康,09,診療所の予約と受付,受付,What's the reason for your visit?,今日はどうされましたか。,昨日から喉が痛いんです。,I've had a sore throat since yesterday.,since で症状が始まった時点を示します。,昨日から喉が痛い。受診理由を伝える。,別の言い方,My throat started hurting yesterday.
+S084,医療・健康,09,診療所の予約と受付,受付,When would you like to come in?,いつ受診を希望しますか。,今日はまだ空きがありますか。,Do you have any openings today?,opening は予約の空きです。,今日中の受診を希望し、空き枠を尋ねる。,別の言い方,Is there a time available today?
+S085,医療・健康,09,診療所の予約と受付,受付,Is there anything you'd like me to go over again?,もう一度確認したいことはありますか。,予約の時間をもう一度お願いします。,Could you please repeat the appointment time?,時刻だけを聞き直す表現です。,予約が取れたが、時刻を聞き取れなかった。,別の言い方,What time was the appointment again?
+S086,医療・健康,09,診療所の予約と受付,大学の案内係,You look lost. Can I help?,お困りですか。ご案内しましょうか。,学内の診療所はどこですか。,Where is the student health center?,米国の大学で使われる施設名の一例です。,大学構内で保健センターへの道を尋ねる。,別の言い方,Could you point me toward the campus clinic?
+S087,医療・健康,09,診療所の予約と受付,受付,Would a video appointment work for you?,ビデオ診療でもよいですか。,対面での診察を希望します。,I'd prefer an in-person appointment.,in person は直接会うことです。,オンライン診療を提案されたが、対面を希望する。,オンラインでよければ,"Yes, a video appointment would be fine."
+S088,医療・健康,09,診療所の予約と受付,受付,What time would suit you?,何時がご都合よいですか。,午後ならいつでも大丈夫です。,Any time this afternoon works for me.,works for me で都合がいいと伝えます。,今日の午後ならどの時間にも受診できる。,別の言い方,I'm free all afternoon today.
+S089,医療・健康,09,診療所の予約と受付,受付,Are you calling to cancel?,キャンセルのお電話ですか。,キャンセルではないんです。予約を明日に変更できますか。,Not exactly. Could I reschedule my appointment for tomorrow?,reschedule は日時の変更です。,予約を取り消さず、明日に変更したい。,別の言い方,I'd like to move my appointment to tomorrow.
+S090,医療・健康,09,診療所の予約と受付,受付,Could I have your name and appointment time?,お名前と予約時刻をお願いします。,10時に予約している佐藤です。,I'm Sato. I have an appointment at ten.,受付では名前と時刻をセットで伝えます。,佐藤として午前10時の予約で来院し、受付をする。,別の言い方,My name's Sato. I'm booked in for ten.

@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S011,渡航・到着,02,入国審査と税関,入国審査官,What's the purpose of your visit?,渡航の目的は何ですか。,交換留学のために来ました。,I'm here on a student exchange.,学生としての渡航目的を簡潔に伝えます。
-S012,渡航・到着,02,入国審査と税関,入国審査官,How long will you be staying?,どのくらい滞在しますか。,滞在は九か月の予定です。,I'm planning to stay for nine months.,for の後ろに実際の滞在期間を入れます。
-S013,渡航・到着,02,入国審査と税関,入国審査官,Where will you be staying?,滞在先はどちらですか。,大学の寮に住む予定です。,I'll be staying in a university residence hall.,residence hall は学生寮を表します。
-S014,渡航・到着,02,入国審査と税関,入国審査官,Do you have the full address?,詳しい住所は分かりますか。,住所はこのメールに書いてあります。,The address is in this email.,手元の記録を示すときの表現です。
-S015,渡航・到着,02,入国審査と税関,入国審査官,Can I see your acceptance letter?,入学許可書を見せてもらえますか。,入学許可書はこちらです。,Here's my letter of acceptance.,学校により書類の呼び名は異なります。
-S016,渡航・到着,02,入国審査と税関,入国審査官,When does your course begin?,授業はいつ始まりますか。,来週の月曜日に授業が始まります。,My classes start next Monday.,next Monday の前に on は不要です。
-S017,渡航・到着,02,入国審査と税関,入国審査官,Do you have a return ticket?,帰りの航空券はありますか。,帰りの航空券はまだ予約していません。,I haven't booked my return flight yet.,yet は「まだ」。事実に合わせて答えます。
-S018,渡航・到着,02,入国審査と税関,入国審査官,Have you been here before?,以前こちらに来たことはありますか。,この国に来るのは初めてです。,This is my first visit here.,初めての訪問なら first visit と言えます。
-S019,渡航・到着,02,入国審査と税関,税関職員,Is there anything you'd like to ask about declaring goods?,申告する品物について質問はありますか。,この食品は申告が必要ですか。,Do I need to declare this food?,品物を示して申告の要否を尋ねます。
-S020,渡航・到着,02,入国審査と税関,税関職員,Have you finished the form?,用紙の記入は終わりましたか。,この欄の記入方法を教えてください。,Could you show me how to fill in this section?,section は書類の特定の欄です。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S011,渡航・到着,02,入国審査と税関,入国審査官,What's the purpose of your visit?,渡航の目的は何ですか。,交換留学のために来ました。,I'm here on a student exchange.,学生としての渡航目的を簡潔に伝えます。,交換留学生として入国の目的を説明する。,別の言い方,I'm an exchange student.
+S012,渡航・到着,02,入国審査と税関,入国審査官,How long will you be staying?,どのくらい滞在しますか。,滞在は九か月の予定です。,I'm planning to stay for nine months.,for の後ろに実際の滞在期間を入れます。,留学の予定期間は9か月。,別の言い方,I'll be here for nine months.
+S013,渡航・到着,02,入国審査と税関,入国審査官,Where will you be staying?,滞在先はどちらですか。,大学の寮に住む予定です。,I'll be staying in a university residence hall.,residence hall は学生寮を表します。,留学中は大学の学生寮に滞在する。,別の言い方,I'll be living in a dorm on campus.
+S014,渡航・到着,02,入国審査と税関,入国審査官,Do you have the full address?,詳しい住所は分かりますか。,住所はこのメールに書いてあります。,The address is in this email.,手元の記録を示すときの表現です。,寮の住所をスマホのメールで見せる。,別の言い方,"Yes, let me show you the email."
+S015,渡航・到着,02,入国審査と税関,入国審査官,Can I see your acceptance letter?,入学許可書を見せてもらえますか。,入学許可書はこちらです。,Here's my letter of acceptance.,学校により書類の呼び名は異なります。,大学の入学許可書を係官に渡す。,別の言い方,Of course. Here it is.
+S016,渡航・到着,02,入国審査と税関,入国審査官,When does your course begin?,授業はいつ始まりますか。,来週の月曜日に授業が始まります。,My classes start next Monday.,next Monday の前に on は不要です。,授業開始は次の月曜日。,別の言い方,My course starts next Monday.
+S017,渡航・到着,02,入国審査と税関,入国審査官,Do you have a return ticket?,帰りの航空券はありますか。,帰りの航空券はまだ予約していません。,I haven't booked my return flight yet.,yet は「まだ」。事実に合わせて答えます。,帰国便はまだ予約していない。,予約済みなら,"Yes, my return flight is already booked."
+S018,渡航・到着,02,入国審査と税関,入国審査官,Have you been here before?,以前こちらに来たことはありますか。,この国に来るのは初めてです。,This is my first visit here.,初めての訪問なら first visit と言えます。,この国への渡航は初めて。,別の言い方,"No, I've never been here before."
+S019,渡航・到着,02,入国審査と税関,税関職員,Is there anything you'd like to ask about declaring goods?,申告する品物について質問はありますか。,この食品は申告が必要ですか。,Do I need to declare this food?,品物を示して申告の要否を尋ねます。,持参した食品を税関職員に見せて申告の要否を聞く。,別の言い方,Does this food need to be declared?
+S020,渡航・到着,02,入国審査と税関,税関職員,Have you finished the form?,用紙の記入は終わりましたか。,まだです。この欄の記入方法を教えてください。,Not quite. Could you show me how to fill in this section?,section は書類の特定の欄です。,申告書に書き方が分からない欄が残っている。,別の言い方,I'm stuck on this part. Could you help?

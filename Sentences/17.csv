@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S161,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,What can I help you find today?,今日は何をお探しですか。,現地で使えるシムカードを探しています。,I'm looking for a local SIM card.,local で滞在先用と伝えます。
-S162,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Will you need a new phone?,新しい携帯電話が必要ですか。,このスマホはそのまま使えますか。,Can I use my own phone with this plan?,my own phone は手持ちの端末です。
-S163,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Would you like a contract or a prepaid plan?,契約型とプリペイド式のどちらにしますか。,プリペイド式がいいです。,I'd prefer a prepaid plan.,prepaid は前払いです。
-S164,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,This is our basic plan.,こちらが基本プランです。,月に何ギガ使えますか。,How much data do I get each month?,data はここでは通信容量です。
-S165,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Do you make international calls?,国際電話は使いますか。,日本への通話は料金に含まれますか。,Are calls to Japan included?,included は料金に含まれるという意味です。
-S166,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,This is one of our monthly plans.,こちらは月払いのプランの一つです。,最低契約期間はありますか。,Is there a minimum contract period?,minimum で最短期間を確認します。
-S167,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Your credit is running low.,残高が少なくなっています。,残高の追加方法を教えてください。,How can I top up my balance?,top up は残高を補充することです。
-S168,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Are you switching providers?,会社を乗り換えるのですか。,今の番号を引き継げますか。,Can I keep my current number?,current は現在のという意味です。
-S169,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,What seems to be the problem with your phone?,携帯のどこがおかしいですか。,モバイルデータ通信が使えません。,My mobile data isn't working.,通話と通信のどちらの問題か伝えます。
-S170,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Are you looking to renew your plan?,契約の更新をご希望ですか。,帰国前に解約したいです。,I'd like to cancel my plan before I leave the country.,cancel と renew を区別します。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S161,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,What can I help you find today?,今日は何をお探しですか。,現地で使えるシムカードを探しています。,I'm looking for a local SIM card.,local で滞在先用と伝えます。,留学先で使える現地のSIMカードを買いたい。,別の言い方,Do you sell local SIM cards?
+S162,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Will you need a new phone?,新しい携帯電話が必要ですか。,できれば今のものがいいです。このスマホはそのまま使えますか。,I hope not. Can I use my own phone with this plan?,my own phone は手持ちの端末です。,新しい携帯を買わずに、手持ちの端末を使いたい。,新しい端末も欲しいなら,Yes. What phones do you offer?
+S163,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Would you like a contract or a prepaid plan?,契約型とプリペイド式のどちらにしますか。,プリペイド式がいいです。,I'd prefer a prepaid plan.,prepaid は前払いです。,料金を前払いするプランを希望する。,別の言い方,I'd like to pay in advance.
+S164,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,This is our basic plan.,こちらが基本プランです。,月に何ギガ使えますか。,How much data do I get each month?,data はここでは通信容量です。,基本プランの月間データ容量を聞く。,別の言い方,How much data is included per month?
+S165,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Do you make international calls?,国際電話は使いますか。,はい。日本への通話は料金に含まれますか。,"Yes, I do. Are calls to Japan included?",included は料金に含まれるという意味です。,日本にも電話するため、通話料が含まれるか確認する。,別の言い方,Does this plan cover calls to Japan?
+S166,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,This is one of our monthly plans.,こちらは月払いのプランの一つです。,最低契約期間はありますか。,Is there a minimum contract period?,minimum で最短期間を確認します。,月払いのプランに最低契約期間があるか聞く。,別の言い方,How long do I have to sign up for?
+S167,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Your credit is running low.,残高が少なくなっています。,残高の追加方法を教えてください。,How can I top up my balance?,top up は残高を補充することです。,プリペイドの残高が少ない。チャージ方法を聞く。,別の言い方,How do I add credit to my phone?
+S168,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Are you switching providers?,会社を乗り換えるのですか。,はい。今の番号を引き継げますか。,"Yes, I am. Can I keep my current number?",current は現在のという意味です。,通信会社を変えても今の電話番号を使いたい。,別の言い方,Can I take my number with me?
+S169,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,What seems to be the problem with your phone?,携帯のどこがおかしいですか。,モバイルデータ通信が使えません。,My mobile data isn't working.,通話と通信のどちらの問題か伝えます。,スマホのモバイルデータ通信が使えない。,別の言い方,I can't get online using mobile data.
+S170,金融・契約,17,携帯電話と通信プラン,携帯ショップ店員,Are you looking to renew your plan?,契約の更新をご希望ですか。,いいえ。帰国前に解約したいです。,"No, thanks. I'd like to cancel my plan before I leave the country.",cancel と renew を区別します。,帰国前に携帯の契約を終了したい。,別の言い方,"No, I'd like to end my plan before I go home."

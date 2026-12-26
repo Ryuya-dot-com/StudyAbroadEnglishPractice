@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S101,医療・健康,11,医療費と保険,医療機関の受付,Could you show me your insurance card?,保険証を見せていただけますか。,この保険はここで使えますか。,Do you accept this insurance?,保険証を見せながら確認しましょう。
-S102,医療・健康,11,医療費と保険,医療機関の受付,Do you have your insurance card with you?,保険証をお持ちですか。,保険証はこちらです。,Here's my insurance card.,手渡すときの Here's です。
-S103,医療・健康,11,医療費と保険,医療機関の受付,We can go over the charges now.,ここで料金をご説明できます。,今日はいくら支払うことになりますか。,How much will I need to pay today?,今日支払う金額を聞きます。
-S104,医療・健康,11,医療費と保険,医療機関の受付,We can give you a receipt for your insurer.,保険会社用の領収書をお渡しできます。,あとで自分で保険金を請求するのですか。,Do I need to file a claim myself afterwards?,file a claim は保険金を請求することです。
-S105,医療・健康,11,医療費と保険,医療機関の受付,What kind of receipt do you need?,どんな領収書が必要ですか。,明細付きの領収書をいただけますか。,"Could I get an itemized receipt, please?",itemized は内訳があるという意味です。
-S106,医療・健康,11,医療費と保険,保険会社の担当者,What would you like to check about your coverage?,補償について何を確認しますか。,この検査は保険の対象ですか。,Does my plan cover this test?,cover は費用を補償することです。
-S107,医療・健康,11,医療費と保険,医療機関の受付,We can give you an estimate.,概算ならお伝えできます。,自己負担額はどれくらいですか。,How much will I have to pay out of pocket?,out of pocket は自分で負担する分です。
-S108,医療・健康,11,医療費と保険,医療機関の受付,Which part of the bill is unclear?,請求書のどこが分かりにくいですか。,請求書のこの項目は何ですか。,What's this charge on my bill for?,気になる項目を指しながら尋ねます。
-S109,医療・健康,11,医療費と保険,保険会社の担当者,You can submit the claim online.,請求はオンラインでできます。,申請には何を添付しますか。,What should I attach to my claim?,attach で書類の添付を表します。
-S110,医療・健康,11,医療費と保険,保険会社の担当者,You'll need to fill out this form.,この用紙への記入が必要です。,いつまでに提出すればいいですか。,What's the deadline for submitting the form?,deadline は提出期限です。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S101,医療・健康,11,医療費と保険,医療機関の受付,You mentioned you have insurance.,保険に入っているとおっしゃいましたね。,この保険はここで使えますか。,Do you accept this insurance?,保険証を見せながら確認しましょう。,手元の保険証を示し、この医療機関で使えるか聞く。,別の言い方,Here it is. Can I use this insurance here?
+S102,医療・健康,11,医療費と保険,医療機関の受付,Do you have your insurance card with you?,保険証をお持ちですか。,はい、手元にあります。,"Yes, I have it right here.",right here で「すぐここに」と伝えます。,受付に保険証が手元にあることを伝える。,窓口で保険証を手渡すなら,Here's my insurance card.
+S103,医療・健康,11,医療費と保険,医療機関の受付,We can go over the charges now.,ここで料金をご説明できます。,今日はいくら支払うことになりますか。,How much will I need to pay today?,今日支払う金額を聞きます。,会計で今日支払う金額を知りたい。,別の言い方,How much do I owe today?
+S104,医療・健康,11,医療費と保険,医療機関の受付,We can give you a receipt for your insurer.,保険会社用の領収書をお渡しできます。,あとで自分で保険金を請求するのですか。,Do I need to file a claim myself afterwards?,file a claim は保険金を請求することです。,保険会社への請求を自分でする必要があるか聞く。,別の言い方,Do I have to submit the claim myself?
+S105,医療・健康,11,医療費と保険,医療機関の受付,What kind of receipt do you need?,どんな領収書が必要ですか。,明細付きの領収書をいただけますか。,"Could I get an itemized receipt, please?",itemized は内訳があるという意味です。,保険請求用に明細入りの領収書を頼む。,別の言い方,Could I have a receipt showing each charge?
+S106,医療・健康,11,医療費と保険,保険会社の担当者,What would you like to check about your coverage?,補償について何を確認しますか。,この検査は保険の対象ですか。,Does my plan cover this test?,cover は費用を補償することです。,予定している検査が保険の対象か確認する。,別の言い方,Is this test covered by my insurance?
+S107,医療・健康,11,医療費と保険,医療機関の受付,We can give you an estimate.,概算ならお伝えできます。,自己負担額はどれくらいですか。,How much will I have to pay out of pocket?,out of pocket は自分で負担する分です。,見積もりのうち自分が負担する額を知りたい。,別の言い方,How much of that will I have to pay myself?
+S108,医療・健康,11,医療費と保険,医療機関の受付,Which part of the bill is unclear?,請求書のどこが分かりにくいですか。,請求書のこの項目は何ですか。,What's this charge on my bill for?,気になる項目を指しながら尋ねます。,請求書に分からない項目がある。指して尋ねる。,別の言い方,Could you explain this charge to me?
+S109,医療・健康,11,医療費と保険,保険会社の担当者,You can submit the claim online.,請求はオンラインでできます。,申請には何を添付しますか。,What should I attach to my claim?,attach で書類の添付を表します。,オンラインで保険金を請求する。添付書類を聞く。,別の言い方,Which documents should I include with my claim?
+S110,医療・健康,11,医療費と保険,保険会社の担当者,You'll need to fill out this form.,この用紙への記入が必要です。,いつまでに提出すればいいですか。,What's the deadline for submitting the form?,deadline は提出期限です。,保険の申請用紙をいつまでに出せばよいか聞く。,別の言い方,When do I need to send this in?

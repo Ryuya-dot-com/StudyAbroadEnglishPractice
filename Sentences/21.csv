@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S201,食生活・買い物,21,試着・交換・返品,店員,Would you like a closer look?,近くでご覧になりますか。,これを試着してもいいですか。,Could I try this on?,服を試すときは try on です。
-S202,食生活・買い物,21,試着・交換・返品,店員,You can try those on.,そちらは試着できます。,試着室はどこですか。,Where are the fitting rooms?,fitting room は試着室です。
-S203,食生活・買い物,21,試着・交換・返品,店員,How does it fit?,着た感じはいかがですか。,一つ上のサイズはありますか。,Do you have this in the next size up?,下のサイズなら size down です。
-S204,食生活・買い物,21,試着・交換・返品,店員,Do you like it in green?,緑はいかがですか。,ほかの色も見たいです。,Could I see it in another color?,in の後ろで色を指定します。
-S205,食生活・買い物,21,試着・交換・返品,店員,Can I help you with anything?,何かお手伝いしましょうか。,今日は見るだけです。,"I'm just looking today, thanks.",接客を丁寧に断る一言です。
-S206,食生活・買い物,21,試着・交換・返品,店員,Do you have any questions before you buy it?,購入前に質問はありますか。,返品はいつまでできますか。,How long do I have to return this?,返品可能な期間を確認します。
-S207,食生活・買い物,21,試着・交換・返品,店員,What brings you to the returns desk?,返品窓口にはどんなご用件ですか。,これを交換したいのですが。,"I'd like to exchange this, please.",exchange は別の品に交換することです。
-S208,食生活・買い物,21,試着・交換・返品,店員,What's wrong with the jacket?,上着のどこが問題ですか。,ファスナーが壊れています。,The zipper is broken.,英国では zip とも言います。
-S209,食生活・買い物,21,試着・交換・返品,店員,Do you have proof of purchase?,購入を証明するものはありますか。,レシートはメールで届いています。,I have the receipt in my email.,proof of purchase は購入証明です。
-S210,食生活・買い物,21,試着・交換・返品,店員,Would you prefer store credit?,店内で使えるクレジットをご希望ですか。,支払ったカードに返金できますか。,Can you refund it to the card I paid with?,store credit とカードへの返金を区別します。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S201,食生活・買い物,21,試着・交換・返品,店員,Would you like a closer look?,近くでご覧になりますか。,これを試着してもいいですか。,Could I try this on?,服を試すときは try on です。,気になる服を試着したい。,別の言い方,Can I see how this fits?
+S202,食生活・買い物,21,試着・交換・返品,店員,You can try those on.,そちらは試着できます。,試着室はどこですか。,Where are the fitting rooms?,fitting room は試着室です。,試着の許可をもらい、試着室を探す。,別の言い方,Where can I try these on?
+S203,食生活・買い物,21,試着・交換・返品,店員,How does it fit?,着た感じはいかがですか。,少しきついです。一つ上のサイズはありますか。,It's a bit tight. Do you have this in the next size up?,下のサイズなら size down です。,試着した服が小さいので、もう1サイズ大きい物を頼む。,別の言い方,Could I try one size larger?
+S204,食生活・買い物,21,試着・交換・返品,店員,Do you like it in green?,緑はいかがですか。,迷っています。ほかの色も見たいです。,I'm not sure. Could I see it in another color?,in の後ろで色を指定します。,緑以外の色も見てみたい。,別の言い方,What other colors does it come in?
+S205,食生活・買い物,21,試着・交換・返品,店員,Can I help you with anything?,何かお手伝いしましょうか。,今日は見るだけです。,"I'm just looking today, thanks.",接客を丁寧に断る一言です。,今日は見るだけなので、店員の申し出を断る。,別の言い方,"I'm just browsing, thank you."
+S206,食生活・買い物,21,試着・交換・返品,店員,Do you have any questions before you buy it?,購入前に質問はありますか。,返品はいつまでできますか。,How long do I have to return this?,返品可能な期間を確認します。,買う前に返品できる期間を確認する。,別の言い方,What's the return window for this?
+S207,食生活・買い物,21,試着・交換・返品,店員,What brings you to the returns desk?,返品窓口にはどんなご用件ですか。,これを交換したいのですが。,"I'd like to exchange this, please.",exchange は別の品に交換することです。,返品カウンターで商品の交換を希望する。,別の言い方,Can I swap this for another one?
+S208,食生活・買い物,21,試着・交換・返品,店員,What's wrong with the jacket?,上着のどこが問題ですか。,ファスナーが壊れています。,The zipper is broken.,英国では zip とも言います。,上着のファスナーが壊れていることを説明する。,別の言い方,The zip on this jacket doesn't work.
+S209,食生活・買い物,21,試着・交換・返品,店員,Do you have proof of purchase?,購入を証明するものはありますか。,レシートはメールで届いています。,I have the receipt in my email.,proof of purchase は購入証明です。,購入時のレシートをメールで受け取っている。,別の言い方,"Yes, I can show you the email receipt."
+S210,食生活・買い物,21,試着・交換・返品,店員,Would you prefer store credit?,店内で使えるクレジットをご希望ですか。,支払ったカードに返金できますか。,Can you refund it to the card I paid with?,store credit とカードへの返金を区別します。,店内だけで使える返金よりも、支払いに使ったカードへの返金を希望する。,別の言い方,"I'd prefer a refund to my original card, please."

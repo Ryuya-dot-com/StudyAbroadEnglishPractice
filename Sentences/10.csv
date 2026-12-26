@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S091,医療・健康,10,診察で症状を説明する,医師,Would you like language support?,言語面のサポートが必要ですか。,日本語の通訳をお願いできますか。,"Could I have a Japanese interpreter, please?",interpreter は通訳者です。
-S092,医療・健康,10,診察で症状を説明する,医師,When did the cough start?,咳はいつからですか。,咳は3日前に始まりました。,The cough started three days ago.,ago は今からどれだけ前かを示します。
-S093,医療・健康,10,診察で症状を説明する,医師,Does it change during the day?,時間帯によって変わりますか。,夜になるとひどくなります。,It gets worse at night.,get worse は悪化することです。
-S094,医療・健康,10,診察で症状を説明する,医師,Are you taking any medication?,何か薬を飲んでいますか。,今飲んでいる薬のリストです。,Here's a list of the medicines I'm taking.,薬の名前を伝えるときにリストを示します。
-S095,医療・健康,10,診察で症状を説明する,医師,What else would you like to know?,ほかに何を知りたいですか。,悪化したら、どこに連絡すればいいですか。,Who do I contact if things get worse?,帰る前に連絡先を尋ねます。
-S096,医療・健康,10,診察で症状を説明する,医師,Can you show me where it hurts?,痛む場所を示せますか。,ここを押すと痛みます。,It hurts when I press here.,here と一緒に場所を指します。
-S097,医療・健康,10,診察で症状を説明する,医師,Is the pain constant?,痛みはずっと続いていますか。,痛みはずっとではなく、時々出ます。,The pain comes and goes.,come and go は症状が出たり引いたりすることです。
-S098,医療・健康,10,診察で症状を説明する,医師,When do you feel dizzy?,どんなときにめまいがしますか。,立ち上がるとめまいがします。,I feel dizzy when I stand up.,when の後ろで状況を説明します。
-S099,医療・健康,10,診察で症状を説明する,医師,Do you have any drug allergies?,薬のアレルギーはありますか。,ペニシリンにアレルギーがあります。,I'm allergic to penicillin.,薬の名前は自分の情報に置き換えます。
-S100,医療・健康,10,診察で症状を説明する,医師,Any questions before you go?,お帰りの前に質問はありますか。,もう一度診てもらう必要がありますか。,Do I need to come back for a follow-up?,follow-up は経過を確認する再診です。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S091,医療・健康,10,診察で症状を説明する,医師,Would you like language support?,言語面のサポートが必要ですか。,日本語の通訳をお願いできますか。,"Could I have a Japanese interpreter, please?",interpreter は通訳者です。,診察の説明を理解するため、日本語の通訳を頼む。,別の言い方,Is a Japanese interpreter available?
+S092,医療・健康,10,診察で症状を説明する,医師,When did the cough start?,咳はいつからですか。,咳は3日前に始まりました。,The cough started three days ago.,ago は今からどれだけ前かを示します。,せきが出始めたのは3日前。,別の言い方,I've had this cough for three days.
+S093,医療・健康,10,診察で症状を説明する,医師,Does it change during the day?,時間帯によって変わりますか。,夜になるとひどくなります。,It gets worse at night.,get worse は悪化することです。,せきは日中よりも夜にひどくなる。,別の言い方,My cough is worse at night.
+S094,医療・健康,10,診察で症状を説明する,医師,Are you taking any medication?,何か薬を飲んでいますか。,今飲んでいる薬のリストです。,Here's a list of the medicines I'm taking.,薬の名前を伝えるときにリストを示します。,現在服用している薬の一覧を医師に見せる。,別の言い方,Yes. I've listed my medications here.
+S095,医療・健康,10,診察で症状を説明する,医師,What else would you like to know?,ほかに何を知りたいですか。,悪化したら、どこに連絡すればいいですか。,Who do I contact if things get worse?,帰る前に連絡先を尋ねます。,症状が悪くなった場合の連絡先を聞いておく。,別の言い方,Who should I call if I feel worse?
+S096,医療・健康,10,診察で症状を説明する,医師,Can you show me where it hurts?,痛む場所を示せますか。,ここを押すと痛みます。,It hurts when I press here.,here と一緒に場所を指します。,痛む場所を指し、押すと痛いことを伝える。,別の言い方,It hurts right here when I press on it.
+S097,医療・健康,10,診察で症状を説明する,医師,Is the pain constant?,痛みはずっと続いていますか。,痛みはずっとではなく、時々出ます。,The pain comes and goes.,come and go は症状が出たり引いたりすることです。,痛みは続いたり治まったりする。,別の言い方,It only hurts from time to time.
+S098,医療・健康,10,診察で症状を説明する,医師,When do you feel dizzy?,どんなときにめまいがしますか。,立ち上がるとめまいがします。,I feel dizzy when I stand up.,when の後ろで状況を説明します。,立ち上がったときにめまいがする。,別の言い方,I get dizzy when I get to my feet.
+S099,医療・健康,10,診察で症状を説明する,医師,Do you have any drug allergies?,薬のアレルギーはありますか。,ペニシリンにアレルギーがあります。,I'm allergic to penicillin.,薬の名前は自分の情報に置き換えます。,ペニシリンアレルギーがある設定で医師に伝える。,薬のアレルギーがないと分かっているなら,"No, I don't have any drug allergies."
+S100,医療・健康,10,診察で症状を説明する,医師,Any questions before you go?,お帰りの前に質問はありますか。,もう一度診てもらう必要がありますか。,Do I need to come back for a follow-up?,follow-up は経過を確認する再診です。,診察の終わりに再受診が必要か確認する。,別の言い方,Should I book another appointment?

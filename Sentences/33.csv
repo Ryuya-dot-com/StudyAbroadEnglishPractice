@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S321,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Which emergency service do you need?,どの緊急サービスが必要ですか。,救急車をお願いします。,"We need an ambulance, please.",必要な助けを短く伝えます。
-S322,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,What's your exact location?,正確な場所はどこですか。,大学の正門にいます。,I'm at the main entrance to the university.,大学名や近くの目印も伝えます。
-S323,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Tell me what's happened.,何が起きたか教えてください。,近くで人が倒れました。,Someone just collapsed near me.,見たことを簡潔に説明します。
-S324,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Are they responding to you?,その方の反応はありますか。,呼びかけても返事がありません。,They're not responding when I speak to them.,性別を問わず一人に they を使えます。
-S325,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Can you tell me more about their condition?,その方の状態をもう少し教えてください。,分かりません。何を確認すればいいですか。,I'm not sure. What should I check?,不明な点は推測せず尋ねます。
-S326,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Where can you see smoke?,煙が見えるのはどこですか。,寮の二階に煙が見えます。,I can see smoke on the second floor of the dorm.,階は建物に表示された番号で伝えます。
-S327,トラブル対応,33,助けを呼ぶ・状況を伝える,近くの人,What can I do to help?,何をお手伝いしましょうか。,警察を呼んでもらえますか。,Could you call the police for me?,周りの人に連絡を頼みます。
-S328,トラブル対応,33,助けを呼ぶ・状況を伝える,警備員,Why do you feel unsafe?,なぜ危険を感じていますか。,誰かにつけられているようです。,I think someone is following me.,状況を具体的に伝えます。
-S329,トラブル対応,33,助けを呼ぶ・状況を伝える,警備員,Would you like me to stay with you?,一緒にいましょうか。,安全な場所まで一緒に来てくれますか。,Could you walk with me to a safe place?,walk with me は同行を頼む表現です。
-S330,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Help is on the way.,助けが向かっています。,通話を続ければいいですか。,Should I stay on the line?,stay on the line は電話を切らずに待つことです。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S321,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Which emergency service do you need?,どの緊急サービスが必要ですか。,救急車をお願いします。,"We need an ambulance, please.",必要な助けを短く伝えます。,目の前で人が倒れ、緊急通報で救急車を頼む。,別の言い方,Please send an ambulance.
+S322,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,What's your exact location?,正確な場所はどこですか。,大学の正門にいます。,I'm at the main entrance to the university.,大学名や近くの目印も伝えます。,通報中。今いる場所は大学の正門。,別の言い方,I'm at the university's main gate.
+S323,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Tell me what's happened.,何が起きたか教えてください。,近くで人が倒れました。,Someone just collapsed near me.,見たことを簡潔に説明します。,近くで人が倒れるのを見た。何が起きたか伝える。,別の言い方,A person just fell to the ground next to me.
+S324,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Are they responding to you?,その方の反応はありますか。,呼びかけても返事がありません。,They're not responding when I speak to them.,性別を問わず一人に they を使えます。,倒れた人に呼びかけても応答がないと伝える。,呼びかけに応じたら,"Yes, they just answered me."
+S325,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Can you tell me more about their condition?,その方の状態をもう少し教えてください。,分かりません。何を確認すればいいですか。,I'm not sure. What should I check?,不明な点は推測せず尋ねます。,倒れた人の状態が分からず、確認することを聞く。,別の言い方,I don't know. What should I look for?
+S326,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Where can you see smoke?,煙が見えるのはどこですか。,寮の二階に煙が見えます。,I can see smoke on the second floor of the dorm.,階は建物に表示された番号で伝えます。,寮の2階に煙が見えると通報先に伝える。,別の言い方,There's smoke on the second floor of the dorm.
+S327,トラブル対応,33,助けを呼ぶ・状況を伝える,近くの人,What can I do to help?,何をお手伝いしましょうか。,警察を呼んでもらえますか。,Could you call the police for me?,周りの人に連絡を頼みます。,近くの人に警察への連絡を頼む。,別の言い方,"Would you call the police, please?"
+S328,トラブル対応,33,助けを呼ぶ・状況を伝える,警備員,Why do you feel unsafe?,なぜ危険を感じていますか。,誰かにつけられているようです。,I think someone is following me.,状況を具体的に伝えます。,誰かに後をつけられているようだと警備員に伝える。,別の言い方,I think someone's been following me.
+S329,トラブル対応,33,助けを呼ぶ・状況を伝える,警備員,Would you like me to stay with you?,一緒にいましょうか。,安全な場所まで一緒に来てくれますか。,Could you walk with me to a safe place?,walk with me は同行を頼む表現です。,一人では不安なので、安全な所まで一緒に歩いてほしい。,別の言い方,Could you come with me somewhere safe?
+S330,トラブル対応,33,助けを呼ぶ・状況を伝える,緊急通報の担当者,Help is on the way.,助けが向かっています。,通話を続ければいいですか。,Should I stay on the line?,stay on the line は電話を切らずに待つことです。,助けが向かっていると聞いた。電話を切らずに待つか確認する。,別の言い方,Do you need me to stay on the phone?

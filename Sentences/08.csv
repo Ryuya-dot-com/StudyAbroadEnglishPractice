@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S071,住生活,08,住まいの不具合と修理,寮の担当者,Which room are you calling about?,どのお部屋の件ですか。,302号室の暖房のことでご相談があります。,I'm calling about the heating in room 302.,電話の冒頭で場所と用件を伝えます。
-S072,住生活,08,住まいの不具合と修理,寮の担当者,How long has the heating been out?,いつから暖房が止まっていますか。,昨夜から暖房が動きません。,The heating hasn't worked since last night.,since で不具合が始まった時点を示します。
-S073,住生活,08,住まいの不具合と修理,寮の担当者,What would you like us to do?,どのような対応をご希望ですか。,誰かに見に来てもらえますか。,Could someone come and take a look?,take a look は様子を見ることです。
-S074,住生活,08,住まいの不具合と修理,寮の担当者,When would be a good time to come by?,いつ伺うのがよいですか。,明日の午後なら部屋にいます。,I'll be in my room tomorrow afternoon.,訪問に都合のよい時間帯を伝えます。
-S075,住生活,08,住まいの不具合と修理,寮の担当者,We'll send someone tomorrow.,明日担当者を向かわせます。,来る前にメッセージをもらえますか。,Could you text me before you come over?,come over はこちらに来ることです。
-S076,住生活,08,住まいの不具合と修理,寮の担当者,Where is the water coming from?,どこから水が出ていますか。,流しの下から水が漏れています。,There's a leak under the sink.,leak は水漏れの意味です。
-S077,住生活,08,住まいの不具合と修理,寮の担当者,What's wrong with the shower?,シャワーの不具合は何ですか。,シャワーのお湯が出ません。,There's no hot water in the shower.,足りないものを no で示します。
-S078,住生活,08,住まいの不具合と修理,寮の担当者,Can you open your door?,ドアは開きますか。,鍵が回らなくなりました。,My key won't turn in the lock.,物が動かないときにも won't が使えます。
-S079,住生活,08,住まいの不具合と修理,寮の担当者,Have you reported this online?,オンラインで報告しましたか。,修理の依頼はすでに出しました。,I've already put in a repair request.,put in a request は依頼を出すことです。
-S080,住生活,08,住まいの不具合と修理,寮の担当者,Has the issue been resolved?,問題は解消しましたか。,まだ直っていません。もう一度見てもらえますか。,It's still not working. Could someone check it again?,still で不具合が続いていると伝えます。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S071,住生活,08,住まいの不具合と修理,寮の担当者,Which room are you calling about?,どのお部屋の件ですか。,302号室の暖房のことでご相談があります。,I'm calling about the heating in room 302.,電話の冒頭で場所と用件を伝えます。,寮の302号室で暖房が故障し、電話をかけた。,別の言い方,The heating in room three oh two isn't working.
+S072,住生活,08,住まいの不具合と修理,寮の担当者,How long has the heating been out?,いつから暖房が止まっていますか。,昨夜から暖房が動きません。,The heating hasn't worked since last night.,since で不具合が始まった時点を示します。,暖房が止まったのは昨晩。,別の言い方,It stopped working last night.
+S073,住生活,08,住まいの不具合と修理,寮の担当者,What would you like us to do?,どのような対応をご希望ですか。,誰かに見に来てもらえますか。,Could someone come and take a look?,take a look は様子を見ることです。,暖房の不具合を見に来てほしい。,別の言い方,Could you send someone to check it?
+S074,住生活,08,住まいの不具合と修理,寮の担当者,When would be a good time to come by?,いつ伺うのがよいですか。,明日の午後なら部屋にいます。,I'll be in my room tomorrow afternoon.,訪問に都合のよい時間帯を伝えます。,修理に立ち会えるのは明日の午後。,別の言い方,Tomorrow afternoon works for me.
+S075,住生活,08,住まいの不具合と修理,寮の担当者,We'll send someone tomorrow.,明日担当者を向かわせます。,来る前にメッセージをもらえますか。,Could you text me before you come over?,come over はこちらに来ることです。,明日の修理訪問前にメッセージをもらいたい。,別の言い方,Please send me a message before you arrive.
+S076,住生活,08,住まいの不具合と修理,寮の担当者,Where is the water coming from?,どこから水が出ていますか。,流しの下から水が漏れています。,There's a leak under the sink.,leak は水漏れの意味です。,流し台の下から水が漏れている。,別の言い方,Water is leaking under the sink.
+S077,住生活,08,住まいの不具合と修理,寮の担当者,What's wrong with the shower?,シャワーの不具合は何ですか。,シャワーのお湯が出ません。,There's no hot water in the shower.,足りないものを no で示します。,シャワーから冷水しか出ない。,別の言い方,I can only get cold water in the shower.
+S078,住生活,08,住まいの不具合と修理,寮の担当者,Can you open your door?,ドアは開きますか。,鍵が回らなくなりました。,My key won't turn in the lock.,物が動かないときにも won't が使えます。,部屋の鍵が回らず、中に入れない。,別の言い方,I can't get in. The key won't turn.
+S079,住生活,08,住まいの不具合と修理,寮の担当者,Have you reported this online?,オンラインで報告しましたか。,修理の依頼はすでに出しました。,I've already put in a repair request.,put in a request は依頼を出すことです。,オンラインで修理依頼は提出済み。,別の言い方,"Yes, I submitted a request online."
+S080,住生活,08,住まいの不具合と修理,寮の担当者,Has the issue been resolved?,問題は解消しましたか。,まだ直っていません。もう一度見てもらえますか。,It's still not working. Could someone check it again?,still で不具合が続いていると伝えます。,修理後も動かない。もう一度見てもらいたい。,別の言い方,"No, it's still broken. Could you take another look?"

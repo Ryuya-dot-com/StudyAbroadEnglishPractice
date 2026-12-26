@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S261,人間関係,27,同級生との初対面,同級生,Are you looking for a seat?,席を探してるの？,ここ、空いていますか。,Is anyone sitting here?,anyone で席が使われているか聞きます。
-S262,人間関係,27,同級生との初対面,同級生,"Hi, I'm Sam. Nice to meet you.",サムです。よろしくね。,こんにちは、日本から来たアキです。,"Hi, I'm Aki. I'm from Japan.",自己紹介は名前と出身から始められます。
-S263,人間関係,27,同級生との初対面,同級生,Are you here for the whole year?,一年間こっちにいるの？,今学期からの交換留学生です。,I'm here on exchange this semester.,on exchange は交換留学中のことです。
-S264,人間関係,27,同級生との初対面,同級生,I'm getting hungry. How about you?,おなかがすいてきた。そっちは？,授業のあと、一緒にお昼を食べませんか。,Would you like to grab lunch after class?,grab lunch は気軽に昼食を取ることです。
-S265,人間関係,27,同級生との初対面,同級生,I can't today. How about tomorrow?,今日は無理だけど、明日はどう？,いいですね。どこで待ち合わせますか。,Sounds good. Where should we meet?,誘いに応じて場所も決めます。
-S266,人間関係,27,同級生との初対面,同級生,What's your major?,専攻は何？,教育学を勉強しています。,I'm studying education.,major は大学の専攻です。
-S267,人間関係,27,同級生との初対面,同級生,How long have you been coming here?,ここに通ってどれくらい？,ここで授業を受けるのは今日が初めてです。,It's my first day of classes here.,first day of classes は授業初日です。
-S268,人間関係,27,同級生との初対面,同級生,Here's my name tag.,これが私の名札だよ。,名前をどう発音するか教えてもらえますか。,How do you pronounce your name?,本人に発音を確かめます。
-S269,人間関係,27,同級生との初対面,同級生,What should I call you?,何て呼べばいい？,私のことはアキと呼んでください。,You can call me Aki.,普段使う名前を伝えます。
-S270,人間関係,27,同級生との初対面,同級生,It was great talking to you.,話せてよかったよ。,また次の授業でね。,See you in our next class!,次に会う場面を添えた別れの挨拶です。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S261,人間関係,27,同級生との初対面,同級生,Are you looking for a seat?,席を探してるの？,はい。ここ、空いていますか。,Yes. Is anyone sitting here?,anyone で席が使われているか聞きます。,教室で空いていそうな席を指して確認する。,別の言い方,Is this seat taken?
+S262,人間関係,27,同級生との初対面,同級生,"Hi, I'm Sam. Nice to meet you.",サムです。よろしくね。,こんにちは、日本から来たアキです。,"Hi, I'm Aki. I'm from Japan.",自己紹介は名前と出身から始められます。,初対面の同級生にアキと名乗り、日本出身だと伝える。,別の言い方,"Nice to meet you. I'm Aki, from Japan."
+S263,人間関係,27,同級生との初対面,同級生,Are you here for the whole year?,一年間こっちにいるの？,今学期からの交換留学生です。,I'm here on exchange this semester.,on exchange は交換留学中のことです。,交換留学は今年度全体ではなく今学期だけ。,別の言い方,Just this semester. I'm an exchange student.
+S264,人間関係,27,同級生との初対面,同級生,I'm getting hungry. How about you?,おなかがすいてきた。そっちは？,私もです。授業のあと、一緒にお昼を食べませんか。,Me too. Would you like to grab lunch after class?,grab lunch は気軽に昼食を取ることです。,お腹がすいたので授業後の昼食に誘う。,別の言い方,Want to get some lunch together after class?
+S265,人間関係,27,同級生との初対面,同級生,I can't today. How about tomorrow?,今日は無理だけど、明日はどう？,いいですね。どこで待ち合わせますか。,Sounds good. Where should we meet?,誘いに応じて場所も決めます。,明日の誘いを受け、待ち合わせ場所を決めたい。,別の言い方,Tomorrow works for me. Where shall we meet?
+S266,人間関係,27,同級生との初対面,同級生,What's your major?,専攻は何？,教育学を勉強しています。,I'm studying education.,major は大学の専攻です。,自分の専攻は教育学。,別の言い方,My major is education.
+S267,人間関係,27,同級生との初対面,同級生,How long have you been coming here?,ここに通ってどれくらい？,ここで授業を受けるのは今日が初めてです。,It's my first day of classes here.,first day of classes は授業初日です。,この大学で授業を受けるのは今日が初めて。,別の言い方,Today is my first day here.
+S268,人間関係,27,同級生との初対面,同級生,Here's my name tag.,これが私の名札だよ。,名前をどう発音するか教えてもらえますか。,How do you pronounce your name?,本人に発音を確かめます。,名札を見て相手の名前の読み方を聞く。,別の言い方,Could you tell me how to say your name?
+S269,人間関係,27,同級生との初対面,同級生,What should I call you?,何て呼べばいい？,私のことはアキと呼んでください。,You can call me Aki.,普段使う名前を伝えます。,同級生にアキと呼んでもらいたい。,別の言い方,Just call me Aki.
+S270,人間関係,27,同級生との初対面,同級生,It was great talking to you.,話せてよかったよ。,また次の授業でね。,See you in our next class!,次に会う場面を添えた別れの挨拶です。,会話を終え、次の授業での再会を楽しみに別れる。,別の言い方,See you next class!

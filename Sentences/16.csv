@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S151,金融・契約,16,カードの利用と再発行,銀行員,Why are you calling our card services team?,カード窓口にどんなご用件ですか。,デビットカードをなくしたので連絡しました。,I'm calling because I've lost my debit card.,紛失は利用先の公式窓口へ連絡します。
-S152,金融・契約,16,カードの利用と再発行,銀行員,When did you last use the card?,最後にカードを使ったのはいつですか。,最後に使ったのは昨日です。,I last used it yesterday.,last を動詞の前に置いて最後の利用を表します。
-S153,金融・契約,16,カードの利用と再発行,銀行員,Do you want us to stop any further payments on it?,そのカードでの支払いを停止しますか。,すぐに利用を止めてもらえますか。,Could you block the card right away?,block は利用を止めることです。
-S154,金融・契約,16,カードの利用と再発行,銀行員,Would you like a new card sent out?,新しいカードをお送りしましょうか。,再発行をお願いしたいです。,I'd like to request a replacement card.,replacement は代わりのものです。
-S155,金融・契約,16,カードの利用と再発行,銀行員,We'll send your replacement by mail.,再発行したカードを郵送します。,新しいカードはどの住所に届きますか。,Which address will you send the new card to?,引っ越し後は送付先を確認します。
-S156,金融・契約,16,カードの利用と再発行,銀行員,Have you received your new card?,新しいカードは届きましたか。,新しいカードを有効にする方法を教えてください。,How do I activate my new card?,activate は利用できる状態にすることです。
-S157,金融・契約,16,カードの利用と再発行,銀行員,What happened when you tried to pay?,支払いのときに何が起きましたか。,オンライン決済が通りませんでした。,My card was declined online.,declined は決済が承認されなかった状態です。
-S158,金融・契約,16,カードの利用と再発行,銀行員,Which transaction are you concerned about?,どの取引が気になりますか。,この取引に心当たりがありません。,I don't recognize this transaction.,明細の該当箇所を指して伝えます。
-S159,金融・契約,16,カードの利用と再発行,銀行員,Do you have a question about the cash machine?,現金自動預払機についてのご質問ですか。,現金の引き出し限度額はいくらですか。,What's my daily cash withdrawal limit?,daily は1日あたりです。
-S160,金融・契約,16,カードの利用と再発行,銀行員,What do you need help with on the app?,アプリのどの操作でお困りですか。,暗証番号の再設定の方法を知りたいです。,How can I reset my PIN?,暗証番号そのものを口にせず、手順を尋ねます。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S151,金融・契約,16,カードの利用と再発行,銀行員,Why are you calling our card services team?,カード窓口にどんなご用件ですか。,デビットカードをなくしたので連絡しました。,I'm calling because I've lost my debit card.,紛失は利用先の公式窓口へ連絡します。,デビットカードを紛失し、銀行の窓口に電話した。,別の言い方,I've lost my debit card and need to report it.
+S152,金融・契約,16,カードの利用と再発行,銀行員,When did you last use the card?,最後にカードを使ったのはいつですか。,最後に使ったのは昨日です。,I last used it yesterday.,last を動詞の前に置いて最後の利用を表します。,紛失したカードを最後に使ったのは昨日。,別の言い方,Yesterday was the last time I used it.
+S153,金融・契約,16,カードの利用と再発行,銀行員,Do you want us to stop any further payments on it?,そのカードでの支払いを停止しますか。,すぐに利用を止めてもらえますか。,Could you block the card right away?,block は利用を止めることです。,紛失したカードをすぐに利用停止にしてほしい。,まず意味を確認するなら,Would that stop all payments on the card?
+S154,金融・契約,16,カードの利用と再発行,銀行員,Would you like a new card sent out?,新しいカードをお送りしましょうか。,再発行をお願いしたいです。,I'd like to request a replacement card.,replacement は代わりのものです。,紛失したカードの代わりを発行してほしい。,別の言い方,"Yes, could you send me a new one?"
+S155,金融・契約,16,カードの利用と再発行,銀行員,We'll send your replacement by mail.,再発行したカードを郵送します。,新しいカードはどの住所に届きますか。,Which address will you send the new card to?,引っ越し後は送付先を確認します。,再発行のカードが届く住所を確かめる。,別の言い方,Could you confirm the mailing address?
+S156,金融・契約,16,カードの利用と再発行,銀行員,Have you received your new card?,新しいカードは届きましたか。,はい、昨日届きました。新しいカードを有効にする方法を教えてください。,"Yes, it arrived yesterday. How do I activate my new card?",activate はカードを使える状態にすること。まず届いたかどうかを伝えます。,新しいカードが昨日届いた。利用開始の方法を聞く。,まだ届いていなければ,Not yet. Could you check when it was sent?
+S157,金融・契約,16,カードの利用と再発行,銀行員,What happened when you tried to pay?,支払いのときに何が起きましたか。,オンライン決済が通りませんでした。,My card was declined online.,declined は決済が承認されなかった状態です。,ネットでの支払いにカードが使えなかった。,別の言い方,My online card payment didn't go through.
+S158,金融・契約,16,カードの利用と再発行,銀行員,Which transaction are you concerned about?,どの取引が気になりますか。,この取引に心当たりがありません。,I don't recognize this transaction.,明細の該当箇所を指して伝えます。,明細を指し、身に覚えのない取引を伝える。,別の言い方,I don't remember making this payment.
+S159,金融・契約,16,カードの利用と再発行,銀行員,What would you like to know about the ATM?,ATMについて何をお知りになりたいですか。,現金の引き出し限度額はいくらですか。,What's my daily cash withdrawal limit?,daily は1日あたりです。,ATMで1日に引き出せる上限額を知りたい。,別の言い方,How much can I take out of an ATM per day?
+S160,金融・契約,16,カードの利用と再発行,銀行員,What do you need help with on the app?,アプリのどの操作でお困りですか。,暗証番号の再設定の方法を知りたいです。,How can I reset my PIN?,暗証番号そのものを口にせず、手順を尋ねます。,銀行のアプリでカードの暗証番号を変更したい。,別の言い方,Where can I change my PIN?

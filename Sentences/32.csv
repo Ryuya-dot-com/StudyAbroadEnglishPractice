@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S311,トラブル対応,32,交通の遅れと変更,交通機関の係員,What's happened with your train?,列車に何かありましたか。,列車が運休になったので困っています。,My train has been cancelled. What are my options?,options で代わりの手段を尋ねます。
-S312,トラブル対応,32,交通の遅れと変更,交通機関の係員,There's another train in half an hour.,30分後に別の列車があります。,次の列車にこの切符で乗れますか。,Is my ticket valid on the next train?,valid は有効な状態です。
-S313,トラブル対応,32,交通の遅れと変更,交通機関の係員,Buses are replacing trains today.,今日はバスによる代行運転です。,代行バスはどこから出ますか。,Where does the replacement bus leave from?,replacement bus は代行バスです。
-S314,トラブル対応,32,交通の遅れと変更,交通機関の係員,There's a delay on your line.,ご利用の路線に遅れが出ています。,どれくらい遅れそうですか。,How long is the delay likely to be?,likely to で見込みを聞きます。
-S315,トラブル対応,32,交通の遅れと変更,交通機関の係員,The station is closed today.,今日は駅が閉まっています。,別の行き方はありますか。,Is there another way to get there?,別の経路を探すときの表現です。
-S316,トラブル対応,32,交通の遅れと変更,乗客,You look a bit lost. Do you need help?,道に迷ったようですが、お手伝いしましょうか。,反対方向の電車に乗ったようです。,I think I'm going the wrong way.,going the wrong way で方向違いを伝えます。
-S317,トラブル対応,32,交通の遅れと変更,バス運転手,Did you mean to get off earlier?,もっと前で降りる予定でしたか。,停留所を通り過ぎてしまいました。,I missed my stop. How do I get back?,miss one's stop は降り損ねることです。
-S318,トラブル対応,32,交通の遅れと変更,交通機関の係員,Do you still want to travel today?,今日中の移動を希望しますか。,切符の払い戻しを申請できますか。,Can I apply for a refund on my ticket?,返金を申請できるか尋ねます。
-S319,トラブル対応,32,交通の遅れと変更,同級生,Will you be here on time?,時間に間に合いそうですか。,電車が遅れて授業に遅れるかもしれません。,"My train is delayed, so I may be late for class.",理由を説明して遅れを連絡します。
-S320,トラブル対応,32,交通の遅れと変更,交通機関の係員,Our departure time has changed.,出発時刻が変更になりました。,今の到着予定は何時ですか。,What's the new arrival time?,arrival と departure を区別します。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S311,トラブル対応,32,交通の遅れと変更,交通機関の係員,What's happened with your train?,列車に何かありましたか。,列車が運休になったので困っています。,My train has been cancelled. What are my options?,options で代わりの手段を尋ねます。,予定の列車が運休になった。他の移動手段を聞く。,別の言い方,My train isn't running. What else can I do?
+S312,トラブル対応,32,交通の遅れと変更,交通機関の係員,There's another train in half an hour.,30分後に別の列車があります。,次の列車にこの切符で乗れますか。,Is my ticket valid on the next train?,valid は有効な状態です。,次の列車にも手元の切符で乗れるか尋ねる。,別の言い方,Can I use this ticket on the next train?
+S313,トラブル対応,32,交通の遅れと変更,交通機関の係員,Buses are replacing trains today.,今日はバスによる代行運転です。,代行バスはどこから出ますか。,Where does the replacement bus leave from?,replacement bus は代行バスです。,電車の代わりに運行するバスの乗り場を聞く。,別の言い方,Where can I catch the replacement bus?
+S314,トラブル対応,32,交通の遅れと変更,交通機関の係員,There's a delay on your line.,ご利用の路線に遅れが出ています。,どれくらい遅れそうですか。,How long is the delay likely to be?,likely to で見込みを聞きます。,乗る列車がどのくらい遅れるのか確認する。,別の言い方,How late is the train expected to be?
+S315,トラブル対応,32,交通の遅れと変更,交通機関の係員,The station is closed today.,今日は駅が閉まっています。,別の行き方はありますか。,Is there another way to get there?,別の経路を探すときの表現です。,最寄り駅が閉まっている。目的地への別の行き方を聞く。,別の言い方,How else can I get there?
+S316,トラブル対応,32,交通の遅れと変更,乗客,You look a bit lost. Do you need help?,道に迷ったようですが、お手伝いしましょうか。,反対方向の電車に乗ったようです。,I think I'm going the wrong way.,going the wrong way で方向違いを伝えます。,道に迷い、逆方向に歩いている気がする。,別の言い方,I think I'm heading the wrong way.
+S317,トラブル対応,32,交通の遅れと変更,バス運転手,Did you mean to get off earlier?,もっと前で降りる予定でしたか。,停留所を通り過ぎてしまいました。,I missed my stop. How do I get back?,miss one's stop は降り損ねることです。,バスで降りる停留所を過ぎてしまい、戻り方を聞く。,別の言い方,"Yes, I went past my stop. How can I get back?"
+S318,トラブル対応,32,交通の遅れと変更,交通機関の係員,Do you still want to travel today?,今日中の移動を希望しますか。,いいえ。切符の払い戻しを申請できますか。,"No, thanks. Can I apply for a refund on my ticket?",返金を申請できるか尋ねます。,今日は移動を諦め、切符の払い戻しを希望する。,別の言い方,No. Could I get my ticket refunded?
+S319,トラブル対応,32,交通の遅れと変更,同級生,Will you be here on time?,時間に間に合いそうですか。,電車が遅れて授業に遅れるかもしれません。,"My train is delayed, so I may be late for class.",理由を説明して遅れを連絡します。,列車の遅れで授業に遅れそうだと同級生に連絡する。,別の言い方,I might be late to class because my train is running late.
+S320,トラブル対応,32,交通の遅れと変更,交通機関の係員,Our departure time has changed.,出発時刻が変更になりました。,今の到着予定は何時ですか。,What's the new arrival time?,arrival と departure を区別します。,出発が変更されたので、新しい到着予定を聞く。,別の言い方,When are we due to arrive now?

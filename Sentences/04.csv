@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S031,渡航・到着,04,電車・バスでの移動,駅員,Do you need help planning your route?,経路をお調べしましょうか。,大学へ行くには何線に乗ればいいですか。,Which line should I take to get to the university?,路線を尋ねるときは which line を使います。
-S032,渡航・到着,04,電車・バスでの移動,駅員,Where would you like to go?,行き先はどちらですか。,中央駅まで片道でお願いします。,"A one-way ticket to Central Station, please.",英国では片道を single とも言います。
-S033,渡航・到着,04,電車・バスでの移動,駅員,Do you need a regular ticket?,通常料金の切符ですか。,学生割引はありますか。,Is there a student discount?,割引の対象になるか確かめます。
-S034,渡航・到着,04,電車・バスでの移動,駅員,There isn't a direct train.,直通列車はありません。,どこで乗り換えればいいですか。,Where do I need to change trains?,change trains で電車を乗り換えます。
-S035,渡航・到着,04,電車・バスでの移動,駅員,This is the express service.,こちらは急行です。,この電車は空港に止まりますか。,Does this train stop at the airport?,stop at の後ろに駅名を置けます。
-S036,渡航・到着,04,電車・バスでの移動,駅員,There's a train in ten minutes.,10分後に電車があります。,ホームは何番ですか。,Which platform does it leave from?,platform は駅のホームです。
-S037,渡航・到着,04,電車・バスでの移動,バス運転手,Are you trying to get to the university?,大学に行こうとしていますか。,このバスは大学に行きますか。,Does this bus go to campus?,campus だけでも大学の構内を指せます。
-S038,渡航・到着,04,電車・バスでの移動,バス運転手,Tap your card here as you get on.,乗るときにここにカードをかざしてください。,降りるときもカードをかざしますか。,Do I need to tap off when I get off?,tap off は降車時に端末にかざす操作です。
-S039,渡航・到着,04,電車・バスでの移動,バス運転手,Let me know if you need help finding your stop.,降りる場所が分からなければ言ってください。,図書館に着いたら教えていただけますか。,Could you let me know when we get to the library?,let me know は知らせてほしいという依頼です。
-S040,渡航・到着,04,電車・バスでの移動,案内係,Will you be coming back tonight?,今夜こちらに戻りますか。,帰りの最終バスは何時ですか。,What time is the last bus back?,back は帰りの方向を示します。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S031,渡航・到着,04,電車・バスでの移動,駅員,Do you need help planning your route?,経路をお調べしましょうか。,大学へ行くには何線に乗ればいいですか。,Which line should I take to get to the university?,路線を尋ねるときは which line を使います。,初めて電車で大学に行く。乗る路線を聞く。,別の言い方,Which train goes to the university?
+S032,渡航・到着,04,電車・バスでの移動,駅員,Where would you like to go?,行き先はどちらですか。,中央駅まで片道でお願いします。,"A one-way ticket to Central Station, please.",英国では片道を single とも言います。,中央駅まで片道切符を買う。,別の言い方,Could I get a single to Central Station?
+S033,渡航・到着,04,電車・バスでの移動,駅員,Do you need a regular ticket?,通常料金の切符ですか。,学生割引はありますか。,Is there a student discount?,割引の対象になるか確かめます。,普通運賃の前に、学生割引があるか聞く。,別の言い方,Do you offer a student fare?
+S034,渡航・到着,04,電車・バスでの移動,駅員,There isn't a direct train.,直通列車はありません。,どこで乗り換えればいいですか。,Where do I need to change trains?,change trains で電車を乗り換えます。,直通列車がないので、乗り換える駅を確認する。,別の言い方,Which station should I change at?
+S035,渡航・到着,04,電車・バスでの移動,駅員,This is the express service.,こちらは急行です。,この電車は空港に止まりますか。,Does this train stop at the airport?,stop at の後ろに駅名を置けます。,目の前の急行で空港に行けるか確認する。,別の言い方,Can I get to the airport on this train?
+S036,渡航・到着,04,電車・バスでの移動,駅員,There's a train in ten minutes.,10分後に電車があります。,ホームは何番ですか。,Which platform does it leave from?,platform は駅のホームです。,10分後の列車が出るホームを聞く。,別の言い方,Which platform do I need?
+S037,渡航・到着,04,電車・バスでの移動,バス運転手,Are you trying to get to the university?,大学に行こうとしていますか。,はい。このバスは大学に行きますか。,Yes. Does this bus go to campus?,campus だけでも大学の構内を指せます。,大学に行きたい。乗る前にバスの行き先を確かめる。,別の言い方,Is this the right bus for the university?
+S038,渡航・到着,04,電車・バスでの移動,バス運転手,Tap your card here as you get on.,乗るときにここにカードをかざしてください。,降りるときもカードをかざしますか。,Do I need to tap off when I get off?,tap off は降車時に端末にかざす操作です。,乗車時にカードをかざした。降車時の操作も聞く。,別の言い方,Should I tap my card again when I get off?
+S039,渡航・到着,04,電車・バスでの移動,バス運転手,Let me know if you need help finding your stop.,降りる場所が分からなければ言ってください。,図書館に着いたら教えていただけますか。,Could you let me know when we get to the library?,let me know は知らせてほしいという依頼です。,図書館前で降りたいので、到着を知らせてもらう。,別の言い方,Could you tell me when we reach the library?
+S040,渡航・到着,04,電車・バスでの移動,案内係,Will you be coming back tonight?,今夜こちらに戻りますか。,はい。帰りの最終バスは何時ですか。,Yes. What time is the last bus back?,back は帰りの方向を示します。,今夜バスで戻る。帰りの最終便を確認する。,別の言い方,When does the last bus leave tonight?

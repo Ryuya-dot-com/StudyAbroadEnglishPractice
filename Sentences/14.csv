@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S131,金融・契約,14,銀行口座の開設と住所証明,銀行員,What can I do for you today?,本日はどんなご用件ですか。,留学生です。口座を開きたいのですが。,I'm an international student. I'd like to open a bank account.,日常用の口座は米国では checking account、英国では current account とも言います。
-S132,金融・契約,14,銀行口座の開設と住所証明,銀行員,What will you use the account for?,口座はどんな用途で使いますか。,家賃や日々の支払いに使いたいです。,I'll use it to pay rent and cover everyday expenses.,cover expenses は費用をまかなうことです。
-S133,金融・契約,14,銀行口座の開設と住所証明,銀行員,How long will you be studying here?,こちらでどのくらい勉強しますか。,滞在は1学期だけです。申し込めますか。,I'm only here for one semester. Can I still apply?,滞在期間が短い場合の条件を聞きます。
-S134,金融・契約,14,銀行口座の開設と住所証明,銀行員,Would you like to know about account fees?,口座の手数料についてお聞きになりますか。,毎月の口座維持手数料はありますか。,Is there a monthly fee for this account?,monthly は毎月のという意味です。
-S135,金融・契約,14,銀行口座の開設と住所証明,銀行員,There's a fee in some cases.,場合によって手数料がかかります。,その手数料がかからないようにするには？,How can I avoid that fee?,無料になる条件を確認します。
-S136,金融・契約,14,銀行口座の開設と住所証明,銀行員,Let's go through the application process.,お申し込みの流れを確認しましょう。,口座開設には何の書類が必要ですか。,What documents do I need to open an account?,必要な書類は銀行に確認します。
-S137,金融・契約,14,銀行口座の開設と住所証明,銀行員,Do you have any photo ID?,顔写真付きの身分証はありますか。,本人確認にはパスポートを使えますか。,Can I use my passport as ID?,ID は身分証明書です。
-S138,金融・契約,14,銀行口座の開設と住所証明,銀行員,We'll need to confirm where you live.,お住まいを確認する必要があります。,住所の証明には何が使えますか。,What can I use as proof of address?,proof of address は住所の証明です。
-S139,金融・契約,14,銀行口座の開設と住所証明,銀行員,Do you have a utility bill in your name?,ご本人名義の公共料金の請求書はありますか。,学生寮に住んでいて、公共料金の請求書がありません。,"I live in student housing, so I don't have a utility bill.",寮暮らしで提出できない理由を伝えます。
-S140,金融・契約,14,銀行口座の開設と住所証明,銀行員,We need proof of your current address.,現住所の証明が必要です。,大学が発行した住所入りの書類でもいいですか。,Would a letter from my university showing my address work?,大学の書類が認められるか尋ねます。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S131,金融・契約,14,銀行口座の開設と住所証明,銀行員,What can I do for you today?,本日はどんなご用件ですか。,留学生です。口座を開きたいのですが。,I'm an international student. I'd like to open a bank account.,日常用の口座は米国では checking account、英国では current account とも言います。,留学生として現地の銀行で口座を開きたい。,別の言い方,I'm studying here from abroad. Could I open an account?
+S132,金融・契約,14,銀行口座の開設と住所証明,銀行員,What will you use the account for?,口座はどんな用途で使いますか。,家賃や日々の支払いに使いたいです。,I'll use it to pay rent and cover everyday expenses.,cover expenses は費用をまかなうことです。,口座を家賃と日々の生活費の支払いに使う予定。,別の言い方,It's for rent and my day-to-day spending.
+S133,金融・契約,14,銀行口座の開設と住所証明,銀行員,How long will you be studying here?,こちらでどのくらい勉強しますか。,滞在は1学期だけです。申し込めますか。,I'm only here for one semester. Can I still apply?,滞在期間が短い場合の条件を聞きます。,滞在は1学期だけ。口座を申し込めるか確認する。,別の言い方,Can I apply if I'm here for just one semester?
+S134,金融・契約,14,銀行口座の開設と住所証明,銀行員,Would you like to know about account fees?,口座の手数料についてお聞きになりますか。,毎月の口座維持手数料はありますか。,Is there a monthly fee for this account?,monthly は毎月のという意味です。,口座の維持に毎月費用がかかるか確認する。,別の言い方,Does this account have a monthly charge?
+S135,金融・契約,14,銀行口座の開設と住所証明,銀行員,There's a fee in some cases.,場合によって手数料がかかります。,その手数料がかからないようにするには？,How can I avoid that fee?,無料になる条件を確認します。,手数料を払わずに済む条件を知りたい。,別の言い方,When is that fee waived?
+S136,金融・契約,14,銀行口座の開設と住所証明,銀行員,Let's go through the application process.,お申し込みの流れを確認しましょう。,口座開設には何の書類が必要ですか。,What documents do I need to open an account?,必要な書類は銀行に確認します。,口座開設に持参する書類を聞く。,別の言い方,What paperwork should I bring?
+S137,金融・契約,14,銀行口座の開設と住所証明,銀行員,Do you have any photo ID?,顔写真付きの身分証はありますか。,本人確認にはパスポートを使えますか。,Can I use my passport as ID?,ID は身分証明書です。,写真付き身分証としてパスポートを使いたい。,身分証を忘れたら,I left my ID at home. Can I come back later?
+S138,金融・契約,14,銀行口座の開設と住所証明,銀行員,We'll need to confirm where you live.,お住まいを確認する必要があります。,住所の証明には何が使えますか。,What can I use as proof of address?,proof of address は住所の証明です。,現住所を証明できる書類を尋ねる。,別の言い方,Which documents do you accept as proof of address?
+S139,金融・契約,14,銀行口座の開設と住所証明,銀行員,Do you have a utility bill in your name?,ご本人名義の公共料金の請求書はありますか。,学生寮に住んでいて、公共料金の請求書がありません。,"I live in student housing, so I don't have a utility bill.",寮暮らしで提出できない理由を伝えます。,学生寮に住んでおり、自分名義の公共料金の請求書がない。,別の言い方,No. My bills are included in my dorm fees.
+S140,金融・契約,14,銀行口座の開設と住所証明,銀行員,We need proof of your current address.,現住所の証明が必要です。,大学が発行した住所入りの書類でもいいですか。,Would a letter from my university showing my address work?,大学の書類が認められるか尋ねます。,大学が発行した住所入りの証明書を使いたい。,別の言い方,Can I use a letter from my university with my address on it?

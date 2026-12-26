@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S341,コミュニケーション,35,言い換えと意味の確認,話し相手,Does that explanation help?,説明で分かりましたか。,もっと簡単な言葉で言ってもらえますか。,Could you put that in simpler words?,put はここでは表現するという意味です。
-S342,コミュニケーション,35,言い換えと意味の確認,話し相手,Attendance is compulsory.,出席は必須です。,「必修」とはどんな意味ですか。,What does “compulsory” mean?,不明な語をそのまま繰り返して尋ねます。
-S343,コミュニケーション,35,言い換えと意味の確認,話し相手,I'd like it by the end of the day.,今日中にお願いしたいです。,今日中に終えるという意味ですか。,Do you mean I need to finish it today?,自分の解釈を示して確認します。
-S344,コミュニケーション,35,言い換えと意味の確認,話し相手,It's a little tricky the first time.,初めてだと少し難しいですよ。,一つずつ説明してもらえますか。,Could you walk me through it step by step?,walk me through は手順の説明を頼む表現です。
-S345,コミュニケーション,35,言い換えと意味の確認,話し相手,The notice is on the board.,お知らせは掲示板にあります。,それがどれか指してもらえますか。,Could you point it out to me?,point out で具体的な場所を示してもらいます。
-S346,コミュニケーション,35,言い換えと意味の確認,話し相手,Are you ready to try it yourself?,自分でやってみますか。,実際に一度やって見せてもらえますか。,Could you show me how it's done?,実演を見たいときの言い方です。
-S347,コミュニケーション,35,言い換えと意味の確認,話し相手,What's the name of the thing you're looking for?,お探しの物の名前は何ですか。,英語で何と言うか分かりません。,I'm not sure what it's called in English.,物の名前が出てこないときの一言です。
-S348,コミュニケーション,35,言い換えと意味の確認,話し相手,What do you use it for?,何に使いますか。,缶を開けるのに使う道具です。,It's a tool you use to open cans.,can opener を機能で説明する例です。
-S349,コミュニケーション,35,言い換えと意味の確認,話し相手,Do you understand the main idea?,要点は分かりましたか。,自分の言葉で言ってみてもいいですか。,Can I try explaining it in my own words?,in my own words は自分の言葉でという意味です。
-S350,コミュニケーション,35,言い換えと意味の確認,話し相手,Are you following me so far?,ここまでついてきていますか。,ここまでは分かりました。次はどうしますか。,I'm with you so far. What comes next?,I'm with you で理解を示します。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S341,コミュニケーション,35,言い換えと意味の確認,話し相手,Does that explanation help?,説明で分かりましたか。,もっと簡単な言葉で言ってもらえますか。,Could you put that in simpler words?,put はここでは表現するという意味です。,説明が難しい。もっと簡単な言葉で頼む。,別の言い方,Could you explain that more simply?
+S342,コミュニケーション,35,言い換えと意味の確認,話し相手,Attendance is compulsory.,出席は必須です。,「必修」とはどんな意味ですか。,What does “compulsory” mean?,不明な語をそのまま繰り返して尋ねます。,出席について聞いた単語の意味を確かめる。,別の言い方,Could you explain the word “compulsory”?
+S343,コミュニケーション,35,言い換えと意味の確認,話し相手,I'd like it by the end of the day.,今日中にお願いしたいです。,今日中に終えるという意味ですか。,Do you mean I need to finish it today?,自分の解釈を示して確認します。,今日中に終わらせるという意味か確認する。,別の言い方,"So this needs to be done today, right?"
+S344,コミュニケーション,35,言い換えと意味の確認,話し相手,It's a little tricky the first time.,初めてだと少し難しいですよ。,一つずつ説明してもらえますか。,Could you walk me through it step by step?,walk me through は手順の説明を頼む表現です。,初めての登録手続き。順を追って教えてほしい。,別の言い方,Could you take me through each step?
+S345,コミュニケーション,35,言い換えと意味の確認,話し相手,The notice is on the board.,お知らせは掲示板にあります。,それがどれか指してもらえますか。,Could you point it out to me?,point out で具体的な場所を示してもらいます。,掲示板のどの表示かを指してもらう。,別の言い方,Could you show me which notice you mean?
+S346,コミュニケーション,35,言い換えと意味の確認,話し相手,Are you ready to try it yourself?,自分でやってみますか。,実際に一度やって見せてもらえますか。,Could you show me how it's done?,実演を見たいときの言い方です。,端末を自分で操作する前に、実演を見たい。,別の言い方,Could you show me how to do it first?
+S347,コミュニケーション,35,言い換えと意味の確認,話し相手,What's the name of the thing you're looking for?,お探しの物の名前は何ですか。,英語で何と言うか分かりません。,I'm not sure what it's called in English.,物の名前が出てこないときの一言です。,店で缶切りを探しているが、英語名が分からない。,別の言い方,I don't know the English word for it.
+S348,コミュニケーション,35,言い換えと意味の確認,話し相手,What do you use it for?,何に使いますか。,缶を開けるのに使う道具です。,It's a tool you use to open cans.,can opener を機能で説明する例です。,店で缶切りを探している。道具の名前を使わず用途を説明する。,別の言い方,You use it to open cans.
+S349,コミュニケーション,35,言い換えと意味の確認,話し相手,Do you understand the main idea?,要点は分かりましたか。,自分の言葉で言ってみてもいいですか。,Can I try explaining it in my own words?,in my own words は自分の言葉でという意味です。,説明を理解できたか、自分の言葉で言い直して確かめたい。,まだ分からなければ,Not yet. Could you give me another example?
+S350,コミュニケーション,35,言い換えと意味の確認,話し相手,Are you following me so far?,ここまでついてきていますか。,ここまでは分かりました。次はどうしますか。,I'm with you so far. What comes next?,I'm with you で理解を示します。,ここまでは理解したので次の手順を尋ねる。,別の言い方,"Yes, I follow. What's the next step?"

@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S231,大学生活,24,課題とレポートの提出,担当教員,Any questions about the deadline?,締め切りについて質問はありますか。,提出期限は金曜日で合っていますか。,Is the assignment due on Friday?,due on の後に期日を置きます。
-S232,大学生活,24,課題とレポートの提出,担当教員,Do you have questions about the length?,長さについて質問がありますか。,何語くらい書けばいいですか。,About how many words should I write?,英語では語数を words で数えます。
-S233,大学生活,24,課題とレポートの提出,担当教員,The limit is a thousand words.,上限は千語です。,参考文献も語数に含めますか。,Does the word count include the references?,word count は語数です。
-S234,大学生活,24,課題とレポートの提出,担当教員,Please cite all your sources.,すべての出典を明記してください。,どの引用形式を使いますか。,Which citation style should we use?,citation style は引用の書式です。
-S235,大学生活,24,課題とレポートの提出,担当教員,Any questions about permitted resources?,使える資料について質問はありますか。,この課題で翻訳ツールを使ってもいいですか。,Are translation tools allowed for this assignment?,使用条件を課題ごとに確かめます。
-S236,大学生活,24,課題とレポートの提出,担当教員,What would help you plan your paper?,レポートの計画に何が役立ちますか。,評価基準を見せていただけますか。,Could I see the grading criteria?,criteria は複数の基準を表します。
-S237,大学生活,24,課題とレポートの提出,担当教員,Please submit your work online.,オンラインで提出してください。,どこにファイルを提出しますか。,Where should I upload the file?,upload はサーバーにファイルを送ることです。
-S238,大学生活,24,課題とレポートの提出,担当教員,Were you able to submit your paper?,レポートは提出できましたか。,提出画面にエラーが出ます。,I keep getting an error when I try to submit it.,keep getting で何度も起きると伝えます。
-S239,大学生活,24,課題とレポートの提出,担当教員,How much extra time do you need?,あとどれくらい時間が必要ですか。,月曜日まで延長していただけませんか。,Could I have an extension until Monday?,extension は期限の延長です。
-S240,大学生活,24,課題とレポートの提出,担当教員,I noticed a problem with your file.,ファイルに問題がありました。,修正版を再提出できますか。,May I resubmit a revised version?,resubmit は再提出することです。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S231,大学生活,24,課題とレポートの提出,担当教員,Any questions about the deadline?,締め切りについて質問はありますか。,提出期限は金曜日で合っていますか。,Is the assignment due on Friday?,due on の後に期日を置きます。,課題の提出期限が金曜日か確かめる。,別の言い方,Do we need to turn it in by Friday?
+S232,大学生活,24,課題とレポートの提出,担当教員,Do you have questions about the length?,長さについて質問がありますか。,何語くらい書けばいいですか。,About how many words should I write?,英語では語数を words で数えます。,レポートに必要なおおよその語数を聞く。,別の言い方,What's the expected word count?
+S233,大学生活,24,課題とレポートの提出,担当教員,The limit is a thousand words.,上限は千語です。,参考文献も語数に含めますか。,Does the word count include the references?,word count は語数です。,語数の上限に参考文献も入るか確認する。,別の言い方,Do the references count toward the limit?
+S234,大学生活,24,課題とレポートの提出,担当教員,Please cite all your sources.,すべての出典を明記してください。,どの引用形式を使いますか。,Which citation style should we use?,citation style は引用の書式です。,レポートで指定された引用形式を確認する。,別の言い方,Is there a particular referencing style you prefer?
+S235,大学生活,24,課題とレポートの提出,担当教員,Any questions about permitted resources?,使える資料について質問はありますか。,この課題で翻訳ツールを使ってもいいですか。,Are translation tools allowed for this assignment?,使用条件を課題ごとに確かめます。,今回の課題で翻訳ツールを使ってもよいか事前に聞く。,別の言い方,Can we use translation software for this task?
+S236,大学生活,24,課題とレポートの提出,担当教員,What would help you plan your paper?,レポートの計画に何が役立ちますか。,評価基準を見せていただけますか。,Could I see the grading criteria?,criteria は複数の基準を表します。,レポートの評価基準を確認したい。,別の言い方,Could you show me how the paper will be graded?
+S237,大学生活,24,課題とレポートの提出,担当教員,Please submit your work online.,オンラインで提出してください。,どこにファイルを提出しますか。,Where should I upload the file?,upload はサーバーにファイルを送ることです。,オンラインで課題を提出する場所を聞く。,別の言い方,Where do I submit it online?
+S238,大学生活,24,課題とレポートの提出,担当教員,Were you able to submit your paper?,レポートは提出できましたか。,提出画面にエラーが出ます。,I keep getting an error when I try to submit it.,keep getting で何度も起きると伝えます。,課題のファイルを送信するたびにエラーが出る。,別の言い方,"No, I get an error every time I try."
+S239,大学生活,24,課題とレポートの提出,担当教員,How much extra time do you need?,あとどれくらい時間が必要ですか。,月曜日まで延長していただけませんか。,Could I have an extension until Monday?,extension は期限の延長です。,課題提出を月曜日まで延ばせないか相談する。,別の言い方,Would it be possible to turn it in on Monday?
+S240,大学生活,24,課題とレポートの提出,担当教員,I noticed a problem with your file.,ファイルに問題がありました。,修正版を再提出できますか。,May I resubmit a revised version?,resubmit は再提出することです。,提出済みファイルに問題があり、修正版を出したい。,別の言い方,Could I send in a corrected version?

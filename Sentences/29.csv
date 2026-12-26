@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S281,人間関係,29,ルームメイトとの相談,ルームメイト,How should we split the chores?,家事をどう分担しようか。,掃除は交代でやらない？,Shall we take turns cleaning?,take turns は交代ですることです。
-S282,人間関係,29,ルームメイトとの相談,ルームメイト,Who's on trash duty?,ごみ出し当番は誰？,今週は私がごみを出すよ。,I'll take out the trash this week.,take out the trash はごみを出すことです。
-S283,人間関係,29,ルームメイトとの相談,ルームメイト,Do you have enough space for your groceries?,食料品を置く場所は足りてる？,冷蔵庫のこの棚を使ってもいい？,Can I use this shelf in the fridge?,shelf は棚の一段です。
-S284,人間関係,29,ルームメイトとの相談,ルームメイト,Is there anything bothering you in the kitchen?,台所で何か気になることはある？,使った後は食器を洗ってもらえる？,Could you wash your dishes after you use them?,具体的にしてほしいことを伝えます。
-S285,人間関係,29,ルームメイトとの相談,ルームメイト,Is the music too loud?,音楽が大きすぎる？,音楽を少し小さくしてくれる？,Could you turn the music down a little?,turn down は音量を下げることです。
-S286,人間関係,29,ルームメイトとの相談,ルームメイト,Why are you going to bed so early?,どうしてそんなに早く寝るの？,明日は朝早く授業があるんだ。,I've got an early class tomorrow.,都合を短く説明します。
-S287,人間関係,29,ルームメイトとの相談,ルームメイト,I'm staying in tonight. How about you?,今夜は家にいるよ。そっちは？,友達が遊びに来てもいい？,Would it be okay if a friend came over?,共有の部屋に招く前に確認します。
-S288,人間関係,29,ルームメイトとの相談,ルームメイト,Sorry I didn't tell you sooner.,言うのが遅くなってごめんね。,次からは先に知らせてほしいな。,Could you let me know in advance next time?,in advance は前もってという意味です。
-S289,人間関係,29,ルームメイトとの相談,ルームメイト,How should we pay for the cleaning supplies?,掃除用品の代金はどうする？,洗剤の代金は半分ずつにしよう。,Let's split the cost of the detergent.,二人なら split the cost で折半を提案できます。
-S290,人間関係,29,ルームメイトとの相談,ルームメイト,Did you borrow my mug?,私のマグカップ、使った？,勝手に使ってごめんね。,I'm sorry I used it without asking.,without asking は断りなくという意味です。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S281,人間関係,29,ルームメイトとの相談,ルームメイト,How should we split the chores?,家事をどう分担しようか。,掃除は交代でやらない？,Shall we take turns cleaning?,take turns は交代ですることです。,掃除当番を交互にすることを提案する。,別の言い方,How about taking turns with the cleaning?
+S282,人間関係,29,ルームメイトとの相談,ルームメイト,Who's on trash duty?,ごみ出し当番は誰？,今週は私がごみを出すよ。,I'll take out the trash this week.,take out the trash はごみを出すことです。,今週は自分がごみ出しを担当する。,別の言い方,It's my turn to take out the trash this week.
+S283,人間関係,29,ルームメイトとの相談,ルームメイト,Do you have enough space for your groceries?,食料品を置く場所は足りてる？,冷蔵庫のこの棚を使ってもいい？,Can I use this shelf in the fridge?,shelf は棚の一段です。,冷蔵庫に食材を置く場所が足りず、棚を一段使いたい。,別の言い方,Could I put my food on this shelf?
+S284,人間関係,29,ルームメイトとの相談,ルームメイト,Is there anything bothering you in the kitchen?,台所で何か気になることはある？,使った後は食器を洗ってもらえる？,Could you wash your dishes after you use them?,具体的にしてほしいことを伝えます。,食器は使い終わったら洗ってほしいと頼む。,別の言い方,Would you mind doing your dishes after each meal?
+S285,人間関係,29,ルームメイトとの相談,ルームメイト,Is the music too loud?,音楽が大きすぎる？,少し。音楽を少し小さくしてくれる？,A little. Could you turn the music down a little?,turn down は音量を下げることです。,音楽が少し大きいので、音量を下げてほしい。,別の言い方,Yes. Could you lower the volume a bit?
+S286,人間関係,29,ルームメイトとの相談,ルームメイト,Why are you going to bed so early?,どうしてそんなに早く寝るの？,明日は朝早く授業があるんだ。,I've got an early class tomorrow.,都合を短く説明します。,明日は朝早くから授業があるので早めに寝る。,別の言い方,My first class starts early tomorrow.
+S287,人間関係,29,ルームメイトとの相談,ルームメイト,I'm staying in tonight. How about you?,今夜は家にいるよ。そっちは？,私も家にいます。友達が遊びに来てもいい？,I'll be home too. Would it be okay if a friend came over?,共有の部屋に招く前に確認します。,今夜、友人を部屋に呼んでもよいか聞く。,別の言い方,Do you mind if I have a friend over tonight?
+S288,人間関係,29,ルームメイトとの相談,ルームメイト,Sorry I didn't tell you sooner.,言うのが遅くなってごめんね。,次からは先に知らせてほしいな。,Could you let me know in advance next time?,in advance は前もってという意味です。,急な来客があった。次は早めに知らせてほしい。,別の言い方,A little more notice next time would help.
+S289,人間関係,29,ルームメイトとの相談,ルームメイト,How should we pay for the cleaning supplies?,掃除用品の代金はどうする？,洗剤の代金は半分ずつにしよう。,Let's split the cost of the detergent.,二人なら split the cost で折半を提案できます。,共同で使う洗剤の代金を折半したい。,別の言い方,How about going halves on the detergent?
+S290,人間関係,29,ルームメイトとの相談,ルームメイト,Did you borrow my mug?,私のマグカップ、使った？,はい。勝手に使ってごめんね。,Yes. I'm sorry I used it without asking.,without asking は断りなくという意味です。,断らずにマグカップを使ったことを謝る。,別の言い方,"Yes, sorry. I should have asked first."

@@ -13,7 +13,7 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 VOICES = {"": ("af_heart", "am_michael"), "UK": ("bf_emma", "bm_george")}
 RATE = 0.95
-FIELDS = "id area section section_title role prompt translation japanese english note".split()
+FIELDS = "id area section section_title role prompt translation japanese english note situation variant alternative".split()
 
 
 def spoken(text):
@@ -54,19 +54,43 @@ def catalog(source=ROOT / "Sentences"):
                 for suffix, (voice, partner) in VOICES.items():
                     row["audio" + suffix] = audio_path(item_id, voice, row["english"])
                     row["promptAudio" + suffix] = audio_path(item_id + "-q", partner, row["prompt"])
+                    row["altAudio" + suffix] = audio_path(item_id + "-alt", voice, row["alternative"])
                 group["sentences"].append(row)
     if not seen:
         raise ValueError("No study materials found")
+    scripts = json.loads((source.parent / "Conversations.json").read_text(encoding="utf-8"))
+    if scripts.keys() != sections.keys():
+        raise ValueError("Provide a conversation for each section")
+    for key, scene in scripts.items():
+        sections[key]["scene"] = scene
+        ids = [turn["id"] for turn in scene["turns"]]
+        if len(ids) < 3 or len(set(ids)) != len(ids) or set(ids) - seen:
+            raise ValueError(f"Invalid conversation: {key}")
+        for turn in scene["turns"]:
+            if "prompt" in turn:
+                if not turn.get("translation") or not turn["prompt"].strip():
+                    raise ValueError(f"Missing prompt or translation in {key}")
+                for suffix, (_, partner) in VOICES.items():
+                    turn["promptAudio" + suffix] = audio_path("D" + key + "-" + turn["id"], partner, turn["prompt"])
+        for suffix, (_, partner) in VOICES.items():
+            scene["audio" + suffix] = audio_path("D" + key + "-end", partner, scene["closing"])
     return dict(voices={"us": VOICES[""], "uk": VOICES["UK"]}, rate=RATE,
                 sections=[sections[key] for key in sorted(sections)])
 
 
 def clips(data):
     for section in data["sections"]:
+        scene = section["scene"]
+        for suffix, (_, partner) in VOICES.items():
+            yield ROOT / scene["audio" + suffix], partner, scene["closing"]
+            for turn in scene["turns"]:
+                if "prompt" in turn:
+                    yield ROOT / turn["promptAudio" + suffix], partner, turn["prompt"]
         for item in section["sentences"]:
             for suffix, (voice, partner) in VOICES.items():
                 yield ROOT / item["audio" + suffix], voice, item["english"]
                 yield ROOT / item["promptAudio" + suffix], partner, item["prompt"]
+                yield ROOT / item["altAudio" + suffix], voice, item["alternative"]
 
 
 def load_synth():
@@ -136,7 +160,7 @@ def main():
         tmp.write_text(content, encoding="utf-8")
         tmp.replace(path)
     count = sum(len(s["sentences"]) for s in data["sections"])
-    print(f"OK: {len(data['sections'])} sections, {count} entries and {count*4} clips")
+    print(f"OK: {len(data['sections'])} sections, {count} entries and {sum(1 for _ in clips(data))} clips")
 
 
 if __name__ == "__main__":

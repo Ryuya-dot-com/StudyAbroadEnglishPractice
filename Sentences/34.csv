@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S331,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,Your appointment's been moved to Thursday.,予約は木曜日に変更になりました。,もう一度言っていただけますか。,"Could you say that again, please?",聞き逃したときの丁寧な頼み方です。
-S332,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,"First, sign in and then select your course.",まずログインしてから授業を選びます。,もう少しゆっくりお願いできますか。,Could you speak a little more slowly?,話す速さを調整してもらいます。
-S333,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,Bring your passport and your enrollment letter.,パスポートと在学の証明書を持参してください。,最後のところが聞き取れませんでした。,"Sorry, I missed the last part.",聞き取れなかった部分だけを示します。
-S334,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,You'll need a guarantor.,保証人が必要です。,その単語を書いてもらえますか。,Could you write that word down for me?,聞き慣れない単語を文字にしてもらいます。
-S335,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,The fee is fifteen dollars.,手数料は15ドルです。,確認ですが、15ですか、50ですか。,"Just to check, did you say fifteen or fifty?",聞き間違えやすい数字を二つ挙げて確認します。
-S336,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,My last name is Wright.,私の名字はライトです。,名字のつづりを教えてもらえますか。,Could you spell your last name for me?,spell で一文字ずつ言ってもらいます。
-S337,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,"The seminar is in room four thirteen, upstairs.",ゼミは上の階の413号室です。,部屋番号だけもう一度お願いします。,Could you repeat just the room number?,just で聞きたい範囲を絞ります。
-S338,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,The shuttle leaves at seven.,送迎バスは7時発です。,朝と夜のどちらですか。,Is that in the morning or the evening?,7時など時間帯が曖昧なときに確認します。
-S339,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,That comes to thirty dollars.,合計30ドルです。,金額に税金は含まれていますか。,Does that include tax?,that で直前に聞いた金額を指します。
-S340,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,Can you hear me clearly now?,今ははっきり聞こえますか。,電話が途切れてよく聞こえません。,You're breaking up. I can't hear you very well.,break up は通話音声が途切れることです。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S331,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,Your appointment's been moved to Thursday.,予約は木曜日に変更になりました。,もう一度言っていただけますか。,"Could you say that again, please?",聞き逃したときの丁寧な頼み方です。,変更後の日程が聞き取れなかった。繰り返しを頼む。,別の言い方,"Sorry, could you repeat that?"
+S332,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,"First, sign in and then select your course.",まずログインしてから授業を選びます。,もう少しゆっくりお願いできますか。,Could you speak a little more slowly?,話す速さを調整してもらいます。,操作の説明が速いので、ゆっくり話してほしい。,別の言い方,"Could you slow down a little, please?"
+S333,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,Bring your passport and your enrollment letter.,パスポートと在学の証明書を持参してください。,最後のところが聞き取れませんでした。,"Sorry, I missed the last part.",聞き取れなかった部分だけを示します。,持ち物の案内で、最後の部分だけ聞き逃した。,別の言い方,"Could you repeat the last part, please?"
+S334,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,You'll need a guarantor.,保証人が必要です。,その単語を書いてもらえますか。,Could you write that word down for me?,聞き慣れない単語を文字にしてもらいます。,聞き慣れない単語を紙に書いてもらいたい。,別の言い方,Could you write that down for me?
+S335,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,The fee is fifteen dollars.,手数料は15ドルです。,確認ですが、15ですか、50ですか。,"Just to check, did you say fifteen or fifty?",聞き間違えやすい数字を二つ挙げて確認します。,手数料が15ドルか50ドルか聞き分けられなかった。,別の言い方,"Sorry, was that fifteen dollars or fifty?"
+S336,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,My last name is Wright.,私の名字はライトです。,名字のつづりを教えてもらえますか。,Could you spell your last name for me?,spell で一文字ずつ言ってもらいます。,電話口で相手の名字のつづりを確認する。,別の言い方,How do you spell your surname?
+S337,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,"The seminar is in room four thirteen, upstairs.",ゼミは上の階の413号室です。,部屋番号だけもう一度お願いします。,Could you repeat just the room number?,just で聞きたい範囲を絞ります。,ゼミの教室番号だけもう一度言ってほしい。,別の言い方,"Sorry, what was the room number again?"
+S338,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,The shuttle leaves at seven.,送迎バスは7時発です。,朝と夜のどちらですか。,Is that in the morning or the evening?,7時など時間帯が曖昧なときに確認します。,シャトルの出発が朝7時か夜7時か確認する。,別の言い方,Is that seven in the morning or seven at night?
+S339,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,That comes to thirty dollars.,合計30ドルです。,金額に税金は含まれていますか。,Does that include tax?,that で直前に聞いた金額を指します。,提示された合計額に税が含まれるか聞く。,別の言い方,Is tax included in that price?
+S340,コミュニケーション,34,聞き返しと数字の確認,窓口の担当者,Can you hear me clearly now?,今ははっきり聞こえますか。,電話が途切れてよく聞こえません。,You're breaking up. I can't hear you very well.,break up は通話音声が途切れることです。,電話の音声が途切れて聞き取りづらい。,聞こえるようになったら,"Yes, I can hear you now."

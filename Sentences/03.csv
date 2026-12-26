@@ -1,11 +1,11 @@
-id,area,section,section_title,role,prompt,translation,japanese,english,note
-S021,渡航・到着,03,乗り継ぎと手荷物,空港職員,Can I help you find something?,何かお探しですか。,乗り継ぎ便のゲートを探しています。,I'm looking for the gate for my connecting flight.,connecting flight は乗り継ぎ便です。
-S022,渡航・到着,03,乗り継ぎと手荷物,空港職員,Your next flight is with another airline.,次は別の航空会社ですね。,別のターミナルに移動しますか。,Do I need to change terminals?,change terminals はターミナル間の移動です。
-S023,渡航・到着,03,乗り継ぎと手荷物,空港職員,You can walk to the next terminal.,次のターミナルへは歩いて行けます。,歩いてどのくらいかかりますか。,How long does it take to walk there?,所要時間は How long で聞きます。
-S024,渡航・到着,03,乗り継ぎと手荷物,空港職員,Your first flight was delayed.,最初の便が遅れたのですね。,乗り継ぎに間に合うか心配です。,I'm worried I might miss my connection.,miss a connection は乗り継ぎに遅れることです。
-S025,渡航・到着,03,乗り継ぎと手荷物,空港職員,Boarding has already closed.,搭乗はもう締め切りました。,次の便に振り替えてもらえますか。,Could you put me on the next flight?,振り替え可能かを航空会社に尋ねます。
-S026,渡航・到着,03,乗り継ぎと手荷物,空港職員,Your flight's baggage is coming out now.,お乗りの便の荷物が出てきましたよ。,荷物は何番の受取所に出ますか。,Which carousel will my bags be on?,carousel は荷物が流れてくる回転台です。
-S027,渡航・到着,03,乗り継ぎと手荷物,空港職員,Have you collected your luggage?,荷物は受け取りましたか。,荷物が出てきません。,My suitcase hasn't come out yet.,まだ見つからない状態を伝えます。
-S028,渡航・到着,03,乗り継ぎと手荷物,空港職員,What does your bag look like?,どんな見た目の荷物ですか。,青いスーツケースで、赤いタグが付いています。,It's a blue suitcase with a red tag.,with で目印を加えます。
-S029,渡航・到着,03,乗り継ぎと手荷物,空港職員,Do you have your baggage receipt?,手荷物の控えはありますか。,荷物の引換証はこちらです。,Here's my baggage claim tag.,預けたときに受け取った控えを示します。
-S030,渡航・到着,03,乗り継ぎと手荷物,空港職員,Where should we send your bag?,荷物はどこにお届けしましょうか。,届いたら寮まで送ってもらえますか。,Could you deliver it to my dorm when it arrives?,dorm は dormitory の短い言い方です。
+id,area,section,section_title,role,prompt,translation,japanese,english,note,situation,variant,alternative
+S021,渡航・到着,03,乗り継ぎと手荷物,空港職員,Can I help you find something?,何かお探しですか。,乗り継ぎ便のゲートを探しています。,I'm looking for the gate for my connecting flight.,connecting flight は乗り継ぎ便です。,乗り継ぎ便の搭乗口を探している。,別の言い方,Where's the gate for my next flight?
+S022,渡航・到着,03,乗り継ぎと手荷物,空港職員,Your next flight is with another airline.,次は別の航空会社ですね。,別のターミナルに移動しますか。,Do I need to change terminals?,change terminals はターミナル間の移動です。,次は別の航空会社。ターミナル移動の有無を聞く。,別の言い方,Is my next flight in a different terminal?
+S023,渡航・到着,03,乗り継ぎと手荷物,空港職員,You can walk to the next terminal.,次のターミナルへは歩いて行けます。,歩いてどのくらいかかりますか。,How long does it take to walk there?,所要時間は How long で聞きます。,隣のターミナルまで歩く時間を知りたい。,別の言い方,How many minutes is it on foot?
+S024,渡航・到着,03,乗り継ぎと手荷物,空港職員,Your first flight was delayed.,最初の便が遅れたのですね。,乗り継ぎに間に合うか心配です。,I'm worried I might miss my connection.,miss a connection は乗り継ぎに遅れることです。,到着が遅れ、次の便に間に合うか不安だ。,別の言い方,I'm afraid I won't make my next flight.
+S025,渡航・到着,03,乗り継ぎと手荷物,空港職員,Boarding has already closed.,搭乗はもう締め切りました。,次の便に振り替えてもらえますか。,Could you put me on the next flight?,振り替え可能かを航空会社に尋ねます。,搭乗に間に合わず、次の便に振り替えてほしい。,別の言い方,Could you rebook me on the next flight?
+S026,渡航・到着,03,乗り継ぎと手荷物,空港職員,Your flight's baggage is coming out now.,お乗りの便の荷物が出てきましたよ。,荷物は何番の受取所に出ますか。,Which carousel will my bags be on?,carousel は荷物が流れてくる回転台です。,手荷物を受け取るターンテーブルを探している。,別の言い方,Which belt should I go to for my luggage?
+S027,渡航・到着,03,乗り継ぎと手荷物,空港職員,Have you collected your luggage?,荷物は受け取りましたか。,荷物が出てきません。,My suitcase hasn't come out yet.,まだ見つからない状態を伝えます。,他の人の荷物は出たが、自分の物がまだない。,別の言い方,I'm still waiting for my suitcase.
+S028,渡航・到着,03,乗り継ぎと手荷物,空港職員,What does your bag look like?,どんな見た目の荷物ですか。,青いスーツケースで、赤いタグが付いています。,It's a blue suitcase with a red tag.,with で目印を加えます。,見つからないのは赤いタグの付いた青いスーツケース。,別の言い方,It's blue and has a red tag on it.
+S029,渡航・到着,03,乗り継ぎと手荷物,空港職員,Do you have your baggage receipt?,手荷物の控えはありますか。,荷物の引換証はこちらです。,Here's my baggage claim tag.,預けたときに受け取った控えを示します。,預け入れ時の荷物の引換証を見せる。,別の言い方,"Yes, here's the receipt for my bag."
+S030,渡航・到着,03,乗り継ぎと手荷物,空港職員,Where should we send your bag?,荷物はどこにお届けしましょうか。,届いたら寮まで送ってもらえますか。,Could you deliver it to my dorm when it arrives?,dorm は dormitory の短い言い方です。,遅れて届くスーツケースを寮で受け取りたい。,別の言い方,Can you send it to my student accommodation?

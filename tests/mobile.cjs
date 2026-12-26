@@ -30,24 +30,50 @@ async function checkWidth(browser, width, height) {
         throw Error(el("position").textContent + ": inaccessible " + id);
       }
     }
-    for (let n = 1; n <= 360; n++) {
-      if (el("position").textContent !== n + " / 360" || el("cue").hidden
+    function checkTurn(n) {
+      if (el("situation").hidden || !el("situation").textContent || el("cue").hidden
           || !el("answer").hidden || !el("japanese").hidden) throw Error("Unexpected prompt " + n);
-      checkButton("show");
+      for (const id of ["show", "listen", "hint"]) checkButton(id);
+      if (box("cue").bottom > box("lesson").bottom + 1) throw Error("Prompt clipping " + n);
       const bottom = box("show").bottom;
       el("show").click();
-      for (const id of ["previous", "pause", "next", "good", "unsure", "hard"]) checkButton(id);
-      if (Math.abs(box("next").bottom - bottom) > 1 || box("english").top > box("lesson").bottom
+      for (const id of ["previous", "pause", "next", "good", "unsure", "hard", "retry-line", "answer-audio", "toggle-answer"]) checkButton(id);
+      if (Math.abs(box("next").bottom - bottom) > 1 || box("english").bottom > box("lesson").bottom + 1
           || document.documentElement.scrollWidth > innerWidth) throw Error("Layout " + n);
       el("good").click();
       checkButton("next");
       el("next").click();
     }
+    for (let n = 1; n <= 360; n++) {
+      if (el("position").textContent !== n + " / 360") throw Error("Wrong order " + n);
+      checkTurn(n);
+    }
+    if (el("count-good").textContent !== "360") throw Error("Unexpected total");
+    el("choose").click();
+    document.querySelector("input[value=conversation]").click();
+    const select = el("scene-select");
+    const ids = Array.from(select.options, opt => opt.value);
+    if (ids.length !== 36) throw Error("Missing conversation");
+    let total = 0;
+    for (const id of ids) {
+      select.value = id;
+      select.dispatchEvent(new Event("change", { bubbles:true }));
+      el("start").click();
+      const count = Number(el("position").textContent.split(" / ")[1]);
+      if (count < 3 || count > 7) throw Error("Unexpected number of turns " + id);
+      for (let n = 1; n <= count; n++) {
+        if (el("position").textContent !== n + " / " + count || el("transcript").hidden !== (n === 1)) throw Error("Wrong turn " + id);
+        checkTurn(id + "-" + n);
+        total++;
+      }
+      if (el("closing").hidden || !el("goodbye").textContent || el("count-good").textContent !== String(count)) throw Error("No ending " + id);
+      el("choose").click();
+    }
+    if (total !== 162) throw Error("Wrong conversation total " + total);
   });
-  assert.equal(await page.innerText("#count-good"), "360");
   assert.deepEqual(errors, []);
   await page.close();
-  console.log(engine, width, height, "PASS: 360 dialogues");
+  console.log(engine, width, height, "PASS: 360 prompts, 36 conversations with 162 turns");
 }
 
 (async () => {

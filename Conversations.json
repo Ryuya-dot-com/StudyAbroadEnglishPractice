@@ -1,0 +1,876 @@
+{
+  "01": {
+    "title": "搭乗手続きをして保安検査場へ",
+    "turns": [
+      {
+        "id": "S001"
+      },
+      {
+        "id": "S002"
+      },
+      {
+        "id": "S004"
+      },
+      {
+        "id": "S008",
+        "prompt": "I've got you an aisle seat. Your boarding pass is in the app.",
+        "translation": "通路側が取れました。搭乗券はアプリにあります。"
+      },
+      {
+        "id": "S009"
+      }
+    ],
+    "closing": "Go straight ahead. Security is on your left.",
+    "translation": "まっすぐ進むと左手が保安検査場です。"
+  },
+  "02": {
+    "title": "留学の目的と滞在先を説明する",
+    "turns": [
+      {
+        "id": "S011"
+      },
+      {
+        "id": "S012"
+      },
+      {
+        "id": "S013"
+      },
+      {
+        "id": "S014"
+      },
+      {
+        "id": "S015"
+      }
+    ],
+    "closing": "Thank you. Here are your documents back.",
+    "translation": "ありがとうございます。書類をお返しします。"
+  },
+  "03": {
+    "title": "届かないスーツケースを届け出る",
+    "turns": [
+      {
+        "id": "S027"
+      },
+      {
+        "id": "S028"
+      },
+      {
+        "id": "S029"
+      },
+      {
+        "id": "S030"
+      }
+    ],
+    "closing": "Of course. Let's take down the delivery address.",
+    "translation": "もちろんです。お届け先を伺います。"
+  },
+  "04": {
+    "title": "中央駅までの切符を買う",
+    "turns": [
+      {
+        "id": "S032"
+      },
+      {
+        "id": "S033"
+      },
+      {
+        "id": "S034",
+        "prompt": "Yes, with a student ID. There's no direct train to Central, though.",
+        "translation": "学生証があれば割引になります。ただ、中央駅へは直通では行けません。"
+      },
+      {
+        "id": "S036",
+        "prompt": "Change at Park Street. Your first train leaves in ten minutes.",
+        "translation": "パーク通り駅で乗り換えてください。最初の列車は10分後に出ます。"
+      }
+    ],
+    "closing": "It leaves from platform two.",
+    "translation": "2番ホームから出ます。"
+  },
+  "05": {
+    "title": "寮の受付で鍵を受け取る",
+    "turns": [
+      {
+        "id": "S041"
+      },
+      {
+        "id": "S042"
+      },
+      {
+        "id": "S043"
+      },
+      {
+        "id": "S044",
+        "prompt": "That's fine. We've verified your booking. Your room is ready.",
+        "translation": "大丈夫です。予約が確認できました。お部屋の準備もできています。"
+      },
+      {
+        "id": "S045"
+      }
+    ],
+    "closing": "Yes, it opens both doors.",
+    "translation": "はい、両方のドアに使えます。"
+  },
+  "06": {
+    "title": "ホストに外食の予定を伝える",
+    "turns": [
+      {
+        "id": "S053"
+      },
+      {
+        "id": "S054",
+        "prompt": "We usually eat at six. Will you be home for dinner tonight?",
+        "translation": "普段は6時です。今夜は家で食べますか。"
+      },
+      {
+        "id": "S055"
+      }
+    ],
+    "closing": "Great. Have a good time with your friends!",
+    "translation": "分かりました。友達と楽しんできてね。"
+  },
+  "07": {
+    "title": "空室を確かめて内見を予約する",
+    "turns": [
+      {
+        "id": "S061"
+      },
+      {
+        "id": "S065",
+        "prompt": "Yes, it is. Do you have your own furniture?",
+        "translation": "はい、空いています。家具はお持ちですか。"
+      },
+      {
+        "id": "S066",
+        "prompt": "This room comes furnished. How long would you need it for?",
+        "translation": "ここは家具付きです。どのくらいの期間をお考えですか。"
+      },
+      {
+        "id": "S062",
+        "prompt": "Six months is fine. When would you like to see it?",
+        "translation": "半年で大丈夫です。いつ内見なさいますか。"
+      }
+    ],
+    "closing": "Friday works. I'll send you the address.",
+    "translation": "金曜で大丈夫です。住所をお送りします。"
+  },
+  "08": {
+    "title": "暖房の修理と訪問時刻を相談する",
+    "turns": [
+      {
+        "id": "S071"
+      },
+      {
+        "id": "S072"
+      },
+      {
+        "id": "S073"
+      },
+      {
+        "id": "S074"
+      },
+      {
+        "id": "S075"
+      }
+    ],
+    "closing": "Of course. We'll text you before we leave.",
+    "translation": "もちろんです。出発前にメッセージします。"
+  },
+  "09": {
+    "title": "今日の診察を電話で予約する",
+    "turns": [
+      {
+        "id": "S081"
+      },
+      {
+        "id": "S082"
+      },
+      {
+        "id": "S083"
+      },
+      {
+        "id": "S084"
+      },
+      {
+        "id": "S088",
+        "prompt": "We do have appointments today. What time would suit you?",
+        "translation": "今日なら空きがあります。何時がよろしいですか。"
+      },
+      {
+        "id": "S102",
+        "prompt": "I can book you in at three thirty. Do you have your insurance card handy?",
+        "translation": "3時半にお取りできます。保険証はお手元にありますか。"
+      },
+      {
+        "id": "S085",
+        "prompt": "Thank you. Is there anything you'd like me to repeat?",
+        "translation": "ありがとうございます。もう一度確認したいことはありますか。"
+      }
+    ],
+    "closing": "That's three thirty this afternoon. See you then.",
+    "translation": "本日午後3時半です。お待ちしています。"
+  },
+  "10": {
+    "title": "診察でせきの経過と服薬状況を伝える",
+    "turns": [
+      {
+        "id": "S092"
+      },
+      {
+        "id": "S093",
+        "prompt": "And does the cough change during the day?",
+        "translation": "せきは時間帯によって変わりますか。"
+      },
+      {
+        "id": "S094"
+      },
+      {
+        "id": "S099"
+      },
+      {
+        "id": "S100"
+      }
+    ],
+    "closing": "We'll decide on a follow-up together after the exam.",
+    "translation": "検査の後で再診について一緒に決めましょう。"
+  },
+  "11": {
+    "title": "窓口で支払いと保険請求を確認する",
+    "turns": [
+      {
+        "id": "S101"
+      },
+      {
+        "id": "S103",
+        "prompt": "We do. Let's go over today's charges.",
+        "translation": "はい、お使いいただけます。今日のお支払いについてお話ししましょう。"
+      },
+      {
+        "id": "S104",
+        "prompt": "The amount is on this bill. We can give you a receipt for your insurer.",
+        "translation": "金額はこちらの請求書にあります。保険会社用の領収書を出せます。"
+      },
+      {
+        "id": "S105",
+        "prompt": "For this plan, yes. What kind of receipt do you need?",
+        "translation": "このプランではご自身で請求します。どのような領収書が必要ですか。"
+      }
+    ],
+    "closing": "Certainly. I'll print the full breakdown.",
+    "translation": "承知しました。内訳をすべて印刷します。"
+  },
+  "12": {
+    "title": "処方薬の使い方を確認する",
+    "turns": [
+      {
+        "id": "S111"
+      },
+      {
+        "id": "S116"
+      },
+      {
+        "id": "S112",
+        "prompt": "Let's check the amount on the label. What else would you like to know?",
+        "translation": "ラベルで量を確認しましょう。ほかに何を知りたいですか。"
+      },
+      {
+        "id": "S113",
+        "prompt": "I'll mark the times here. Any questions about meals?",
+        "translation": "ここに服用時刻を記します。食事について質問はありますか。"
+      },
+      {
+        "id": "S120",
+        "prompt": "Let's check that together. Is there anything you'd like in writing?",
+        "translation": "一緒に確認しましょう。何か書き留めてほしいことはありますか。"
+      }
+    ],
+    "closing": "Of course. Let's go through the written instructions together.",
+    "translation": "もちろんです。書いた説明を一緒に確認しましょう。"
+  },
+  "13": {
+    "title": "歯の痛みを伝え治療前に費用を聞く",
+    "turns": [
+      {
+        "id": "S124"
+      },
+      {
+        "id": "S125"
+      },
+      {
+        "id": "S126"
+      },
+      {
+        "id": "S128",
+        "prompt": "We've talked through one treatment. How do you feel about it?",
+        "translation": "一つの治療について説明しました。どう思われますか。"
+      },
+      {
+        "id": "S129",
+        "prompt": "We can discuss another option too. Shall we look at that first?",
+        "translation": "別の方法も検討できます。まずそちらを見てみますか。"
+      }
+    ],
+    "closing": "Certainly. Let's look at the estimate first.",
+    "translation": "もちろんです。まず見積もりを見ましょう。"
+  },
+  "14": {
+    "title": "学生寮の住所で銀行口座を開く",
+    "turns": [
+      {
+        "id": "S131"
+      },
+      {
+        "id": "S132"
+      },
+      {
+        "id": "S136"
+      },
+      {
+        "id": "S137",
+        "prompt": "We'll need identification. Do you have any photo ID?",
+        "translation": "身分証明書が必要です。顔写真付きの物はありますか。"
+      },
+      {
+        "id": "S138",
+        "prompt": "We can check your passport. We'll also need to confirm your address.",
+        "translation": "パスポートを確認します。住所の確認も必要です。"
+      },
+      {
+        "id": "S139"
+      },
+      {
+        "id": "S140",
+        "prompt": "In that case, what other proof of address do you have?",
+        "translation": "それでは住所が分かるほかの書類はお持ちですか。"
+      }
+    ],
+    "closing": "Bring the letter in and we'll check it for you.",
+    "translation": "証明書をお持ちいただければ確認します。"
+  },
+  "15": {
+    "title": "日本からの送金に必要な情報を確認する",
+    "turns": [
+      {
+        "id": "S141"
+      },
+      {
+        "id": "S142",
+        "prompt": "Yes, your family can send money directly to this account.",
+        "translation": "はい、ご家族からこちらの口座に直接送金できます。"
+      },
+      {
+        "id": "S143",
+        "prompt": "I'll print those details for you. Let's talk about receiving fees.",
+        "translation": "必要な情報を印刷します。受取手数料の話をしましょう。"
+      }
+    ],
+    "closing": "Let's check the fee for your account.",
+    "translation": "口座にかかる手数料を確認しましょう。"
+  },
+  "16": {
+    "title": "紛失したカードを止めて再発行を頼む",
+    "turns": [
+      {
+        "id": "S151"
+      },
+      {
+        "id": "S152"
+      },
+      {
+        "id": "S153"
+      },
+      {
+        "id": "S154",
+        "prompt": "I've blocked the card. Would you like a new one?",
+        "translation": "利用を停止しました。新しいカードをご希望ですか。"
+      },
+      {
+        "id": "S155"
+      }
+    ],
+    "closing": "Let's confirm your current address together.",
+    "translation": "現住所を一緒に確認しましょう。"
+  },
+  "17": {
+    "title": "手持ちのスマホで使えるプランを選ぶ",
+    "turns": [
+      {
+        "id": "S161"
+      },
+      {
+        "id": "S162"
+      },
+      {
+        "id": "S163",
+        "prompt": "Your phone is compatible. Would you prefer a prepaid plan or a contract?",
+        "translation": "お持ちの携帯で使えます。前払いと契約プランのどちらになさいますか。"
+      },
+      {
+        "id": "S164",
+        "prompt": "Here's our basic prepaid plan.",
+        "translation": "こちらが基本のプリペイドプランです。"
+      },
+      {
+        "id": "S165",
+        "prompt": "Ten gigabytes. Do you make international calls?",
+        "translation": "10ギガです。国際電話はかけますか。"
+      }
+    ],
+    "closing": "Let's check the international rates for that plan.",
+    "translation": "そのプランの国際通話料金を確認しましょう。"
+  },
+  "18": {
+    "title": "スーパーで支払いを済ませる",
+    "turns": [
+      {
+        "id": "S176"
+      },
+      {
+        "id": "S177"
+      },
+      {
+        "id": "S178",
+        "prompt": "Yes. Tap your card here. Anything else?",
+        "translation": "はい。こちらにカードをかざしてください。ほかに何か必要ですか。"
+      }
+    ],
+    "closing": "Sure. Here's your receipt.",
+    "translation": "はい、レシートをどうぞ。"
+  },
+  "19": {
+    "title": "レストランで席を確保して注文する",
+    "turns": [
+      {
+        "id": "S181"
+      },
+      {
+        "id": "S182"
+      },
+      {
+        "id": "S183",
+        "prompt": "Just a few minutes. Here's a menu while you wait. Ready to order?",
+        "translation": "数分です。お待ちの間にメニューをどうぞ。注文はお決まりですか。"
+      },
+      {
+        "id": "S184",
+        "prompt": "Of course. Would you like help choosing?",
+        "translation": "もちろんです。選ぶお手伝いをしましょうか。"
+      },
+      {
+        "id": "S185",
+        "prompt": "The chicken sandwich is popular. What can I get you?",
+        "translation": "チキンサンドイッチが人気です。何になさいますか。"
+      }
+    ],
+    "closing": "One chicken sandwich. Thank you.",
+    "translation": "チキンサンドイッチを一つですね。ありがとうございます。"
+  },
+  "20": {
+    "title": "アレルギーを伝え、材料を確認して断る",
+    "turns": [
+      {
+        "id": "S191"
+      },
+      {
+        "id": "S193"
+      },
+      {
+        "id": "S194",
+        "prompt": "Here you go. I'm not sure about the sauce, though.",
+        "translation": "どうぞ。ただ、ソースについては分かりません。"
+      },
+      {
+        "id": "S197",
+        "prompt": "I checked with the chef. We can't rule out cross-contact with peanuts.",
+        "translation": "調理担当に確認しました。ピーナッツが混ざる可能性があります。"
+      }
+    ],
+    "closing": "Of course. Thanks for letting us know.",
+    "translation": "承知しました。お伝えいただきありがとうございます。"
+  },
+  "21": {
+    "title": "壊れた上着の交換を相談する",
+    "turns": [
+      {
+        "id": "S207"
+      },
+      {
+        "id": "S208"
+      },
+      {
+        "id": "S209"
+      },
+      {
+        "id": "S210",
+        "prompt": "Thanks. We're out of that jacket. Would you prefer store credit?",
+        "translation": "ありがとうございます。その上着は在庫切れです。店内で使える返金クレジットになさいますか。"
+      }
+    ],
+    "closing": "Let me check whether we can refund the original payment.",
+    "translation": "元のお支払い方法で返金できるか確認します。"
+  },
+  "22": {
+    "title": "履修条件と空き状況を確認する",
+    "turns": [
+      {
+        "id": "S212"
+      },
+      {
+        "id": "S213",
+        "prompt": "Yes, it is. What else would you like to know?",
+        "translation": "はい、履修できます。ほかに何を知りたいですか。"
+      },
+      {
+        "id": "S214",
+        "prompt": "There are no prerequisites. Are you checking your credit total?",
+        "translation": "前提科目はありません。単位数を計算していますか。"
+      },
+      {
+        "id": "S216",
+        "prompt": "Three credits, but I'm afraid the class is full.",
+        "translation": "3単位ですが、残念ながら満員です。"
+      }
+    ],
+    "closing": "Yes. I'll send you the link to the waiting list.",
+    "translation": "はい。キャンセル待ちのリンクを送ります。"
+  },
+  "23": {
+    "title": "講義のスライドに戻って質問する",
+    "turns": [
+      {
+        "id": "S222"
+      },
+      {
+        "id": "S224",
+        "prompt": "Sure, here's the last slide. Which part was unclear?",
+        "translation": "はい、前のスライドです。どの部分が分かりにくかったですか。"
+      },
+      {
+        "id": "S223",
+        "prompt": "One describes the cause and the other describes the effect. Does that help?",
+        "translation": "一方は原因、もう一方は結果を説明します。分かりましたか。"
+      },
+      {
+        "id": "S230",
+        "prompt": "Let's look at the example on this slide. Any final questions?",
+        "translation": "このスライドの具体例を見ましょう。最後に何か質問はありますか。"
+      }
+    ],
+    "closing": "Yes. I'll post them on the course page.",
+    "translation": "はい。授業のページに載せます。"
+  },
+  "24": {
+    "title": "レポートの締切・語数・引用方法を確認する",
+    "turns": [
+      {
+        "id": "S231"
+      },
+      {
+        "id": "S232",
+        "prompt": "Yes, by Friday evening. Do you have questions about the length?",
+        "translation": "はい、金曜の夕方までです。分量についての質問はありますか。"
+      },
+      {
+        "id": "S233"
+      },
+      {
+        "id": "S234",
+        "prompt": "No, the reference list is separate. Please cite all your sources.",
+        "translation": "いいえ、参考文献一覧は別です。すべての出典を示してください。"
+      },
+      {
+        "id": "S237",
+        "prompt": "Use the style in the course guide. Please submit your work online.",
+        "translation": "履修案内の形式を使ってください。オンラインで提出してください。"
+      }
+    ],
+    "closing": "Use the assignment link on the course page.",
+    "translation": "授業ページの課題リンクを使ってください。"
+  },
+  "25": {
+    "title": "面談でレポートの改善点を相談する",
+    "turns": [
+      {
+        "id": "S247"
+      },
+      {
+        "id": "S248"
+      },
+      {
+        "id": "S249",
+        "prompt": "Start with the introduction. What kind of help would you like?",
+        "translation": "まず序論から始めましょう。どんな手助けが必要ですか。"
+      },
+      {
+        "id": "S250",
+        "prompt": "Yes, I'll read it this afternoon. Let me know how the revision goes.",
+        "translation": "はい、午後に読みます。修正の進み具合を教えてください。"
+      }
+    ],
+    "closing": "Great. Bring the revised draft next week.",
+    "translation": "いいですね。来週、修正版を持ってきてください。"
+  },
+  "26": {
+    "title": "本の置き場所と貸出期間を確認する",
+    "turns": [
+      {
+        "id": "S251"
+      },
+      {
+        "id": "S252"
+      },
+      {
+        "id": "S253",
+        "prompt": "It's on the second shelf behind you. Are you checking it out today?",
+        "translation": "後ろの棚の上から2段目です。今日借りますか。"
+      }
+    ],
+    "closing": "Two weeks. The due date is on your receipt.",
+    "translation": "2週間です。返却期限は貸出票にあります。"
+  },
+  "27": {
+    "title": "初対面の同級生と昼食の約束をする",
+    "turns": [
+      {
+        "id": "S261"
+      },
+      {
+        "id": "S262",
+        "prompt": "No, go ahead. I'm Sam. Nice to meet you.",
+        "translation": "空いていますよ。サムです。よろしく。"
+      },
+      {
+        "id": "S263"
+      },
+      {
+        "id": "S266"
+      },
+      {
+        "id": "S264"
+      },
+      {
+        "id": "S265"
+      }
+    ],
+    "closing": "Let's meet outside the cafeteria at noon.",
+    "translation": "正午に食堂の前で会おう。"
+  },
+  "28": {
+    "title": "週末の外出を計画する",
+    "turns": [
+      {
+        "id": "S271"
+      },
+      {
+        "id": "S272",
+        "prompt": "Sure, when should we go?",
+        "translation": "いいね、いつ行こうか。"
+      },
+      {
+        "id": "S273",
+        "prompt": "Saturday afternoon sounds good. Where should we meet?",
+        "translation": "土曜の午後でいいよ。どこで会おうか。"
+      },
+      {
+        "id": "S278",
+        "prompt": "Great. How about trying that new restaurant in town?",
+        "translation": "いいね。街にできた新しいレストランはどう？"
+      }
+    ],
+    "closing": "Sure. Let's try the café by the station.",
+    "translation": "いいよ。駅の近くのカフェに行こう。"
+  },
+  "29": {
+    "title": "掃除と共用品の分担を決める",
+    "turns": [
+      {
+        "id": "S281"
+      },
+      {
+        "id": "S282",
+        "prompt": "Sounds fair. Who's on trash duty this week?",
+        "translation": "それが公平だね。今週のごみ当番は誰にする？"
+      },
+      {
+        "id": "S289"
+      },
+      {
+        "id": "S284",
+        "prompt": "Sure, let's split it. Is there anything else bothering you in the kitchen?",
+        "translation": "うん、折半しよう。キッチンでほかに気になることはある？"
+      }
+    ],
+    "closing": "Sure. I'll wash them right after dinner.",
+    "translation": "分かった。夕食のすぐ後に洗うね。"
+  },
+  "30": {
+    "title": "サークル見学の予定を決める",
+    "turns": [
+      {
+        "id": "S291"
+      },
+      {
+        "id": "S293",
+        "prompt": "Beginners are welcome! Any questions about our schedule?",
+        "translation": "初心者歓迎だよ。活動日について何か聞きたい？"
+      },
+      {
+        "id": "S294",
+        "prompt": "Twice a week. Any questions about membership?",
+        "translation": "週2回だよ。入会について何か質問は？"
+      },
+      {
+        "id": "S292",
+        "prompt": "It's free for students. Ready to sign up?",
+        "translation": "学生は無料だよ。入会する？"
+      },
+      {
+        "id": "S295",
+        "prompt": "Sure, come and watch on Tuesday.",
+        "translation": "もちろん、火曜に見学においでよ。"
+      }
+    ],
+    "closing": "Just bring a bottle of water. See you then!",
+    "translation": "水だけ持ってきてね。それじゃあ当日に！"
+  },
+  "31": {
+    "title": "財布をなくして遺失物窓口に届ける",
+    "turns": [
+      {
+        "id": "S301"
+      },
+      {
+        "id": "S303"
+      },
+      {
+        "id": "S302"
+      },
+      {
+        "id": "S304"
+      },
+      {
+        "id": "S305"
+      },
+      {
+        "id": "S310"
+      }
+    ],
+    "closing": "We'll contact you if anyone hands it in.",
+    "translation": "届いたらご連絡します。"
+  },
+  "32": {
+    "title": "運休時の振り替えと代替バスを確認する",
+    "turns": [
+      {
+        "id": "S311"
+      },
+      {
+        "id": "S312"
+      },
+      {
+        "id": "S313",
+        "prompt": "Yes, but the first part of the trip is by bus today.",
+        "translation": "使えます。ただし今日は最初の区間が代行バスです。"
+      }
+    ],
+    "closing": "It leaves from the stop opposite the station.",
+    "translation": "駅の向かいの停留所から出ます。"
+  },
+  "33": {
+    "title": "大学の正門で人が倒れたと伝える",
+    "turns": [
+      {
+        "id": "S321"
+      },
+      {
+        "id": "S322"
+      },
+      {
+        "id": "S323"
+      },
+      {
+        "id": "S324"
+      },
+      {
+        "id": "S325"
+      },
+      {
+        "id": "S330",
+        "prompt": "I'll talk you through that. Help is on the way.",
+        "translation": "これからお伝えします。助けが向かっています。"
+      }
+    ],
+    "closing": "Yes, please stay on the line.",
+    "translation": "はい、そのままつないでいてください。"
+  },
+  "34": {
+    "title": "電話でゼミの日程と教室を聞き直す",
+    "turns": [
+      {
+        "id": "S331",
+        "prompt": "Your seminar has been moved to Thursday.",
+        "translation": "ゼミは木曜日に変更になりました。"
+      },
+      {
+        "id": "S337",
+        "prompt": "Thursday. It's in room four thirteen, upstairs.",
+        "translation": "木曜です。上の階の413号室です。"
+      },
+      {
+        "id": "S335",
+        "prompt": "Room four thirteen. The materials fee is fifteen dollars.",
+        "translation": "413号室です。教材費は15ドルです。"
+      },
+      {
+        "id": "S340",
+        "prompt": "Fifteen. Sorry, the line's bad. Can you hear me now?",
+        "translation": "15です。すみません、回線が悪いですね。今は聞こえますか。"
+      }
+    ],
+    "closing": "I'll send you the details in writing as well.",
+    "translation": "詳しい内容は文章でもお送りします。"
+  },
+  "35": {
+    "title": "名前を使わず缶切りを探す",
+    "turns": [
+      {
+        "id": "S347"
+      },
+      {
+        "id": "S348"
+      },
+      {
+        "id": "S345",
+        "prompt": "A can opener? The kitchenware sign is on the board.",
+        "translation": "缶切りですか。台所用品の表示が掲示板にあります。"
+      }
+    ],
+    "closing": "Sure, the kitchenware sign is right there.",
+    "translation": "はい、台所用品の表示はあそこです。"
+  },
+  "36": {
+    "title": "会議の日程と開催方法の誤解を解く",
+    "turns": [
+      {
+        "id": "S353"
+      },
+      {
+        "id": "S355",
+        "prompt": "Right, next Friday. Remember, we're meeting online, not in person.",
+        "translation": "そう、来週の金曜日です。対面ではなくオンラインで会うんですよ。"
+      },
+      {
+        "id": "S359",
+        "prompt": "Have you got the time and the link?",
+        "translation": "時刻とリンクは分かりましたか。"
+      },
+      {
+        "id": "S360",
+        "prompt": "I've sent them to you. Is that clearer now?",
+        "translation": "今送りました。これで分かりましたか。"
+      }
+    ],
+    "closing": "You're welcome. See you online next week!",
+    "translation": "どういたしまして。来週オンラインで会いましょう。"
+  }
+}

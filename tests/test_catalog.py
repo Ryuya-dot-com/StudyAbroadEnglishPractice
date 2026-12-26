@@ -27,19 +27,30 @@ class StudyMaterials(unittest.TestCase):
         self.assertEqual([i["id"] for i in self.items], [f"S{n:03}" for n in range(1, 361)])
 
     def test_dialogues(self):
-        for field in ["english", "japanese", "prompt"]:
+        for field in ["english", "japanese", "prompt", "situation"]:
             self.assertEqual(len({i[field] for i in self.items}), 360)
         for i in self.items:
-            for field in ["japanese", "translation", "note", "role"]:
+            for field in ["japanese", "translation", "note", "role", "situation", "variant"]:
                 self.assertRegex(i[field], r"[ぁ-んァ-ヶ一-龥]", i["id"])
-            for field in ["english", "prompt"]:
+            for field in ["english", "prompt", "alternative"]:
                 self.assertRegex(i[field], r"[.?!]$", i["id"])
                 self.assertNotRegex(i[field], r"[ぁ-んァ-ヶ一-龥]", i["id"])
             self.assertNotEqual(i["english"], i["prompt"])
 
+    def test_conversations(self):
+        self.assertEqual(sum(len(s["scene"]["turns"]) for s in self.groups), 162)
+        for group in self.groups:
+            scene = group["scene"]
+            self.assertTrue(scene["closing"] and scene["translation"] and scene["title"])
+            self.assertGreaterEqual(len(scene["turns"]), 3)
+            self.assertTrue(all(t["id"] in {i["id"] for i in group["sentences"]} or
+                                (group["id"] == "09" and t["id"] == "S102") for t in scene["turns"]))
+        for item in self.items:
+            self.assertNotEqual(item["english"], item["alternative"])
+
     def test_recordings(self):
         paths = [p for p, voice, text in clips(self.data)]
-        self.assertEqual(len(set(paths)), 1440)
+        self.assertEqual(len(set(paths)), 2368)
         self.assertEqual(set(paths), set((ROOT / "audio").glob("*.mp3")))
         for path in paths:
             self.assertGreater(path.stat().st_size, 1024)
